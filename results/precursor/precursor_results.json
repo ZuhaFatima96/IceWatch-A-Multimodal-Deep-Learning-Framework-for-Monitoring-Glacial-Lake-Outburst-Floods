@@ -1,0 +1,1211 @@
+{
+ "settings": {
+  "horizons_days": [
+   14,
+   7,
+   30
+  ],
+  "primary": 14,
+  "threshold": 0.5,
+  "C": 1.0,
+  "lake_and_radar_values": "latest observation of the hydrological year; empty before the first and after a recorded outburst until the next",
+  "growth_lag_days": 30,
+  "snow_max_age_days": 8,
+  "small_lake_km2": 0.02,
+  "lapse_rate_c_per_km": 6.5,
+  "min_varied_share": 0.01,
+  "snow_min_clear": 0.5,
+  "albedo_max_age_days": 16,
+  "albedo_min_valid": 0.3,
+  "lake_present_km2": 0.05,
+  "lake_rule_factor": 0.8,
+  "lead_window_days": 60,
+  "bootstrap_resamples": 500,
+  "designs": [
+   "seasons held out",
+   "forward in time",
+   "lakes held out"
+  ],
+  "primary_design": "seasons held out",
+  "with_merzbacher": false,
+  "criteria": {
+   "min_caught_fraction": 0.6666666666666666,
+   "max_alert_rate": 0.05,
+   "beat_seasonal_auc_on_lake_present_days": true,
+   "shisper_min_caught": 3
+  }
+ },
+ "lakes": {
+  "shisper": {
+   "label": "Shisper",
+   "events": [
+    {
+     "lo": "2019-06-22",
+     "hi": "2019-06-22",
+     "precise": true
+    },
+    {
+     "lo": "2020-01-01",
+     "hi": "2020-01-31",
+     "precise": false
+    },
+    {
+     "lo": "2020-05-29",
+     "hi": "2020-05-29",
+     "precise": true
+    },
+    {
+     "lo": "2021-05-15",
+     "hi": "2021-05-15",
+     "precise": true
+    },
+    {
+     "lo": "2022-05-07",
+     "hi": "2022-05-07",
+     "precise": true
+    }
+   ]
+  },
+  "khurdopin": {
+   "label": "Khurdopin",
+   "events": [
+    {
+     "lo": "2017-07-21",
+     "hi": "2017-08-05",
+     "precise": false
+    },
+    {
+     "lo": "2018-02-01",
+     "hi": "2018-03-31",
+     "precise": false
+    },
+    {
+     "lo": "2018-04-01",
+     "hi": "2018-04-30",
+     "precise": false
+    },
+    {
+     "lo": "2018-05-10",
+     "hi": "2018-05-10",
+     "precise": true
+    },
+    {
+     "lo": "2019-05-10",
+     "hi": "2019-05-10",
+     "precise": true
+    },
+    {
+     "lo": "2021-05-11",
+     "hi": "2021-05-17",
+     "precise": true
+    }
+   ]
+  },
+  "kyagar": {
+   "label": "Kyagar",
+   "events": [
+    {
+     "lo": "2017-08-10",
+     "hi": "2017-08-26",
+     "precise": false
+    },
+    {
+     "lo": "2018-08-10",
+     "hi": "2018-08-10",
+     "precise": true
+    },
+    {
+     "lo": "2019-07-25",
+     "hi": "2019-07-25",
+     "precise": true
+    }
+   ]
+  }
+ },
+ "sources": {
+  "shisper": {
+   "temperature": "catchment mean moved from 4570 m to the lake at 2656 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "khurdopin": {
+   "temperature": "catchment mean moved from 5018 m to the lake at 3435 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "kyagar": {
+   "temperature": "catchment mean moved from 5559 m to the lake at 4799 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  }
+ },
+ "variables_used": {
+  "seasonal baseline": [
+   "doy_sin_shisper",
+   "doy_cos_shisper",
+   "doy_sin_khurdopin",
+   "doy_cos_khurdopin",
+   "doy_sin_kyagar",
+   "doy_cos_kyagar"
+  ],
+  "lake (S2)": [
+   "lake_area",
+   "lake_depth",
+   "lake_vol_growth",
+   "lake_max_season"
+  ],
+  "lake (S2 + S1)": [
+   "lake_area",
+   "lake_depth",
+   "lake_vol_growth",
+   "lake_max_season",
+   "s1_dark"
+  ],
+  "catchment drivers": [
+   "pdd_cum",
+   "pdd_7",
+   "sw_abs_7",
+   "rain_7",
+   "rain_cum",
+   "snowfall_cum",
+   "melt_cum",
+   "runoff_cum",
+   "snow_frac"
+  ],
+  "surface anomalies (Shisper)": [
+   "vel_anom",
+   "temp_anom"
+  ],
+  "lake + drivers": [
+   "lake_area",
+   "lake_depth",
+   "lake_vol_growth",
+   "lake_max_season",
+   "pdd_cum",
+   "pdd_7",
+   "sw_abs_7",
+   "rain_7",
+   "rain_cum",
+   "snowfall_cum",
+   "melt_cum",
+   "runoff_cum",
+   "snow_frac"
+  ],
+  "all variables": [
+   "lake_area",
+   "lake_depth",
+   "lake_vol_growth",
+   "lake_max_season",
+   "s1_dark",
+   "pdd_cum",
+   "pdd_7",
+   "sw_abs_7",
+   "rain_7",
+   "rain_cum",
+   "snowfall_cum",
+   "melt_cum",
+   "runoff_cum",
+   "snow_frac",
+   "vel_anom",
+   "temp_anom"
+  ],
+  "lake-area rule": [
+   "lake_area"
+  ]
+ },
+ "seasons": [
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "seasonal_baseline_auc_lake_present": {
+  "seasons held out": 0.9,
+  "forward in time": 0.863,
+  "lakes held out": 0.412
+ },
+ "precursors": [],
+ "primary": [
+  {
+   "design": "seasons held out",
+   "group": "seasonal baseline",
+   "horizon_days": 14,
+   "auc_all_days": 0.912,
+   "auc_lake_present": 0.9,
+   "caught": "9 of 9",
+   "caught_ci95": "0.70 to 1.00",
+   "n_caught": 9,
+   "n_tested": 9,
+   "n_outbursts": 9,
+   "alert_rate_other_days": 0.166,
+   "alert_days_quiet_seasons": "1062 of 5845",
+   "median_lead_days": 33.0,
+   "scored_days": 9640,
+   "auc_lake_present_ci95": "0.77 to 0.96",
+   "meets_criteria": false
+  },
+  {
+   "design": "seasons held out",
+   "group": "lake (S2)",
+   "horizon_days": 14,
+   "auc_all_days": 0.932,
+   "auc_lake_present": 0.847,
+   "caught": "8 of 9",
+   "caught_ci95": "0.56 to 0.98",
+   "n_caught": 8,
+   "n_tested": 9,
+   "n_outbursts": 9,
+   "alert_rate_other_days": 0.041,
+   "alert_days_quiet_seasons": "0 of 5845",
+   "median_lead_days": 39.0,
+   "scored_days": 9640,
+   "auc_lake_present_ci95": "0.68 to 0.96",
+   "meets_criteria": false
+  },
+  {
+   "design": "seasons held out",
+   "group": "lake (S2 + S1)",
+   "horizon_days": 14,
+   "auc_all_days": 0.929,
+   "auc_lake_present": 0.843,
+   "caught": "8 of 9",
+   "caught_ci95": "0.56 to 0.98",
+   "n_caught": 8,
+   "n_tested": 9,
+   "n_outbursts": 9,
+   "alert_rate_other_days": 0.04,
+   "alert_days_quiet_seasons": "0 of 5845",
+   "median_lead_days": 34.0,
+   "scored_days": 9640,
+   "auc_lake_present_ci95": "0.68 to 0.96",
+   "meets_criteria": false
+  },
+  {
+   "design": "seasons held out",
+   "group": "catchment drivers",
+   "horizon_days": 14,
+   "auc_all_days": 0.809,
+   "auc_lake_present": 0.727,
+   "caught": "7 of 9",
+   "caught_ci95": "0.45 to 0.94",
+   "n_caught": 7,
+   "n_tested": 9,
+   "n_outbursts": 9,
+   "alert_rate_other_days": 0.163,
+   "alert_days_quiet_seasons": "942 of 5845",
+   "median_lead_days": 57.0,
+   "scored_days": 9640,
+   "auc_lake_present_ci95": "0.53 to 0.86",
+   "meets_criteria": false
+  },
+  {
+   "design": "seasons held out",
+   "group": "surface anomalies (Shisper)",
+   "horizon_days": 14,
+   "auc_all_days": 0.516,
+   "auc_lake_present": 0.588,
+   "caught": "2 of 4",
+   "caught_ci95": "0.15 to 0.85",
+   "n_caught": 2,
+   "n_tested": 4,
+   "n_outbursts": 9,
+   "alert_rate_other_days": 0.205,
+   "alert_days_quiet_seasons": "248 of 1826",
+   "median_lead_days": 27.5,
+   "scored_days": 3242,
+   "auc_lake_present_ci95": "0.45 to 0.86",
+   "meets_criteria": false
+  },
+  {
+   "design": "seasons held out",
+   "group": "lake + drivers",
+   "horizon_days": 14,
+   "auc_all_days": 0.817,
+   "auc_lake_present": 0.808,
+   "caught": "7 of 9",
+   "caught_ci95": "0.45 to 0.94",
+   "n_caught": 7,
+   "n_tested": 9,
+   "n_outbursts": 9,
+   "alert_rate_other_days": 0.031,
+   "alert_days_quiet_seasons": "75 of 5845",
+   "median_lead_days": 29.0,
+   "scored_days": 9640,
+   "auc_lake_present_ci95": "0.57 to 0.97",
+   "meets_criteria": false
+  },
+  {
+   "design": "seasons held out",
+   "group": "all variables",
+   "horizon_days": 14,
+   "auc_all_days": 0.838,
+   "auc_lake_present": 0.832,
+   "caught": "7 of 9",
+   "caught_ci95": "0.45 to 0.94",
+   "n_caught": 7,
+   "n_tested": 9,
+   "n_outbursts": 9,
+   "alert_rate_other_days": 0.046,
+   "alert_days_quiet_seasons": "95 of 5845",
+   "median_lead_days": 29.0,
+   "scored_days": 9640,
+   "auc_lake_present_ci95": "0.66 to 0.96",
+   "meets_criteria": false
+  },
+  {
+   "design": "seasons held out",
+   "group": "lake-area rule",
+   "horizon_days": 14,
+   "auc_all_days": 0.825,
+   "auc_lake_present": 0.797,
+   "caught": "6 of 9",
+   "caught_ci95": "0.35 to 0.88",
+   "n_caught": 6,
+   "n_tested": 9,
+   "n_outbursts": 9,
+   "alert_rate_other_days": 0.028,
+   "alert_days_quiet_seasons": "0 of 5845",
+   "median_lead_days": 39.0,
+   "scored_days": 9640,
+   "auc_lake_present_ci95": "0.62 to 0.96",
+   "meets_criteria": false
+  }
+ ],
+ "shisper_alone": [
+  {
+   "group": "seasonal baseline",
+   "auc_all_days": 0.885,
+   "auc_lake_present": 0.81,
+   "caught": "4 of 4",
+   "caught_ci95": "0.51 to 1.00",
+   "n_caught": 4,
+   "n_tested": 4,
+   "n_outbursts": 4,
+   "alert_rate_other_days": 0.195,
+   "alert_days_quiet_seasons": "379 of 1826",
+   "median_lead_days": 38.0,
+   "scored_days": 3242,
+   "auc_lake_present_ci95": "0.44 to 0.98",
+   "meets_criteria": false
+  },
+  {
+   "group": "lake (S2)",
+   "auc_all_days": 0.971,
+   "auc_lake_present": 0.704,
+   "caught": "4 of 4",
+   "caught_ci95": "0.51 to 1.00",
+   "n_caught": 4,
+   "n_tested": 4,
+   "n_outbursts": 4,
+   "alert_rate_other_days": 0.044,
+   "alert_days_quiet_seasons": "0 of 1826",
+   "median_lead_days": 43.5,
+   "scored_days": 3242,
+   "auc_lake_present_ci95": "0.38 to 0.96",
+   "meets_criteria": false
+  },
+  {
+   "group": "lake (S2 + S1)",
+   "auc_all_days": 0.97,
+   "auc_lake_present": 0.701,
+   "caught": "4 of 4",
+   "caught_ci95": "0.51 to 1.00",
+   "n_caught": 4,
+   "n_tested": 4,
+   "n_outbursts": 4,
+   "alert_rate_other_days": 0.04,
+   "alert_days_quiet_seasons": "0 of 1826",
+   "median_lead_days": 36.0,
+   "scored_days": 3242,
+   "auc_lake_present_ci95": "0.40 to 0.95",
+   "meets_criteria": false
+  },
+  {
+   "group": "catchment drivers",
+   "auc_all_days": 0.945,
+   "auc_lake_present": 0.796,
+   "caught": "4 of 4",
+   "caught_ci95": "0.51 to 1.00",
+   "n_caught": 4,
+   "n_tested": 4,
+   "n_outbursts": 4,
+   "alert_rate_other_days": 0.15,
+   "alert_days_quiet_seasons": "274 of 1826",
+   "median_lead_days": 57.5,
+   "scored_days": 3242,
+   "auc_lake_present_ci95": "0.64 to 0.91",
+   "meets_criteria": false
+  },
+  {
+   "group": "surface anomalies (Shisper)",
+   "auc_all_days": 0.516,
+   "auc_lake_present": 0.588,
+   "caught": "2 of 4",
+   "caught_ci95": "0.15 to 0.85",
+   "n_caught": 2,
+   "n_tested": 4,
+   "n_outbursts": 4,
+   "alert_rate_other_days": 0.205,
+   "alert_days_quiet_seasons": "248 of 1826",
+   "median_lead_days": 27.5,
+   "scored_days": 3242,
+   "auc_lake_present_ci95": "0.45 to 0.86",
+   "meets_criteria": false
+  },
+  {
+   "group": "lake + drivers",
+   "auc_all_days": 0.969,
+   "auc_lake_present": 0.731,
+   "caught": "4 of 4",
+   "caught_ci95": "0.51 to 1.00",
+   "n_caught": 4,
+   "n_tested": 4,
+   "n_outbursts": 4,
+   "alert_rate_other_days": 0.046,
+   "alert_days_quiet_seasons": "8 of 1826",
+   "median_lead_days": 35.5,
+   "scored_days": 3242,
+   "auc_lake_present_ci95": "0.42 to 0.98",
+   "meets_criteria": false
+  },
+  {
+   "group": "all variables",
+   "auc_all_days": 0.967,
+   "auc_lake_present": 0.726,
+   "caught": "4 of 4",
+   "caught_ci95": "0.51 to 1.00",
+   "n_caught": 4,
+   "n_tested": 4,
+   "n_outbursts": 4,
+   "alert_rate_other_days": 0.068,
+   "alert_days_quiet_seasons": "12 of 1826",
+   "median_lead_days": 44.5,
+   "scored_days": 3242,
+   "auc_lake_present_ci95": "0.43 to 0.97",
+   "meets_criteria": false
+  },
+  {
+   "group": "lake-area rule",
+   "auc_all_days": 0.844,
+   "auc_lake_present": 0.562,
+   "caught": "3 of 4",
+   "caught_ci95": "0.30 to 0.95",
+   "n_caught": 3,
+   "n_tested": 4,
+   "n_outbursts": 4,
+   "alert_rate_other_days": 0.061,
+   "alert_days_quiet_seasons": "0 of 1826",
+   "median_lead_days": 42.0,
+   "scored_days": 3242,
+   "auc_lake_present_ci95": "0.35 to 0.75",
+   "meets_criteria": false
+  }
+ ],
+ "lake_rule_thresholds_km2": {
+  "seasons held out | season 2017 | shisper": 0.039,
+  "seasons held out | season 2017 | khurdopin": 0.0074,
+  "seasons held out | season 2017 | kyagar": 0.6138,
+  "seasons held out | season 2018 | shisper": 0.039,
+  "seasons held out | season 2018 | khurdopin": 0.055,
+  "seasons held out | season 2018 | kyagar": 0.6138,
+  "seasons held out | season 2019 | shisper": 0.039,
+  "seasons held out | season 2019 | khurdopin": 0.0074,
+  "seasons held out | season 2019 | kyagar": 1.3485,
+  "seasons held out | season 2020 | shisper": 0.039,
+  "seasons held out | season 2020 | khurdopin": 0.0074,
+  "seasons held out | season 2020 | kyagar": 0.6138,
+  "seasons held out | season 2021 | shisper": 0.0669,
+  "seasons held out | season 2021 | khurdopin": 0.0074,
+  "seasons held out | season 2021 | kyagar": 0.6138,
+  "seasons held out | season 2022 | shisper": 0.039,
+  "seasons held out | season 2022 | khurdopin": 0.0074,
+  "seasons held out | season 2022 | kyagar": 0.6138,
+  "seasons held out | season 2023 | shisper": 0.039,
+  "seasons held out | season 2023 | khurdopin": 0.0074,
+  "seasons held out | season 2023 | kyagar": 0.6138,
+  "seasons held out | season 2024 | shisper": 0.039,
+  "seasons held out | season 2024 | khurdopin": 0.0074,
+  "seasons held out | season 2024 | kyagar": 0.6138,
+  "seasons held out | season 2025 | shisper": 0.039,
+  "seasons held out | season 2025 | khurdopin": 0.0074,
+  "seasons held out | season 2025 | kyagar": 0.6138,
+  "forward in time | season 2018 | shisper": null,
+  "forward in time | season 2018 | khurdopin": null,
+  "forward in time | season 2018 | kyagar": null,
+  "forward in time | season 2019 | shisper": null,
+  "forward in time | season 2019 | khurdopin": 0.0074,
+  "forward in time | season 2019 | kyagar": 1.3485,
+  "forward in time | season 2020 | shisper": 0.0762,
+  "forward in time | season 2020 | khurdopin": 0.0074,
+  "forward in time | season 2020 | kyagar": 0.6138,
+  "forward in time | season 2021 | shisper": 0.0762,
+  "forward in time | season 2021 | khurdopin": 0.0074,
+  "forward in time | season 2021 | kyagar": 0.6138,
+  "forward in time | season 2022 | shisper": 0.039,
+  "forward in time | season 2022 | khurdopin": 0.0074,
+  "forward in time | season 2022 | kyagar": 0.6138,
+  "forward in time | season 2023 | shisper": 0.039,
+  "forward in time | season 2023 | khurdopin": 0.0074,
+  "forward in time | season 2023 | kyagar": 0.6138,
+  "forward in time | season 2024 | shisper": 0.039,
+  "forward in time | season 2024 | khurdopin": 0.0074,
+  "forward in time | season 2024 | kyagar": 0.6138,
+  "forward in time | season 2025 | shisper": 0.039,
+  "forward in time | season 2025 | khurdopin": 0.0074,
+  "forward in time | season 2025 | kyagar": 0.6138,
+  "lakes held out | Shisper | shisper": null,
+  "lakes held out | Khurdopin | khurdopin": null,
+  "lakes held out | Kyagar | kyagar": null
+ },
+ "folds": [
+  {
+   "design": "seasons held out",
+   "fold": "season 2017",
+   "train_seasons": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "test_seasons": [
+    2017
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "seasons held out",
+   "fold": "season 2018",
+   "train_seasons": [
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "test_seasons": [
+    2018
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "seasons held out",
+   "fold": "season 2019",
+   "train_seasons": [
+    2017,
+    2018,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "test_seasons": [
+    2019
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "seasons held out",
+   "fold": "season 2020",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "test_seasons": [
+    2020
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "seasons held out",
+   "fold": "season 2021",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "test_seasons": [
+    2021
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "seasons held out",
+   "fold": "season 2022",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2023,
+    2024,
+    2025
+   ],
+   "test_seasons": [
+    2022
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "seasons held out",
+   "fold": "season 2023",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025
+   ],
+   "test_seasons": [
+    2023
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "seasons held out",
+   "fold": "season 2024",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ],
+   "test_seasons": [
+    2024
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "seasons held out",
+   "fold": "season 2025",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "test_seasons": [
+    2025
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "forward in time",
+   "fold": "season 2019",
+   "train_seasons": [
+    2017,
+    2018
+   ],
+   "test_seasons": [
+    2019
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "forward in time",
+   "fold": "season 2020",
+   "train_seasons": [
+    2017,
+    2018,
+    2019
+   ],
+   "test_seasons": [
+    2020
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "forward in time",
+   "fold": "season 2021",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020
+   ],
+   "test_seasons": [
+    2021
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "forward in time",
+   "fold": "season 2022",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "test_seasons": [
+    2022
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "forward in time",
+   "fold": "season 2023",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "test_seasons": [
+    2023
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "forward in time",
+   "fold": "season 2024",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "test_seasons": [
+    2024
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "forward in time",
+   "fold": "season 2025",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "test_seasons": [
+    2025
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin",
+    "kyagar",
+    "shisper"
+   ]
+  },
+  {
+   "design": "lakes held out",
+   "fold": "Shisper",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "test_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "kyagar"
+   ],
+   "test_lakes": [
+    "shisper"
+   ]
+  },
+  {
+   "design": "lakes held out",
+   "fold": "Khurdopin",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "test_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "train_lakes": [
+    "kyagar",
+    "shisper"
+   ],
+   "test_lakes": [
+    "khurdopin"
+   ]
+  },
+  {
+   "design": "lakes held out",
+   "fold": "Kyagar",
+   "train_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "test_seasons": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "train_lakes": [
+    "khurdopin",
+    "shisper"
+   ],
+   "test_lakes": [
+    "kyagar"
+   ]
+  }
+ ],
+ "coefficients": [
+  {
+   "group": "seasonal baseline",
+   "doy_sin_shisper": 8.76,
+   "doy_cos_shisper": -10.089,
+   "doy_sin_khurdopin": 10.534,
+   "doy_cos_khurdopin": -6.432,
+   "doy_sin_kyagar": -5.021,
+   "doy_cos_kyagar": -11.23
+  },
+  {
+   "group": "lake (S2)",
+   "lake_area": 4.378,
+   "lake_depth": -1.72,
+   "lake_vol_growth": -0.096,
+   "lake_max_season": -0.158
+  },
+  {
+   "group": "lake (S2 + S1)",
+   "lake_area": 4.5,
+   "lake_depth": -1.85,
+   "lake_vol_growth": -0.14,
+   "lake_max_season": -0.143,
+   "s1_dark": 0.135
+  },
+  {
+   "group": "catchment drivers",
+   "pdd_cum": -1.882,
+   "pdd_7": -1.401,
+   "sw_abs_7": 1.548,
+   "rain_7": 0.879,
+   "rain_cum": 7.192,
+   "snowfall_cum": 2.122,
+   "melt_cum": -2.515,
+   "runoff_cum": -9.012,
+   "snow_frac": -0.271
+  },
+  {
+   "group": "surface anomalies (Shisper)",
+   "vel_anom": 0.517,
+   "temp_anom": -1.386
+  },
+  {
+   "group": "lake + drivers",
+   "lake_area": 3.698,
+   "lake_depth": -1.293,
+   "lake_vol_growth": -0.517,
+   "lake_max_season": -0.602,
+   "pdd_cum": -4.102,
+   "pdd_7": -0.144,
+   "sw_abs_7": 2.516,
+   "rain_7": -0.338,
+   "rain_cum": 4.288,
+   "snowfall_cum": 0.312,
+   "melt_cum": -1.063,
+   "runoff_cum": -2.418,
+   "snow_frac": 0.554
+  },
+  {
+   "group": "all variables",
+   "lake_area": 3.885,
+   "lake_depth": -1.184,
+   "lake_vol_growth": -0.517,
+   "lake_max_season": -0.945,
+   "s1_dark": -0.474,
+   "pdd_cum": -4.677,
+   "pdd_7": -0.377,
+   "sw_abs_7": 2.366,
+   "rain_7": 0.044,
+   "rain_cum": 4.297,
+   "snowfall_cum": 1.323,
+   "melt_cum": 0.421,
+   "runoff_cum": -2.496,
+   "snow_frac": 0.307,
+   "vel_anom": 1.432,
+   "temp_anom": -0.907
+  }
+ ],
+ "availability": {
+  "khurdopin": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 1.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "kyagar": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 1.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "shisper": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 1.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.69,
+   "temp_anom": 0.43
+  }
+ }
+}

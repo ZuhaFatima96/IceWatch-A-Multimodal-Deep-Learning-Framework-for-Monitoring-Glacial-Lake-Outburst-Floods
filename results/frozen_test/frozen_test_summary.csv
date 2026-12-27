@@ -1,0 +1,41 @@
+scope,group,horizon_days,auc_all_days,auc_lake_present,caught,caught_ci95,n_caught,n_tested,n_outbursts,alert_rate_other_days,alert_days_quiet_seasons,median_lead_days,scored_days,auc_lake_present_ci95
+all test lakes,lake + drivers (frozen),14,0.737,0.775,45 of 114,0.31 to 0.49,45,114,136,0.074,349 of 7302,42.0,46369,0.72 to 0.83
+all test lakes,lake (S2) (frozen),14,0.72,0.78,48 of 114,0.33 to 0.51,48,114,136,0.082,381 of 7302,34.0,46369,0.72 to 0.84
+all test lakes,all variables (frozen),14,0.732,0.766,52 of 114,0.37 to 0.55,52,114,136,0.09,379 of 7302,41.5,46369,0.70 to 0.82
+all test lakes,"lake + drivers (frozen, whole-record scaling)",14,0.719,0.751,49 of 129,0.30 to 0.47,49,129,136,0.065,405 of 8212,40.0,50639,0.69 to 0.82
+all test lakes,lake-area rule (forward),14,0.666,0.683,46 of 93,0.40 to 0.59,46,93,136,0.131,612 of 5481,39.0,32108,0.61 to 0.76
+all test lakes,each lake's own calendar,14,0.814,0.789,96 of 129,0.66 to 0.81,96,129,136,0.271,2371 of 8212,45.5,50639,0.71 to 0.85
+all test lakes,lake + drivers (frozen 14-day model),7,0.733,0.798,27 of 78,0.25 to 0.46,27,78,136,0.08,349 of 7304,45.0,47080,
+all test lakes,each lake's own calendar,7,0.834,0.852,60 of 86,0.59 to 0.78,60,86,136,0.245,1628 of 7302,51.5,41146,
+all test lakes,lake + drivers (frozen 14-day model),30,0.75,0.763,56 of 114,0.40 to 0.58,56,114,136,0.061,349 of 7302,41.5,44968,
+all test lakes,each lake's own calendar,30,0.83,0.778,103 of 129,0.72 to 0.86,103,129,136,0.261,2483 of 8196,57.0,49158,
+Alaska,lake + drivers (frozen),14,0.757,0.768,31 of 62,0.38 to 0.62,31,62,73,0.081,191 of 2191,38.0,22269,0.69 to 0.84
+Alaska,lake (S2) (frozen),14,0.79,0.776,33 of 62,0.41 to 0.65,33,62,73,0.098,209 of 2191,31.0,22269,0.71 to 0.84
+Alaska,all variables (frozen),14,0.761,0.78,37 of 62,0.47 to 0.71,37,62,73,0.095,187 of 2191,39.0,22269,0.71 to 0.84
+Alaska,"lake + drivers (frozen, whole-record scaling)",14,0.742,0.752,34 of 73,0.36 to 0.58,34,73,73,0.058,42 of 2191,34.5,25010,0.66 to 0.83
+Alaska,lake-area rule (forward),14,0.688,0.668,28 of 53,0.40 to 0.66,28,53,73,0.111,15 of 730,36.0,16847,0.57 to 0.75
+Alaska,each lake's own calendar,14,0.865,0.799,63 of 73,0.77 to 0.92,63,73,73,0.245,704 of 2191,47.0,25010,0.73 to 0.87
+Alaska,lake + drivers (frozen 14-day model),7,0.714,0.729,20 of 48,0.29 to 0.56,20,48,73,0.09,191 of 2191,45.0,22449,
+Alaska,each lake's own calendar,7,0.858,0.843,46 of 57,0.69 to 0.89,46,57,73,0.244,327 of 1461,51.5,18746,
+Alaska,lake + drivers (frozen 14-day model),30,0.81,0.811,40 of 62,0.52 to 0.75,40,62,73,0.062,191 of 2191,38.5,21920,
+Alaska,each lake's own calendar,30,0.876,0.805,68 of 73,0.85 to 0.97,68,73,73,0.229,742 of 2191,58.0,24629,
+Patagonia,lake + drivers (frozen),14,0.694,0.696,14 of 52,0.17 to 0.40,14,52,63,0.067,158 of 5111,45.0,24100,0.55 to 0.82
+Patagonia,lake (S2) (frozen),14,0.613,0.721,15 of 52,0.18 to 0.42,15,52,63,0.067,172 of 5111,45.0,24100,0.58 to 0.84
+Patagonia,all variables (frozen),14,0.677,0.68,15 of 52,0.18 to 0.42,15,52,63,0.086,192 of 5111,45.0,24100,0.53 to 0.81
+Patagonia,"lake + drivers (frozen, whole-record scaling)",14,0.68,0.704,15 of 56,0.17 to 0.40,15,56,63,0.071,363 of 6021,42.0,25629,0.58 to 0.81
+Patagonia,lake-area rule (forward),14,0.631,0.723,18 of 40,0.31 to 0.60,18,40,63,0.152,597 of 4751,48.5,15261,0.59 to 0.83
+Patagonia,each lake's own calendar,14,0.713,0.731,33 of 56,0.46 to 0.71,33,56,63,0.296,1667 of 6021,36.0,25629,0.60 to 0.84
+Patagonia,lake + drivers (frozen 14-day model),7,0.723,0.844,7 of 30,0.12 to 0.41,7,30,63,0.07,158 of 5113,45.0,24631,
+Patagonia,each lake's own calendar,7,0.723,0.774,14 of 29,0.31 to 0.66,14,29,63,0.247,1301 of 5841,50.5,22400,
+Patagonia,lake + drivers (frozen 14-day model),30,0.674,0.636,16 of 52,0.20 to 0.44,16,52,63,0.06,158 of 5111,44.0,23048,
+Patagonia,each lake's own calendar,30,0.749,0.719,35 of 56,0.49 to 0.74,35,56,63,0.291,1741 of 6005,42.0,24529,
+without Laguna Viedma,lake + drivers (frozen),14,0.737,0.782,45 of 110,0.32 to 0.50,45,110,132,0.078,349 of 6388,42.0,43462,0.73 to 0.84
+without Laguna Viedma,lake (S2) (frozen),14,0.726,0.792,48 of 110,0.35 to 0.53,48,110,132,0.084,381 of 6388,34.0,43462,0.74 to 0.85
+without Laguna Viedma,all variables (frozen),14,0.732,0.77,52 of 110,0.38 to 0.57,52,110,132,0.095,379 of 6388,41.5,43462,0.71 to 0.84
+without Laguna Viedma,"lake + drivers (frozen, whole-record scaling)",14,0.72,0.761,49 of 125,0.31 to 0.48,49,125,132,0.064,263 of 7116,40.0,47550,0.69 to 0.82
+without Laguna Viedma,lake-area rule (forward),14,0.674,0.719,45 of 91,0.39 to 0.60,45,91,132,0.119,303 of 4567,39.0,29843,0.64 to 0.79
+without Laguna Viedma,each lake's own calendar,14,0.819,0.806,94 of 125,0.67 to 0.82,94,125,132,0.27,2016 of 7116,45.5,47550,0.73 to 0.87
+without Laguna Viedma,lake + drivers (frozen 14-day model),7,0.728,0.78,27 of 77,0.25 to 0.46,27,77,132,0.084,349 of 6390,45.0,44134,
+without Laguna Viedma,each lake's own calendar,7,0.83,0.856,60 of 86,0.59 to 0.78,60,86,132,0.252,1444 of 6206,51.5,38377,
+without Laguna Viedma,lake + drivers (frozen 14-day model),30,0.757,0.782,56 of 110,0.42 to 0.60,56,110,132,0.064,349 of 6388,41.5,42141,
+without Laguna Viedma,each lake's own calendar,30,0.836,0.797,101 of 125,0.73 to 0.87,101,125,132,0.26,2122 of 7100,57.0,46149,

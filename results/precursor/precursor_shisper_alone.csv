@@ -1,0 +1,9 @@
+group,auc_all_days,auc_lake_present,caught,caught_ci95,n_caught,n_tested,n_outbursts,alert_rate_other_days,alert_days_quiet_seasons,median_lead_days,scored_days,auc_lake_present_ci95,meets_criteria
+seasonal baseline,0.885,0.81,4 of 4,0.51 to 1.00,4,4,4,0.195,379 of 1826,38.0,3242,0.44 to 0.98,False
+lake (S2),0.971,0.704,4 of 4,0.51 to 1.00,4,4,4,0.044,0 of 1826,43.5,3242,0.38 to 0.96,False
+lake (S2 + S1),0.97,0.701,4 of 4,0.51 to 1.00,4,4,4,0.04,0 of 1826,36.0,3242,0.40 to 0.95,False
+catchment drivers,0.945,0.796,4 of 4,0.51 to 1.00,4,4,4,0.15,274 of 1826,57.5,3242,0.64 to 0.91,False
+surface anomalies (Shisper),0.516,0.588,2 of 4,0.15 to 0.85,2,4,4,0.205,248 of 1826,27.5,3242,0.45 to 0.86,False
+lake + drivers,0.969,0.731,4 of 4,0.51 to 1.00,4,4,4,0.046,8 of 1826,35.5,3242,0.42 to 0.98,False
+all variables,0.967,0.726,4 of 4,0.51 to 1.00,4,4,4,0.068,12 of 1826,44.5,3242,0.43 to 0.97,False
+lake-area rule,0.844,0.562,3 of 4,0.30 to 0.95,3,4,4,0.061,0 of 1826,42.0,3242,0.35 to 0.75,False

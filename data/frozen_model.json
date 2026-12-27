@@ -1,0 +1,173 @@
+{
+ "created": "2026-12-25",
+ "purpose": "IceWatch frozen precursor model for the pre-registered test on new ice-dammed lakes",
+ "trained_on": {
+  "lakes": [
+   "shisper",
+   "khurdopin",
+   "kyagar",
+   "merzbacher"
+  ],
+  "file": "precursor_with_merzbacher/precursor_daily.csv (notebook 50, run of 25 Dec 2026)",
+  "file_sha256": "b8a058d46224f60f4c793b010e5111ab4bc801a9ed526b2f352edfaaf538d3ef",
+  "days": 13148,
+  "scored_days": 12814,
+  "positive_days": 186,
+  "outbursts": 17
+ },
+ "software": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "sklearn": "1.9.1"
+ },
+ "settings": {
+  "horizon_days": 14,
+  "threshold": 0.5,
+  "C": 1.0,
+  "class_weight": "balanced",
+  "imputer": "mean (keep_empty_features)",
+  "solver": "lbfgs",
+  "max_iter": 2000,
+  "min_varied": 0.01,
+  "lake_present_km2": 0.05,
+  "lead_window_days": 60,
+  "growth_lag_days": 30,
+  "lapse_rate_c_per_km": 6.5
+ },
+ "scaling": "Each variable is standardised within its lake: minus the mean and divided by the standard deviation of the reference days; a variable with zero spread, or varying on under 1 % of reference days, becomes missing and is filled with the imputer mean below. Development lakes: reference = all of that lake's days. New lakes (pre-registered): reference = that lake's days in earlier seasons only; the first season is not scored.",
+ "seasons": "1 October to 30 September in the northern hemisphere, 1 April to 31 March in the southern, labelled by the year in which the season ends",
+ "apply": "p = 1 / (1 + exp(-(z . weights + intercept))), z = scaled variables with missing values set to imputer_means; alert when p >= threshold",
+ "primary": "lake + drivers",
+ "groups": {
+  "lake + drivers": {
+   "variables": [
+    "lake_area",
+    "lake_depth",
+    "lake_vol_growth",
+    "lake_max_season",
+    "pdd_cum",
+    "pdd_7",
+    "sw_abs_7",
+    "rain_7",
+    "rain_cum",
+    "snowfall_cum",
+    "melt_cum",
+    "runoff_cum",
+    "snow_frac"
+   ],
+   "weights": [
+    2.9342361115,
+    -0.6290200396,
+    -0.3287179055,
+    -0.3659238424,
+    -2.284894645,
+    -0.4056186987,
+    1.7842292623,
+    0.3572684821,
+    1.8556431944,
+    0.7006697139,
+    2.9396758129,
+    -3.7673099316,
+    0.3307689293
+   ],
+   "intercept": -4.2090888272,
+   "imputer_means": [
+    -0.0500753352,
+    -0.0438833346,
+    -0.0343826023,
+    -0.0226405254,
+    -0.0015835143,
+    -0.0146438965,
+    -0.0105579812,
+    -0.0111653149,
+    0.0015076275,
+    -0.0123672745,
+    -0.0054403239,
+    -0.0047640303,
+    0.003421731
+   ],
+   "in_sample_alert_rate_other_days": 0.0392
+  },
+  "lake (S2)": {
+   "variables": [
+    "lake_area",
+    "lake_depth",
+    "lake_vol_growth",
+    "lake_max_season"
+   ],
+   "weights": [
+    3.2496339519,
+    -0.7961389917,
+    -0.2915851259,
+    -0.2070768616
+   ],
+   "intercept": -2.5775533061,
+   "imputer_means": [
+    -0.0500753352,
+    -0.0438833346,
+    -0.0343826023,
+    -0.0226405254
+   ],
+   "in_sample_alert_rate_other_days": 0.0524
+  },
+  "all variables": {
+   "variables": [
+    "lake_area",
+    "lake_depth",
+    "lake_vol_growth",
+    "lake_max_season",
+    "s1_dark",
+    "pdd_cum",
+    "pdd_7",
+    "sw_abs_7",
+    "rain_7",
+    "rain_cum",
+    "snowfall_cum",
+    "melt_cum",
+    "runoff_cum",
+    "snow_frac",
+    "vel_anom",
+    "temp_anom"
+   ],
+   "weights": [
+    3.1249518854,
+    -0.5566315213,
+    -0.2957298762,
+    -0.7084475837,
+    -0.2918627386,
+    -2.4482528615,
+    -0.4308217736,
+    1.7200612463,
+    0.3521372509,
+    1.7139563566,
+    1.2347694339,
+    4.6859966417,
+    -4.9174314029,
+    0.2836444581,
+    1.5369533615,
+    -1.1070751935
+   ],
+   "intercept": -4.5505112699,
+   "imputer_means": [
+    -0.0500753352,
+    -0.0438833346,
+    -0.0343826023,
+    -0.0226405254,
+    -0.0285564062,
+    -0.0015835143,
+    -0.0146438965,
+    -0.0105579812,
+    -0.0111653149,
+    0.0015076275,
+    -0.0123672745,
+    -0.0054403239,
+    -0.0047640303,
+    0.003421731,
+    0.0156983472,
+    0.0061789585
+   ],
+   "in_sample_alert_rate_other_days": 0.039
+  }
+ }
+}

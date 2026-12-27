@@ -15,3 +15,7 @@ requests
 pystac-client
 planetary-computer
 odc-stac
+earthengine-api
+earthaccess
+geopandas
+pyogrio

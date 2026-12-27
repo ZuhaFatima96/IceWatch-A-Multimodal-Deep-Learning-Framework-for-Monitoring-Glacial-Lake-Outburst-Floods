@@ -1,0 +1,70 @@
+design,group,horizon_days,auc_all_days,auc_lake_present,caught,caught_ci95,n_caught,n_tested,n_outbursts,alert_rate_other_days,alert_days_quiet_seasons,median_lead_days,scored_days,auc_lake_present_ci95,meets_criteria
+seasons held out,seasonal baseline,14,0.93,0.903,17 of 17,0.82 to 1.00,17,17,17,0.158,1018 of 5845,31.0,12814,0.82 to 0.96,False
+seasons held out,seasonal baseline,7,0.913,0.883,16 of 16,0.81 to 1.00,16,16,17,0.165,1049 of 5845,28.0,12852,,False
+seasons held out,seasonal baseline,30,0.939,0.921,17 of 17,0.82 to 1.00,17,17,17,0.151,1057 of 5845,42.0,12734,,False
+seasons held out,lake (S2),14,0.976,0.895,16 of 17,0.73 to 0.99,16,17,17,0.053,0 of 5845,37.0,12814,0.78 to 0.96,False
+seasons held out,lake (S2),7,0.968,0.873,15 of 16,0.72 to 0.99,15,16,17,0.063,0 of 5845,35.0,12852,,False
+seasons held out,lake (S2),30,0.94,0.9,16 of 17,0.73 to 0.99,16,17,17,0.055,0 of 5845,39.5,12734,,False
+seasons held out,lake (S2 + S1),14,0.975,0.89,16 of 17,0.73 to 0.99,16,17,17,0.053,0 of 5845,37.0,12814,0.78 to 0.96,False
+seasons held out,lake (S2 + S1),7,0.967,0.867,14 of 16,0.64 to 0.97,14,16,17,0.061,0 of 5845,37.0,12852,,False
+seasons held out,lake (S2 + S1),30,0.939,0.9,16 of 17,0.73 to 0.99,16,17,17,0.056,0 of 5845,39.0,12734,,False
+seasons held out,catchment drivers,14,0.859,0.781,15 of 17,0.66 to 0.97,15,17,17,0.219,1361 of 5845,52.0,12814,0.66 to 0.87,False
+seasons held out,catchment drivers,7,0.867,0.783,13 of 16,0.57 to 0.93,13,16,17,0.206,1310 of 5845,53.0,12852,,False
+seasons held out,catchment drivers,30,0.875,0.822,17 of 17,0.82 to 1.00,17,17,17,0.212,1377 of 5845,56.0,12734,,False
+seasons held out,surface anomalies (Shisper),14,0.516,0.588,2 of 4,0.15 to 0.85,2,4,17,0.205,248 of 1826,27.5,3242,0.45 to 0.86,False
+seasons held out,surface anomalies (Shisper),7,0.552,0.593,2 of 4,0.15 to 0.85,2,4,17,0.23,296 of 1826,27.5,3249,,False
+seasons held out,surface anomalies (Shisper),30,0.519,0.628,3 of 4,0.30 to 0.95,3,4,17,0.186,230 of 1826,26.0,3226,,False
+seasons held out,lake + drivers,14,0.963,0.922,16 of 17,0.73 to 0.99,16,17,17,0.042,24 of 5845,40.5,12814,0.83 to 0.97,True
+seasons held out,lake + drivers,7,0.946,0.89,14 of 16,0.64 to 0.97,14,16,17,0.053,33 of 5845,39.0,12852,,False
+seasons held out,lake + drivers,30,0.975,0.941,16 of 17,0.73 to 0.99,16,17,17,0.058,98 of 5845,42.0,12734,,False
+seasons held out,all variables,14,0.943,0.925,16 of 17,0.73 to 0.99,16,17,17,0.047,39 of 5845,39.0,12814,0.84 to 0.97,True
+seasons held out,all variables,7,0.911,0.904,14 of 16,0.64 to 0.97,14,16,17,0.059,59 of 5845,39.5,12852,,False
+seasons held out,all variables,30,0.977,0.955,16 of 17,0.73 to 0.99,16,17,17,0.058,89 of 5845,40.0,12734,,False
+forward in time,seasonal baseline,14,0.864,0.834,13 of 16,0.57 to 0.93,13,16,17,0.157,939 of 5480,31.0,11419,0.75 to 0.92,False
+forward in time,seasonal baseline,7,0.821,0.797,12 of 15,0.55 to 0.93,12,15,17,0.162,959 of 5480,30.5,11443,,False
+forward in time,seasonal baseline,30,0.885,0.852,13 of 16,0.57 to 0.93,13,16,17,0.149,972 of 5480,40.0,11371,,False
+forward in time,lake (S2),14,0.847,0.834,13 of 16,0.57 to 0.93,13,16,17,0.032,0 of 5480,34.0,11419,0.69 to 0.96,False
+forward in time,lake (S2),7,0.797,0.781,11 of 15,0.48 to 0.89,11,15,17,0.037,0 of 5480,35.0,11443,,False
+forward in time,lake (S2),30,0.865,0.877,14 of 16,0.64 to 0.97,14,16,17,0.035,0 of 5480,39.5,11371,,False
+forward in time,lake (S2 + S1),14,0.86,0.849,14 of 16,0.64 to 0.97,14,16,17,0.03,0 of 5480,33.0,11419,0.72 to 0.95,True
+forward in time,lake (S2 + S1),7,0.796,0.782,10 of 15,0.42 to 0.85,10,15,17,0.034,0 of 5480,37.0,11443,,False
+forward in time,lake (S2 + S1),30,0.864,0.882,14 of 16,0.64 to 0.97,14,16,17,0.031,0 of 5480,38.0,11371,,False
+forward in time,catchment drivers,14,0.768,0.775,13 of 16,0.57 to 0.93,13,16,17,0.195,1245 of 5480,53.0,11419,0.68 to 0.87,False
+forward in time,catchment drivers,7,0.73,0.771,12 of 15,0.55 to 0.93,12,15,17,0.184,1151 of 5480,48.0,11443,,False
+forward in time,catchment drivers,30,0.811,0.818,14 of 16,0.64 to 0.97,14,16,17,0.181,1250 of 5480,44.0,11371,,False
+forward in time,surface anomalies (Shisper),14,0.442,0.538,1 of 3,0.06 to 0.79,1,3,17,0.179,257 of 1096,31.0,2147,0.04 to 0.88,False
+forward in time,surface anomalies (Shisper),7,0.443,0.555,1 of 3,0.06 to 0.79,1,3,17,0.198,317 of 1096,29.0,2154,,False
+forward in time,surface anomalies (Shisper),30,0.492,0.525,2 of 3,0.21 to 0.94,2,3,17,0.164,232 of 1096,31.0,2131,,False
+forward in time,lake + drivers,14,0.824,0.839,13 of 16,0.57 to 0.93,13,16,17,0.041,149 of 5480,39.0,11419,0.69 to 0.96,True
+forward in time,lake + drivers,7,0.782,0.788,11 of 15,0.48 to 0.89,11,15,17,0.044,135 of 5480,39.0,11443,,False
+forward in time,lake + drivers,30,0.923,0.92,14 of 16,0.64 to 0.97,14,16,17,0.035,200 of 5480,35.5,11371,,False
+forward in time,all variables,14,0.827,0.851,13 of 16,0.57 to 0.93,13,16,17,0.049,140 of 5480,32.0,11419,0.69 to 0.96,True
+forward in time,all variables,7,0.801,0.822,11 of 15,0.48 to 0.89,11,15,17,0.05,97 of 5480,39.0,11443,,False
+forward in time,all variables,30,0.916,0.934,14 of 16,0.64 to 0.97,14,16,17,0.041,177 of 5480,35.5,11371,,False
+lakes held out,seasonal baseline,14,0.422,0.373,0 of 17,0.00 to 0.18,0,17,17,0.0,0 of 5845,,12814,0.22 to 0.55,False
+lakes held out,seasonal baseline,7,0.43,0.373,0 of 16,0.00 to 0.19,0,16,17,0.0,0 of 5845,,12852,,False
+lakes held out,seasonal baseline,30,0.412,0.319,0 of 17,0.00 to 0.18,0,17,17,0.0,0 of 5845,,12734,,False
+lakes held out,lake (S2),14,0.981,0.917,16 of 17,0.73 to 0.99,16,17,17,0.052,0 of 5845,38.0,12814,0.81 to 0.97,False
+lakes held out,lake (S2),7,0.969,0.881,14 of 16,0.64 to 0.97,14,16,17,0.062,0 of 5845,37.0,12852,,False
+lakes held out,lake (S2),30,0.947,0.909,16 of 17,0.73 to 0.99,16,17,17,0.044,0 of 5845,40.5,12734,,False
+lakes held out,lake (S2 + S1),14,0.98,0.911,16 of 17,0.73 to 0.99,16,17,17,0.052,0 of 5845,39.0,12814,0.81 to 0.97,False
+lakes held out,lake (S2 + S1),7,0.969,0.874,13 of 16,0.57 to 0.93,13,16,17,0.058,0 of 5845,39.0,12852,,False
+lakes held out,lake (S2 + S1),30,0.942,0.895,16 of 17,0.73 to 0.99,16,17,17,0.047,0 of 5845,42.0,12734,,False
+lakes held out,catchment drivers,14,0.584,0.532,7 of 17,0.22 to 0.64,7,17,17,0.201,1410 of 5845,45.0,12814,0.34 to 0.71,False
+lakes held out,catchment drivers,7,0.701,0.638,7 of 16,0.23 to 0.67,7,16,17,0.196,1361 of 5845,56.0,12852,,False
+lakes held out,catchment drivers,30,0.574,0.505,9 of 17,0.31 to 0.74,9,17,17,0.208,1488 of 5845,60.0,12734,,False
+lakes held out,lake + drivers,14,0.945,0.888,13 of 17,0.53 to 0.90,13,17,17,0.036,12 of 5845,42.0,12814,0.78 to 0.95,True
+lakes held out,lake + drivers,7,0.881,0.81,9 of 16,0.33 to 0.77,9,16,17,0.045,49 of 5845,39.0,12852,,False
+lakes held out,lake + drivers,30,0.905,0.785,12 of 17,0.47 to 0.87,12,17,17,0.037,53 of 5845,40.5,12734,,False
+lakes held out,all variables,14,0.947,0.905,14 of 17,0.59 to 0.94,14,17,17,0.035,7 of 5845,40.5,12814,0.81 to 0.96,True
+lakes held out,all variables,7,0.893,0.838,8 of 16,0.28 to 0.72,8,16,17,0.04,34 of 5845,35.5,12852,,False
+lakes held out,all variables,30,0.933,0.829,12 of 17,0.47 to 0.87,12,17,17,0.028,15 of 5845,40.5,12734,,False
+seasons held out,lake-area rule,14,0.878,0.82,14 of 17,0.59 to 0.94,14,17,17,0.04,0 of 5845,39.0,12814,0.70 to 0.93,False
+seasons held out,lake-area rule,7,0.835,0.781,13 of 16,0.57 to 0.93,13,16,17,0.049,0 of 5845,39.0,12852,,False
+seasons held out,lake-area rule,30,0.9,0.874,15 of 17,0.66 to 0.97,15,17,17,0.023,0 of 5845,39.0,12734,,False
+forward in time,lake-area rule,14,0.877,0.84,11 of 13,0.58 to 0.96,11,13,17,0.02,0 of 5115,32.0,10062,0.71 to 0.95,True
+forward in time,lake-area rule,7,0.823,0.77,9 of 12,0.47 to 0.91,9,12,17,0.028,0 of 5115,32.0,10079,,False
+forward in time,lake-area rule,30,0.855,0.857,11 of 13,0.58 to 0.96,11,13,17,0.006,0 of 5115,32.0,10030,,False
+lakes held out,lake-area rule,14,,,0 of 0,,0,0,17,,0 of 0,,0,,False
+lakes held out,lake-area rule,7,,,0 of 0,,0,0,17,,0 of 0,,0,,False
+lakes held out,lake-area rule,30,,,0 of 0,,0,0,17,,0 of 0,,0,,False

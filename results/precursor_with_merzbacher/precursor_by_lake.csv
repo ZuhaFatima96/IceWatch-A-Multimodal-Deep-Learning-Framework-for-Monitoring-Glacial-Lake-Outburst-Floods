@@ -1,0 +1,33 @@
+lake,group,auc_all_days,auc_lake_present,caught,caught_ci95,n_caught,n_tested,n_outbursts,alert_rate_other_days,alert_days_quiet_seasons,median_lead_days,scored_days
+Shisper,seasonal baseline,0.885,0.815,4 of 4,0.51 to 1.00,4,4,4,0.189,367 of 1826,36.5,3242
+Khurdopin,seasonal baseline,0.948,0.773,3 of 3,0.44 to 1.00,3,3,3,0.146,298 of 1827,31.0,3142
+Kyagar,seasonal baseline,0.887,0.888,2 of 2,0.34 to 1.00,2,2,2,0.138,353 of 2192,29.5,3256
+Merzbacher,seasonal baseline,0.951,0.921,8 of 8,0.68 to 1.00,8,8,8,0.159,0 of 0,30.5,3174
+Shisper,lake (S2),0.968,0.675,4 of 4,0.51 to 1.00,4,4,4,0.052,0 of 1826,38.5,3242
+Khurdopin,lake (S2),0.995,0.888,2 of 3,0.21 to 0.94,2,3,3,0.01,0 of 1827,29.0,3142
+Kyagar,lake (S2),0.964,0.916,2 of 2,0.34 to 1.00,2,2,2,0.07,0 of 2192,23.5,3256
+Merzbacher,lake (S2),0.985,0.942,8 of 8,0.68 to 1.00,8,8,8,0.079,0 of 0,37.0,3174
+Shisper,lake (S2 + S1),0.968,0.676,4 of 4,0.51 to 1.00,4,4,4,0.052,0 of 1826,38.5,3242
+Khurdopin,lake (S2 + S1),0.995,0.888,2 of 3,0.21 to 0.94,2,3,3,0.01,0 of 1827,29.0,3142
+Kyagar,lake (S2 + S1),0.953,0.89,2 of 2,0.34 to 1.00,2,2,2,0.069,0 of 2192,23.5,3256
+Merzbacher,lake (S2 + S1),0.985,0.943,8 of 8,0.68 to 1.00,8,8,8,0.079,0 of 0,37.0,3174
+Shisper,catchment drivers,0.917,0.883,4 of 4,0.51 to 1.00,4,4,4,0.204,381 of 1826,48.5,3242
+Khurdopin,catchment drivers,0.731,0.542,2 of 3,0.21 to 0.94,2,3,3,0.267,505 of 1827,9.5,3142
+Kyagar,catchment drivers,0.821,0.749,2 of 2,0.34 to 1.00,2,2,2,0.223,475 of 2192,60.0,3256
+Merzbacher,catchment drivers,0.904,0.77,7 of 8,0.53 to 0.98,7,8,8,0.184,0 of 0,54.0,3174
+Shisper,surface anomalies (Shisper),0.516,0.588,2 of 4,0.15 to 0.85,2,4,4,0.205,248 of 1826,27.5,3242
+Khurdopin,surface anomalies (Shisper),,,0 of 0,,0,0,3,,0 of 0,,0
+Kyagar,surface anomalies (Shisper),,,0 of 0,,0,0,2,,0 of 0,,0
+Merzbacher,surface anomalies (Shisper),,,0 of 0,,0,0,8,,0 of 0,,0
+Shisper,lake + drivers,0.972,0.729,4 of 4,0.51 to 1.00,4,4,4,0.041,0 of 1826,35.5,3242
+Khurdopin,lake + drivers,0.864,0.867,2 of 3,0.21 to 0.94,2,3,3,0.02,11 of 1827,29.0,3142
+Kyagar,lake + drivers,0.99,0.98,2 of 2,0.34 to 1.00,2,2,2,0.022,13 of 2192,24.5,3256
+Merzbacher,lake + drivers,0.975,0.903,8 of 8,0.68 to 1.00,8,8,8,0.084,0 of 0,43.0,3174
+Shisper,all variables,0.967,0.732,4 of 4,0.51 to 1.00,4,4,4,0.063,2 of 1826,44.5,3242
+Khurdopin,all variables,0.748,0.86,2 of 3,0.21 to 0.94,2,3,3,0.026,17 of 1827,35.5,3142
+Kyagar,all variables,0.986,0.972,2 of 2,0.34 to 1.00,2,2,2,0.024,20 of 2192,23.5,3256
+Merzbacher,all variables,0.978,0.915,8 of 8,0.68 to 1.00,8,8,8,0.074,0 of 0,42.0,3174
+Shisper,lake-area rule,0.844,0.562,3 of 4,0.30 to 0.95,3,4,4,0.061,0 of 1826,42.0,3242
+Khurdopin,lake-area rule,0.848,0.5,2 of 3,0.21 to 0.94,2,3,3,0.014,0 of 1827,35.5,3142
+Kyagar,lake-area rule,0.745,0.739,1 of 2,0.09 to 0.91,1,2,2,0.01,0 of 2192,39.0,3256
+Merzbacher,lake-area rule,0.954,0.838,8 of 8,0.68 to 1.00,8,8,8,0.078,0 of 0,37.0,3174

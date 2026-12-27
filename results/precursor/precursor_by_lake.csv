@@ -1,0 +1,25 @@
+lake,group,auc_all_days,auc_lake_present,caught,caught_ci95,n_caught,n_tested,n_outbursts,alert_rate_other_days,alert_days_quiet_seasons,median_lead_days,scored_days
+Shisper,seasonal baseline,0.885,0.81,4 of 4,0.51 to 1.00,4,4,4,0.195,379 of 1826,38.0,3242
+Khurdopin,seasonal baseline,0.958,0.951,3 of 3,0.44 to 1.00,3,3,3,0.154,311 of 1827,33.0,3142
+Kyagar,seasonal baseline,0.893,0.894,2 of 2,0.34 to 1.00,2,2,2,0.148,372 of 2192,32.0,3256
+Shisper,lake (S2),0.971,0.704,4 of 4,0.51 to 1.00,4,4,4,0.044,0 of 1826,43.5,3242
+Khurdopin,lake (S2),0.994,0.669,2 of 3,0.21 to 0.94,2,3,3,0.01,0 of 1827,29.0,3142
+Kyagar,lake (S2),0.781,0.737,2 of 2,0.34 to 1.00,2,2,2,0.069,0 of 2192,23.5,3256
+Shisper,lake (S2 + S1),0.97,0.701,4 of 4,0.51 to 1.00,4,4,4,0.04,0 of 1826,36.0,3242
+Khurdopin,lake (S2 + S1),0.995,0.669,2 of 3,0.21 to 0.94,2,3,3,0.01,0 of 1827,29.0,3142
+Kyagar,lake (S2 + S1),0.78,0.737,2 of 2,0.34 to 1.00,2,2,2,0.068,0 of 2192,23.5,3256
+Shisper,catchment drivers,0.945,0.796,4 of 4,0.51 to 1.00,4,4,4,0.15,274 of 1826,57.5,3242
+Khurdopin,catchment drivers,0.83,0.561,2 of 3,0.21 to 0.94,2,3,3,0.176,325 of 1827,10.0,3142
+Kyagar,catchment drivers,0.508,0.467,1 of 2,0.09 to 0.91,1,2,2,0.163,343 of 2192,60.0,3256
+Shisper,surface anomalies (Shisper),0.516,0.588,2 of 4,0.15 to 0.85,2,4,4,0.205,248 of 1826,27.5,3242
+Khurdopin,surface anomalies (Shisper),,,0 of 0,,0,0,3,,0 of 0,,0
+Kyagar,surface anomalies (Shisper),,,0 of 0,,0,0,2,,0 of 0,,0
+Shisper,lake + drivers,0.969,0.731,4 of 4,0.51 to 1.00,4,4,4,0.046,8 of 1826,35.5,3242
+Khurdopin,lake + drivers,0.794,0.75,2 of 3,0.21 to 0.94,2,3,3,0.034,37 of 1827,29.0,3142
+Kyagar,lake + drivers,0.485,0.469,1 of 2,0.09 to 0.91,1,2,2,0.015,30 of 2192,8.0,3256
+Shisper,all variables,0.967,0.726,4 of 4,0.51 to 1.00,4,4,4,0.068,12 of 1826,44.5,3242
+Khurdopin,all variables,0.795,0.686,2 of 3,0.21 to 0.94,2,3,3,0.043,47 of 1827,29.0,3142
+Kyagar,all variables,0.581,0.557,1 of 2,0.09 to 0.91,1,2,2,0.028,36 of 2192,8.0,3256
+Shisper,lake-area rule,0.844,0.562,3 of 4,0.30 to 0.95,3,4,4,0.061,0 of 1826,42.0,3242
+Khurdopin,lake-area rule,0.848,0.5,2 of 3,0.21 to 0.94,2,3,3,0.014,0 of 1827,35.5,3142
+Kyagar,lake-area rule,0.745,0.739,1 of 2,0.09 to 0.91,1,2,2,0.01,0 of 2192,39.0,3256

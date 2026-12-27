@@ -1,0 +1,1114 @@
+{
+ "made": "2026-12-27",
+ "rule": "IceWatch_asia_test.md",
+ "start": "2016-10-01",
+ "end": "2025-09-30",
+ "summary": {
+  "dated": 92,
+  "lakes": 24,
+  "lines": 94,
+  "sha": "333b4346ea91e76a3dbc1049fb4fb3add1ee14013a9d7739d15b5a81d1c631ec",
+  "median_days": 5.0,
+  "optical": 87,
+  "published": 101,
+  "pub_dated": 67,
+  "pub_loose": 12,
+  "pub_unseen": 22,
+  "new": 13,
+  "y2025": 12,
+  "replica": "45 of 114 caught, alerts on 7.4 % of other days, AUC 0.775 against 0.798, with every daily probability within 0.0005"
+ },
+ "lakes": {
+  "karakoram_250": {
+   "label": "Karakoram 250",
+   "lat": 35.453,
+   "lon": 77.465,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2020-08-19",
+     "hi": "2020-08-25",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2021-08-26",
+     "hi": "2021-08-30",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-07-16",
+     "hi": "2022-07-21",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-07-26",
+     "hi": "2023-08-02",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-07-30",
+     "hi": "2024-08-04",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-09",
+     "hi": "2025-07-13",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "karakoram_252": {
+   "label": "Karakoram 252",
+   "lat": 35.476,
+   "lon": 77.513,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2017-07-27",
+     "hi": "2017-08-08",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2018-09-22",
+     "hi": "2018-12-31",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2019-10-03",
+     "hi": "2019-12-31",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2021-08-30",
+     "hi": "2021-09-02",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-09-26",
+     "hi": "2022-10-03",
+     "precise": true,
+     "source": "images",
+     "snow": true
+    },
+    {
+     "lo": "2023-09-22",
+     "hi": "2023-10-01",
+     "precise": true,
+     "source": "images",
+     "snow": true
+    },
+    {
+     "lo": "2024-08-24",
+     "hi": "2024-08-26",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-27",
+     "hi": "2025-07-29",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "karakoram_256": {
+   "label": "Karakoram 256",
+   "lat": 35.507,
+   "lon": 77.522,
+   "radius_m": 900,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2017-07-02",
+     "hi": "2017-07-14",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2018-07-02",
+     "hi": "2018-07-09",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2019-07-15",
+     "hi": "2019-07-22",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2020-07-10",
+     "hi": "2020-07-11",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2021-07-16",
+     "hi": "2021-07-18",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-07-01",
+     "hi": "2022-07-03",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-07-21",
+     "hi": "2023-07-26",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-07-10",
+     "hi": "2024-07-15",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-01",
+     "hi": "2025-07-05",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "e_kunlun_138": {
+   "label": "E Kunlun 138",
+   "lat": 36.525,
+   "lon": 87.377,
+   "radius_m": 900,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2018-07-05",
+     "hi": "2018-07-11",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2019-08-14",
+     "hi": "2019-08-24",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2020-08-01",
+     "hi": "2020-08-08",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2021-08-02",
+     "hi": "2021-08-04",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-07-28",
+     "hi": "2022-07-30",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-08-09",
+     "hi": "2023-08-15",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-08-04",
+     "hi": "2024-08-10",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "e_kunlun_117": {
+   "label": "E Kunlun 117",
+   "lat": 36.367,
+   "lon": 87.608,
+   "radius_m": 900,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2017-08-16",
+     "hi": "2017-08-31",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2018-08-06",
+     "hi": "2018-08-11",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2020-08-08",
+     "hi": "2020-10-07",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2021-08-20",
+     "hi": "2021-08-25",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-08-03",
+     "hi": "2022-08-08",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-08-21",
+     "hi": "2023-08-27",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-08-10",
+     "hi": "2024-08-15",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-30",
+     "hi": "2025-08-04",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "tibet_420": {
+   "label": "Tibet 420",
+   "lat": 34.45,
+   "lon": 85.918,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2018-06-30",
+     "hi": "2018-07-05",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2019-07-25",
+     "hi": "2019-08-05",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2020-07-09",
+     "hi": "2020-07-13",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2021-07-10",
+     "hi": "2021-07-19",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-07-05",
+     "hi": "2022-07-09",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-07-19",
+     "hi": "2023-07-24",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-07-10",
+     "hi": "2024-07-18",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-16",
+     "hi": "2025-07-21",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "tibet_171": {
+   "label": "Tibet 171",
+   "lat": 34.386,
+   "lon": 85.931,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2019-08-14",
+     "hi": "2019-09-07",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2020-07-09",
+     "hi": "2020-07-19",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2021-07-14",
+     "hi": "2021-07-19",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-07-05",
+     "hi": "2022-07-13",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-07-19",
+     "hi": "2023-07-27",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-07-10",
+     "hi": "2024-07-21",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-13",
+     "hi": "2025-07-16",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "karakoram_294": {
+   "label": "Karakoram 294",
+   "lat": 35.92,
+   "lon": 77.238,
+   "radius_m": 900,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2017-09-29",
+     "hi": "2017-10-04",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2018-07-26",
+     "hi": "2018-07-31",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2019-09-30",
+     "hi": "2019-12-31",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2020-07-21",
+     "hi": "2020-07-26",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2021-09-07",
+     "hi": "2021-09-14",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-07-16",
+     "hi": "2022-07-21",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-08-05",
+     "hi": "2023-08-10",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-09-18",
+     "hi": "2024-09-21",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-06",
+     "hi": "2025-07-10",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "e_kunlun_90": {
+   "label": "E Kunlun 90",
+   "lat": 35.863,
+   "lon": 90.778,
+   "radius_m": 900,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2017-07-10",
+     "hi": "2017-08-03",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2018-07-24",
+     "hi": "2018-07-26",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2019-08-26",
+     "hi": "2019-08-31",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2021-07-28",
+     "hi": "2021-08-09",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2022-07-17",
+     "hi": "2022-07-22",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-07-30",
+     "hi": "2023-08-10",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2024-07-17",
+     "hi": "2024-07-23",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-19",
+     "hi": "2025-07-24",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "tibet_2": {
+   "label": "Tibet 2",
+   "lat": 33.233,
+   "lon": 91.087,
+   "radius_m": 900,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2017-06-25",
+     "hi": "2017-07-11",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2018-07-02",
+     "hi": "2018-07-08",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2019-08-07",
+     "hi": "2019-08-08",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2020-06-27",
+     "hi": "2020-07-03",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2021-08-03",
+     "hi": "2021-08-08",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-06-23",
+     "hi": "2022-06-28",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-07-20",
+     "hi": "2023-07-24",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-07-24",
+     "hi": "2024-07-30",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-19",
+     "hi": "2025-07-25",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "tibet_34": {
+   "label": "Tibet 34",
+   "lat": 33.844,
+   "lon": 89.12,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2017-08-18",
+     "hi": "2017-08-31",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2018-08-12",
+     "hi": "2018-08-31",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2019-09-10",
+     "hi": "2019-10-27",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2022-08-16",
+     "hi": "2022-08-20",
+     "precise": true,
+     "source": "images",
+     "snow": true
+    }
+   ]
+  },
+  "w_kunlun_350": {
+   "label": "W Kunlun 350",
+   "lat": 35.256,
+   "lon": 80.729,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2018-09-02",
+     "hi": "2018-09-07",
+     "precise": true,
+     "source": "images",
+     "snow": true
+    },
+    {
+     "lo": "2022-08-27",
+     "hi": "2022-08-29",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-08-18",
+     "hi": "2024-08-24",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "karakoram_281": {
+   "label": "Karakoram 281",
+   "lat": 35.834,
+   "lon": 77.27,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2017-08-19",
+     "hi": "2017-08-26",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2020-09-07",
+     "hi": "2020-09-09",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-08-17",
+     "hi": "2022-08-20",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-09-09",
+     "hi": "2023-09-13",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-08-14",
+     "hi": "2024-08-19",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-30",
+     "hi": "2025-07-31",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "tibet_75": {
+   "label": "Tibet 75",
+   "lat": 35.609,
+   "lon": 89.807,
+   "radius_m": 900,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2022-08-17",
+     "hi": "2022-08-25",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-09-15",
+     "hi": "2024-09-21",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "tibet_74": {
+   "label": "Tibet 74",
+   "lat": 35.612,
+   "lon": 89.802,
+   "radius_m": 900,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2022-08-09",
+     "hi": "2022-09-09",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2023-07-30",
+     "hi": "2023-08-11",
+     "precise": false,
+     "source": "images, unclear"
+    },
+    {
+     "lo": "2024-09-15",
+     "hi": "2024-09-21",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "e_kunlun_99": {
+   "label": "E Kunlun 99",
+   "lat": 35.894,
+   "lon": 90.835,
+   "radius_m": 900,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2017-08-11",
+     "hi": "2017-09-28",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2018-08-18",
+     "hi": "2018-11-26",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2019-09-12",
+     "hi": "2019-11-13",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2021-08-22",
+     "hi": "2021-08-27",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2022-07-24",
+     "hi": "2022-07-28",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-08-23",
+     "hi": "2023-08-29",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-07-12",
+     "hi": "2024-07-23",
+     "precise": false,
+     "source": "images"
+    }
+   ]
+  },
+  "karakoram_300": {
+   "label": "Karakoram 300",
+   "lat": 35.975,
+   "lon": 77.162,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2020-10-24",
+     "hi": "2020-12-31",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2022-09-01",
+     "hi": "2022-09-14",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2024-09-09",
+     "hi": "2024-09-13",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "karakoram_317": {
+   "label": "Karakoram 317",
+   "lat": 36.118,
+   "lon": 77.069,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2021-01-01",
+     "hi": "2021-12-31",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2024-08-14",
+     "hi": "2024-09-06",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2025-09-13",
+     "hi": "2025-09-18",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "karakoram_244": {
+   "label": "Karakoram 244",
+   "lat": 35.473,
+   "lon": 77.715,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2022-08-20",
+     "hi": "2022-08-21",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-08-02",
+     "hi": "2023-08-04",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-07-07",
+     "hi": "2024-07-15",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-17",
+     "hi": "2025-07-24",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "w_kunlun_371": {
+   "label": "W Kunlun 371",
+   "lat": 35.566,
+   "lon": 81.895,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2018-07-23",
+     "hi": "2018-08-30",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2021-08-19",
+     "hi": "2021-09-03",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2022-08-04",
+     "hi": "2022-08-27",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2023-08-22",
+     "hi": "2023-08-31",
+     "precise": true,
+     "source": "images",
+     "snow": true
+    },
+    {
+     "lo": "2024-08-13",
+     "hi": "2024-09-01",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-15",
+     "hi": "2025-07-26",
+     "precise": false,
+     "source": "images"
+    }
+   ]
+  },
+  "tibet_28": {
+   "label": "Tibet 28",
+   "lat": 33.764,
+   "lon": 89.021,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2018-07-22",
+     "hi": "2018-08-22",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2019-10-15",
+     "hi": "2019-10-27",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2021-08-09",
+     "hi": "2021-08-30",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2022-08-16",
+     "hi": "2022-08-24",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-08-16",
+     "hi": "2023-08-23",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2024-07-29",
+     "hi": "2024-08-09",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2025-07-31",
+     "hi": "2025-08-12",
+     "precise": false,
+     "source": "images"
+    }
+   ]
+  },
+  "w_kunlun_405": {
+   "label": "W Kunlun 405",
+   "lat": 35.591,
+   "lon": 82.282,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "Karakoram and West Kunlun",
+   "events": [
+    {
+     "lo": "2017-08-22",
+     "hi": "2017-09-04",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2018-07-23",
+     "hi": "2018-09-02",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2020-06-30",
+     "hi": "2020-08-14",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2021-08-06",
+     "hi": "2021-08-17",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2022-07-11",
+     "hi": "2022-08-19",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2023-07-20",
+     "hi": "2023-08-07",
+     "precise": false,
+     "source": "images"
+    },
+    {
+     "lo": "2024-07-16",
+     "hi": "2024-07-19",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "e_kunlun_129": {
+   "label": "E Kunlun 129",
+   "lat": 36.5,
+   "lon": 87.475,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2022-09-08",
+     "hi": "2022-09-13",
+     "precise": true,
+     "source": "images"
+    },
+    {
+     "lo": "2023-08-09",
+     "hi": "2023-08-15",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  },
+  "tibet_7": {
+   "label": "Tibet 7",
+   "lat": 33.358,
+   "lon": 91.061,
+   "radius_m": 1500,
+   "role": "test",
+   "region": "East Kunlun and inner Tibet",
+   "events": [
+    {
+     "lo": "2018-05-25",
+     "hi": "2018-07-22",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2021-04-09",
+     "hi": "2021-09-06",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2022-06-23",
+     "hi": "2022-08-10",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2023-07-20",
+     "hi": "2023-08-22",
+     "precise": false,
+     "source": "published list"
+    },
+    {
+     "lo": "2023-09-11",
+     "hi": "2023-09-15",
+     "precise": true,
+     "source": "images"
+    }
+   ]
+  }
+ }
+}

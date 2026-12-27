@@ -1,0 +1,35 @@
+lake,region,footprint_km2,group,auc_all_days,auc_lake_present,caught,caught_ci95,n_caught,n_tested,n_outbursts,alert_rate_other_days,alert_days_quiet_seasons,median_lead_days,scored_days
+Field PM29,Alaska,0.874,lake + drivers (frozen),0.963,0.76,3 of 5,0.23 to 0.88,3,5,5,0.053,0 of 0,38.0,2726
+Field PM29,Alaska,0.874,each lake's own calendar,0.994,0.975,5 of 5,0.57 to 1.00,5,5,5,0.104,0 of 0,40.0,3029
+Lake No Lake,Alaska,2.2,lake + drivers (frozen),0.933,0.492,8 of 9,0.56 to 0.98,8,9,11,0.104,0 of 0,40.0,2922
+Lake No Lake,Alaska,2.2,each lake's own calendar,0.971,0.871,11 of 11,0.74 to 1.00,11,11,11,0.149,0 of 0,46.0,3287
+Fairweather n746,Alaska,0.656,lake + drivers (frozen),0.744,0.849,4 of 6,0.30 to 0.90,4,6,6,0.096,5 of 365,28.0,2738
+Fairweather n746,Alaska,0.656,each lake's own calendar,0.658,0.332,4 of 6,0.30 to 0.90,4,6,6,0.343,137 of 365,40.0,3057
+Gilkey PM31,Alaska,0.982,lake + drivers (frozen),0.97,0.91,4 of 4,0.51 to 1.00,4,4,4,0.064,54 of 730,22.5,2680
+Gilkey PM31,Alaska,0.982,each lake's own calendar,0.937,0.81,4 of 4,0.51 to 1.00,4,4,4,0.15,140 of 730,36.5,3003
+Desolation Lake,Alaska,16.28,lake + drivers (frozen),0.784,0.597,4 of 6,0.30 to 0.90,4,6,7,0.163,118 of 365,60.0,2758
+Desolation Lake,Alaska,16.28,each lake's own calendar,0.754,0.583,5 of 7,0.36 to 0.92,5,7,7,0.319,129 of 365,60.0,3113
+Suicide Lake,Alaska,0.632,lake + drivers (frozen),0.601,0.472,5 of 22,0.10 to 0.43,5,22,27,0.076,0 of 0,45.0,2922
+Suicide Lake,Alaska,0.632,each lake's own calendar,0.821,0.913,23 of 27,0.68 to 0.94,23,27,27,0.289,0 of 0,60.0,3287
+Brady PM46,Alaska,0.616,lake + drivers (frozen),0.663,,0 of 1,0.00 to 0.79,0,1,3,0.072,14 of 731,,2601
+Brady PM46,Alaska,0.616,each lake's own calendar,0.711,,2 of 3,0.21 to 0.94,2,3,3,0.312,298 of 731,31.5,2947
+Summit Lake,Alaska,0.446,lake + drivers (frozen),0.786,0.517,3 of 9,0.12 to 0.65,3,9,10,0.021,0 of 0,13.0,2922
+Summit Lake,Alaska,0.446,each lake's own calendar,0.812,0.945,9 of 10,0.60 to 0.98,9,10,10,0.295,0 of 0,49.0,3287
+San Rafael U004,Patagonia,0.562,lake + drivers (frozen),0.623,0.362,0 of 3,0.00 to 0.56,0,3,3,0.118,0 of 0,,2638
+San Rafael U004,Patagonia,0.562,each lake's own calendar,0.578,0.529,2 of 3,0.21 to 0.94,2,3,3,0.287,73 of 182,10.0,2820
+Above Cachet 2,Patagonia,0.898,lake + drivers (frozen),0.954,0.783,5 of 6,0.44 to 0.97,5,6,7,0.063,0 of 183,45.0,2919
+Above Cachet 2,Patagonia,0.898,each lake's own calendar,0.904,0.799,6 of 7,0.49 to 0.97,6,7,7,0.202,0 of 183,33.0,3085
+Lago Cachet 2,Patagonia,3.636,lake + drivers (frozen),0.938,0.996,2 of 2,0.34 to 1.00,2,2,5,0.017,0 of 2375,24.5,3089
+Lago Cachet 2,Patagonia,3.636,each lake's own calendar,0.834,0.819,4 of 5,0.38 to 0.96,4,5,5,0.215,505 of 2375,52.5,3251
+HPN1,Patagonia,0.941,lake + drivers (frozen),0.592,0.932,2 of 4,0.15 to 0.85,2,4,4,0.052,5 of 365,36.5,2658
+HPN1,Patagonia,0.941,each lake's own calendar,0.241,0.14,1 of 4,0.05 to 0.70,1,4,4,0.44,261 of 547,60.0,2840
+Acodado,Patagonia,1.018,lake + drivers (frozen),0.619,,2 of 19,0.03 to 0.31,2,19,25,0.03,0 of 183,41.5,1692
+Acodado,Patagonia,1.018,each lake's own calendar,0.513,,12 of 19,0.41 to 0.81,12,19,25,0.435,64 of 183,34.0,1826
+HPN4,Patagonia,1.28,lake + drivers (frozen),0.893,0.99,3 of 4,0.30 to 0.95,3,4,4,0.152,108 of 548,60.0,2910
+HPN4,Patagonia,1.28,each lake's own calendar,0.625,0.481,2 of 4,0.15 to 0.85,2,4,4,0.264,130 of 548,55.0,3067
+Lago Témpanos Dos,Patagonia,0.778,lake + drivers (frozen),0.592,,0 of 7,0.00 to 0.35,0,7,8,0.077,0 of 183,,2467
+Lago Témpanos Dos,Patagonia,0.778,each lake's own calendar,0.24,,1 of 7,0.03 to 0.51,1,7,8,0.495,181 of 365,9.0,2649
+Occidental,Patagonia,1.506,lake + drivers (frozen),0.423,0.227,0 of 3,0.00 to 0.56,0,3,3,0.074,45 of 360,,2820
+Occidental,Patagonia,1.506,each lake's own calendar,0.966,0.913,3 of 3,0.44 to 1.00,3,3,3,0.144,98 of 542,28.0,3002
+Laguna Viedma,Patagonia,17.372,lake + drivers (frozen),0.614,0.318,0 of 4,0.00 to 0.49,0,4,4,0.014,0 of 914,,2907
+Laguna Viedma,Patagonia,17.372,each lake's own calendar,0.643,0.514,2 of 4,0.15 to 0.85,2,4,4,0.282,355 of 1096,45.0,3089

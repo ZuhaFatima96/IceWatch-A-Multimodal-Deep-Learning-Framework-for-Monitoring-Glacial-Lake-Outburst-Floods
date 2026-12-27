@@ -22,14 +22,15 @@ authors:
     family-names: Perwaiz
     email: nazia.perwaiz@seecs.edu.pk
     affiliation: "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan"
-repository-code: "https://github.com/ZuhaFatima96/IceWatch-A-Multimodal-Deep-Learning-Framework-for-Early-Warning-of-GLOFs"
+repository-code: "https://github.com/ZuhaFatima96/IceWatch-A-Multimodal-Deep-Learning-Framework-for-Monitoring-Glacial-Lake-Outburst-Floods"
 abstract: >-
   IceWatch combines a convolutional classifier of Sentinel-2 scenes (RiskFlow),
   forecasts of glacier velocity from ITS_LIVE (TerraFlow) and of MODIS land-surface
   temperature (TempFlow), and a probabilistic fusion stage (FusionFlow). It is
   evaluated at the ice-dammed lake of Shisper Glacier, Karakoram, which drained
   four times between 2019 and 2022, and with a transfer test on 103 other
-  ice-dammed lakes.
+  ice-dammed lakes. A forward-looking test of lake filling and catchment weather,
+  developed at four ice-dammed lakes and tested at 17 others, is included.
 keywords:
   - glacial lake outburst flood
   - GLOF
@@ -40,9 +41,11 @@ keywords:
   - ITS_LIVE
   - MODIS
   - Karakoram
+  - ERA5-Land
+  - SWOT
 license: MIT
-version: 2.0.0
-date-released: "2026-10-30"
+version: 2.1.0
+date-released: "2026-12-27"
 preferred-citation:
   type: article
   title: "IceWatch: a multimodal deep-learning framework for monitoring glacial lake outburst floods, evaluated at Shisper Glacier, Karakoram"

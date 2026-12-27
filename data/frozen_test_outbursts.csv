@@ -1,0 +1,137 @@
+region,lake,label,lake_id,season,lo,hi,table_lo,table_hi,narrowed,scored,early
+Alaska,brady_pm46,Brady PM46,RGI60_01_58.424_-136.644,2017,2017-05-23,2017-05-27,2017-05-23,2017-05-27,False,False,False
+Alaska,brady_pm46,Brady PM46,RGI60_01_58.424_-136.644,2017,2017-09-30,2017-10-10,2017-09-30,2017-10-10,False,False,False
+Alaska,brady_pm46,Brady PM46,RGI60_01_58.424_-136.644,2018,2018-05-07,2018-05-15,2018-05-07,2018-05-15,False,True,False
+Alaska,desolation,Desolation Lake,RGI60_01_58.751_-137.604,2017,2017-09-18,2017-09-23,2017-09-18,2017-09-23,False,False,False
+Alaska,desolation,Desolation Lake,RGI60_01_58.751_-137.604,2019,2018-10-12,2018-10-12,2018-10-12,2018-10-12,False,True,True
+Alaska,desolation,Desolation Lake,RGI60_01_58.751_-137.604,2019,2019-08-07,2019-08-07,2019-08-07,2019-08-07,False,True,False
+Alaska,desolation,Desolation Lake,RGI60_01_58.751_-137.604,2020,2020-08-15,2020-08-15,2020-08-15,2020-08-15,False,True,False
+Alaska,desolation,Desolation Lake,RGI60_01_58.751_-137.604,2021,2020-10-17,2020-10-22,2020-10-17,2020-10-22,False,True,True
+Alaska,desolation,Desolation Lake,RGI60_01_58.751_-137.604,2023,2023-06-11,2023-06-11,2023-06-11,2023-06-11,False,True,False
+Alaska,desolation,Desolation Lake,RGI60_01_58.751_-137.604,2024,2024-08-03,2024-08-05,2024-08-03,2024-08-05,False,True,False
+Alaska,fairweather_n746,Fairweather n746,RGI60_01_58.877_-137.769,2018,2018-07-13,2018-07-20,2018-07-13,2018-07-20,False,True,False
+Alaska,fairweather_n746,Fairweather n746,RGI60_01_58.877_-137.769,2018,2018-09-15,2018-09-20,2018-09-15,2018-09-20,False,True,False
+Alaska,fairweather_n746,Fairweather n746,RGI60_01_58.877_-137.769,2019,2018-10-31,2018-11-06,2018-10-31,2018-11-06,False,True,True
+Alaska,fairweather_n746,Fairweather n746,RGI60_01_58.877_-137.769,2020,2020-06-21,2020-07-01,2020-06-21,2020-07-01,False,True,False
+Alaska,fairweather_n746,Fairweather n746,RGI60_01_58.877_-137.769,2021,2021-07-19,2021-07-29,2021-07-19,2021-07-29,False,True,False
+Alaska,fairweather_n746,Fairweather n746,RGI60_01_58.877_-137.769,2022,2022-06-16,2022-06-25,2022-06-16,2022-06-25,False,True,False
+Alaska,field_pm29,Field PM29,RGI60_01_58.997_-134.562,2018,2018-07-06,2018-07-13,2018-07-06,2018-07-13,False,True,False
+Alaska,field_pm29,Field PM29,RGI60_01_58.997_-134.562,2019,2019-07-21,2019-07-31,2019-07-21,2019-07-31,False,True,False
+Alaska,field_pm29,Field PM29,RGI60_01_58.997_-134.562,2021,2021-07-19,2021-07-29,2021-07-19,2021-07-29,False,True,False
+Alaska,field_pm29,Field PM29,RGI60_01_58.997_-134.562,2023,2023-07-15,2023-07-24,2023-07-15,2023-07-24,False,True,False
+Alaska,field_pm29,Field PM29,RGI60_01_58.997_-134.562,2025,2025-07-20,2025-07-27,2025-07-20,2025-07-27,False,True,False
+Alaska,gilkey_pm31,Gilkey PM31,RGI60_01_58.763_-134.467,2018,2018-07-03,2018-07-13,2018-07-03,2018-07-13,False,True,False
+Alaska,gilkey_pm31,Gilkey PM31,RGI60_01_58.763_-134.467,2020,2020-05-29,2020-06-05,2020-05-29,2020-06-05,False,True,False
+Alaska,gilkey_pm31,Gilkey PM31,RGI60_01_58.763_-134.467,2022,2022-06-17,2022-06-24,2022-06-17,2022-06-24,False,True,False
+Alaska,gilkey_pm31,Gilkey PM31,RGI60_01_58.763_-134.467,2024,2024-06-17,2024-06-27,2024-06-17,2024-06-27,False,True,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2017,2017-05-29,2017-05-29,2017-05-29,2017-05-29,False,False,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2017,2017-07-11,2017-07-11,2017-07-11,2017-07-11,False,False,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2018,2018-07-01,2018-07-01,2018-07-01,2018-07-01,False,True,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2019,2019-06-23,2019-06-23,2019-06-23,2019-06-23,False,True,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2019,2019-07-08,2019-07-08,2019-07-08,2019-07-08,False,True,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2020,2020-07-04,2020-07-04,2020-07-04,2020-07-04,False,True,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2021,2021-06-29,2021-06-29,2021-06-29,2021-06-29,False,True,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2022,2022-06-29,2022-06-29,2022-06-29,2022-06-29,False,True,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2023,2023-06-26,2023-06-26,2023-06-26,2023-06-26,False,True,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2024,2024-06-30,2024-06-30,2024-06-30,2024-06-30,False,True,False
+Alaska,lake_no_lake,Lake No Lake,RGI60_01_58.879_-133.863,2025,2025-06-30,2025-06-30,2025-06-30,2025-06-30,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2017,2017-05-30,2017-05-30,2017-05-30,2017-05-30,False,False,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2017,2017-06-13,2017-06-13,2017-06-13,2017-06-13,False,False,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2017,2017-06-26,2017-06-26,2017-06-26,2017-06-26,False,False,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2017,2017-07-04,2017-07-04,2017-07-04,2017-07-04,False,False,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2017,2017-07-15,2017-07-15,2017-07-15,2017-07-15,False,False,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2018,2018-07-17,2018-07-17,2018-07-17,2018-07-17,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2018,2018-08-07,2018-08-07,2018-08-07,2018-08-07,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2018,2018-08-13,2018-08-13,2018-08-13,2018-08-13,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2018,2018-08-24,2018-08-24,2018-08-24,2018-08-24,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2018,2018-08-29,2018-08-29,2018-08-29,2018-08-29,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2019,2019-07-13,2019-07-13,2019-07-13,2019-07-13,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2020,2020-07-30,2020-07-30,2020-07-30,2020-07-30,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2020,2020-08-20,2020-08-20,2020-08-20,2020-08-20,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2020,2020-09-04,2020-09-04,2020-09-04,2020-09-04,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2021,2020-10-11,2020-10-11,2020-10-11,2020-10-11,False,True,True
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2021,2021-06-23,2021-06-23,2021-06-23,2021-06-23,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2022,2022-07-06,2022-07-06,2022-07-06,2022-07-06,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2023,2022-10-24,2022-10-24,2022-10-24,2022-10-24,False,True,True
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2023,2023-08-03,2023-08-03,2023-08-03,2023-08-03,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2023,2023-08-18,2023-08-18,2023-08-18,2023-08-18,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2023,2023-09-02,2023-09-02,2023-09-02,2023-09-02,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2023,2023-09-14,2023-09-14,2023-09-14,2023-09-14,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2023,2023-09-24,2023-09-24,2023-09-24,2023-09-24,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2024,2023-10-07,2023-10-07,2023-10-07,2023-10-07,False,True,True
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2024,2024-08-03,2024-08-03,2024-08-03,2024-08-03,False,True,False
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2025,2024-10-18,2024-10-18,2024-10-18,2024-10-18,False,True,True
+Alaska,suicide,Suicide Lake,RGI60_01_58.459_-134.496,2025,2025-08-12,2025-08-12,2025-08-12,2025-08-12,False,True,False
+Alaska,summit,Summit Lake,RGI60_01_56.201_-130.08,2017,2017-07-03,2017-07-03,2017-07-03,2017-07-03,False,False,False
+Alaska,summit,Summit Lake,RGI60_01_56.201_-130.08,2018,2018-07-15,2018-07-15,2018-07-15,2018-07-15,False,True,False
+Alaska,summit,Summit Lake,RGI60_01_56.201_-130.08,2019,2019-07-10,2019-07-10,2019-07-10,2019-07-10,False,True,False
+Alaska,summit,Summit Lake,RGI60_01_56.201_-130.08,2020,2020-07-30,2020-07-30,2020-07-30,2020-07-30,False,True,False
+Alaska,summit,Summit Lake,RGI60_01_56.201_-130.08,2021,2021-06-07,2021-06-07,2021-06-07,2021-06-07,False,True,False
+Alaska,summit,Summit Lake,RGI60_01_56.201_-130.08,2022,2022-07-26,2022-07-26,2022-07-26,2022-07-26,False,True,False
+Alaska,summit,Summit Lake,RGI60_01_56.201_-130.08,2023,2023-06-26,2023-06-26,2023-06-26,2023-06-26,False,True,False
+Alaska,summit,Summit Lake,RGI60_01_56.201_-130.08,2024,2023-10-27,2023-10-27,2023-10-27,2023-10-27,False,True,True
+Alaska,summit,Summit Lake,RGI60_01_56.201_-130.08,2024,2024-07-21,2024-07-21,2024-07-21,2024-07-21,False,True,False
+Alaska,summit,Summit Lake,RGI60_01_56.201_-130.08,2025,2025-07-10,2025-07-10,2025-07-10,2025-07-10,False,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2019,2019-02-20,2019-02-24,2019-02-01,2019-02-24,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2020,2019-04-10,2019-04-19,2019-04-01,2019-04-19,True,True,True
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2020,2019-05-27,2019-05-30,2019-05-01,2019-05-30,True,True,True
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2020,2019-11-24,2019-12-03,2019-11-24,2019-12-03,False,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2021,2020-08-20,2020-08-24,2020-08-01,2020-08-24,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2021,2020-12-03,2020-12-07,2020-12-01,2020-12-07,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2021,2021-01-23,2021-01-30,2021-01-01,2021-01-30,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2022,2021-06-18,2021-06-27,2021-06-01,2021-06-27,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2022,2021-10-30,2021-10-31,2021-10-01,2021-10-31,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2022,2022-01-27,2022-01-28,2022-01-01,2022-01-28,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2022,2022-03-16,2022-03-18,2022-03-01,2022-03-18,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2023,2022-04-21,2022-04-27,2022-04-01,2022-04-27,True,True,True
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2023,2022-11-08,2022-11-16,2022-11-01,2022-11-16,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2023,2022-11-17,2022-11-26,2022-11-01,2022-11-26,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2023,2023-01-22,2023-01-31,2023-01-01,2023-01-31,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2024,2023-04-25,2023-05-04,2023-04-25,2023-05-04,False,True,True
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2024,2023-06-09,2023-06-10,2023-06-01,2023-06-10,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2024,2023-06-10,2023-06-15,2023-06-01,2023-06-15,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2024,2023-10-26,2023-10-31,2023-10-01,2023-10-31,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2024,2023-12-17,2023-12-18,2023-12-01,2023-12-18,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2024,2024-01-19,2024-01-20,2024-01-01,2024-01-20,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2025,2024-05-07,2024-05-09,2024-05-01,2024-05-09,True,True,True
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2025,2024-05-09,2024-05-10,2024-05-01,2024-05-10,True,True,True
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2025,2024-08-07,2024-08-13,2024-08-01,2024-08-13,True,True,False
+Patagonia,acodado,Acodado,RGI60_17_-47.25_-73.836,2025,2024-10-23,2024-11-02,2024-10-23,2024-11-02,False,True,False
+Patagonia,cachet2,Lago Cachet 2,RGI60_17_-47.18_-73.261,2017,2016-11-29,2016-11-29,2016-11-29,2016-11-29,False,False,False
+Patagonia,cachet2,Lago Cachet 2,RGI60_17_-47.18_-73.261,2017,2016-12-25,2016-12-25,2016-12-25,2016-12-25,False,False,False
+Patagonia,cachet2,Lago Cachet 2,RGI60_17_-47.18_-73.261,2017,2017-01-07,2017-01-17,2017-01-07,2017-01-17,False,False,False
+Patagonia,cachet2,Lago Cachet 2,RGI60_17_-47.18_-73.261,2018,2017-11-06,2017-11-06,2017-11-06,2017-11-06,False,True,False
+Patagonia,cachet2,Lago Cachet 2,RGI60_17_-47.18_-73.261,2021,2020-12-06,2020-12-14,2020-12-06,2020-12-14,False,True,False
+Patagonia,cachet2_upstream,Above Cachet 2,RGI60_17_-47.142_-73.369,2017,2017-02-26,2017-03-06,2017-02-26,2017-03-06,False,False,False
+Patagonia,cachet2_upstream,Above Cachet 2,RGI60_17_-47.142_-73.369,2019,2018-12-25,2018-12-27,2018-12-25,2018-12-27,False,True,False
+Patagonia,cachet2_upstream,Above Cachet 2,RGI60_17_-47.142_-73.369,2020,2020-01-12,2020-01-13,2020-01-01,2020-01-13,True,True,False
+Patagonia,cachet2_upstream,Above Cachet 2,RGI60_17_-47.142_-73.369,2021,2020-12-21,2020-12-24,2020-12-01,2020-12-24,True,True,False
+Patagonia,cachet2_upstream,Above Cachet 2,RGI60_17_-47.142_-73.369,2023,2022-12-18,2022-12-23,2022-12-01,2022-12-23,True,True,False
+Patagonia,cachet2_upstream,Above Cachet 2,RGI60_17_-47.142_-73.369,2024,2024-01-19,2024-01-23,2022-12-01,2024-01-23,True,True,False
+Patagonia,cachet2_upstream,Above Cachet 2,RGI60_17_-47.142_-73.369,2025,2024-12-29,2025-01-04,2022-12-01,2025-01-04,True,True,False
+Patagonia,hpn1,HPN1,RGI60_17_-47.184_-73.819,2020,2020-01-12,2020-01-13,2020-01-01,2020-01-13,True,True,False
+Patagonia,hpn1,HPN1,RGI60_17_-47.184_-73.819,2021,2020-05-08,2020-05-10,2020-05-08,2020-05-10,False,True,True
+Patagonia,hpn1,HPN1,RGI60_17_-47.184_-73.819,2021,2020-12-25,2021-01-04,2020-12-25,2021-01-04,False,True,False
+Patagonia,hpn1,HPN1,RGI60_17_-47.184_-73.819,2026,2025-07-19,2025-07-25,2025-07-19,2025-07-25,False,True,False
+Patagonia,hpn4,HPN4,RGI60_17_-47.436_-73.562,2021,2021-02-15,2021-02-23,2021-02-15,2021-02-23,False,True,False
+Patagonia,hpn4,HPN4,RGI60_17_-47.436_-73.562,2022,2022-01-11,2022-01-18,2022-01-11,2022-01-18,False,True,False
+Patagonia,hpn4,HPN4,RGI60_17_-47.436_-73.562,2024,2023-04-11,2023-04-15,2023-04-11,2023-04-15,False,True,True
+Patagonia,hpn4,HPN4,RGI60_17_-47.436_-73.562,2024,2024-02-24,2024-03-04,2024-02-24,2024-03-04,False,True,False
+Patagonia,occidental,Occidental,RGI60_17_-48.813_-74.039,2018,2018-03-20,2018-03-27,2018-03-20,2018-03-27,False,True,False
+Patagonia,occidental,Occidental,RGI60_17_-48.813_-74.039,2023,2023-03-21,2023-03-30,2023-03-21,2023-03-30,False,True,False
+Patagonia,occidental,Occidental,RGI60_17_-48.813_-74.039,2026,2025-04-05,2025-04-10,2025-04-05,2025-04-10,False,True,True
+Patagonia,san_rafael_u004,San Rafael U004,RGI60_17_-46.666_-73.704,2020,2020-02-22,2020-03-03,2020-02-22,2020-03-03,False,True,False
+Patagonia,san_rafael_u004,San Rafael U004,RGI60_17_-46.666_-73.704,2021,2020-04-26,2020-05-04,2020-04-26,2020-05-04,False,True,True
+Patagonia,san_rafael_u004,San Rafael U004,RGI60_17_-46.666_-73.704,2022,2022-02-10,2022-02-17,2022-02-10,2022-02-17,False,True,False
+Patagonia,tempanos_dos,Lago Témpanos Dos,RGI60_17_-48.728_-73.875,2022,2021-04-16,2021-04-20,2021-04-16,2021-04-20,False,True,True
+Patagonia,tempanos_dos,Lago Témpanos Dos,RGI60_17_-48.728_-73.875,2022,2021-12-08,2021-12-16,2021-12-08,2021-12-16,False,True,False
+Patagonia,tempanos_dos,Lago Témpanos Dos,RGI60_17_-48.728_-73.875,2022,2022-01-17,2022-01-26,2022-01-17,2022-01-26,False,True,False
+Patagonia,tempanos_dos,Lago Témpanos Dos,RGI60_17_-48.728_-73.875,2022,2022-01-27,2022-02-04,2022-01-27,2022-02-04,False,True,False
+Patagonia,tempanos_dos,Lago Témpanos Dos,RGI60_17_-48.728_-73.875,2024,2023-06-01,2023-06-11,2023-06-01,2023-06-11,False,True,False
+Patagonia,tempanos_dos,Lago Témpanos Dos,RGI60_17_-48.728_-73.875,2024,2023-07-02,2023-07-07,2023-07-02,2023-07-07,False,True,False
+Patagonia,tempanos_dos,Lago Témpanos Dos,RGI60_17_-48.728_-73.875,2024,2023-10-16,2023-10-21,2023-10-16,2023-10-21,False,True,False
+Patagonia,tempanos_dos,Lago Témpanos Dos,RGI60_17_-48.728_-73.875,2025,2024-09-30,2024-10-05,2024-09-30,2024-10-05,False,True,False
+Patagonia,viedma,Laguna Viedma,RGI60_17_-49.546_-73.053,2018,2018-02-02,2018-02-10,2018-02-02,2018-02-10,False,True,False
+Patagonia,viedma,Laguna Viedma,RGI60_17_-49.546_-73.053,2019,2019-01-08,2019-01-16,2019-01-08,2019-01-16,False,True,False
+Patagonia,viedma,Laguna Viedma,RGI60_17_-49.546_-73.053,2022,2021-11-23,2021-11-26,2021-11-23,2021-11-26,False,True,False
+Patagonia,viedma,Laguna Viedma,RGI60_17_-49.546_-73.053,2023,2023-02-27,2023-03-08,2023-02-27,2023-03-08,False,True,False

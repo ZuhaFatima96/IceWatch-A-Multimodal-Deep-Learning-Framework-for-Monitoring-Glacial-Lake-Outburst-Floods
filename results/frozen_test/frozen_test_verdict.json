@@ -1,0 +1,557 @@
+{
+ "verdict": {
+  "complete": true,
+  "passes": false,
+  "criterion_1_caught": {
+   "value": "45 of 114",
+   "ci95": "0.31 to 0.49",
+   "needed": 76,
+   "met": false
+  },
+  "criterion_2_alert_rate": {
+   "value": 0.074,
+   "limit": 0.05,
+   "met": false
+  },
+  "criterion_3_auc_lake_days": {
+   "frozen": 0.775,
+   "frozen_ci95": "0.72 to 0.83",
+   "own_calendar": 0.798,
+   "own_calendar_ci95": "0.73 to 0.87",
+   "met": false
+  },
+  "median_lead_days": 42.0,
+  "alert_days_quiet_seasons": "349 of 7302",
+  "model_sha256": "6005dbe9bd570332fbb76616c3e950da92e42ba3565522d1c6b15ebbf70c78f4",
+  "outbursts_sha256": "4e6f4ad94ffa5892e6322ee578301afe0ebc469db6c3455775b5f398228eb9dd",
+  "test_lakes": [
+   "Field PM29",
+   "Lake No Lake",
+   "Fairweather n746",
+   "Gilkey PM31",
+   "Desolation Lake",
+   "Suicide Lake",
+   "Brady PM46",
+   "Summit Lake",
+   "San Rafael U004",
+   "Above Cachet 2",
+   "Lago Cachet 2",
+   "HPN1",
+   "Acodado",
+   "HPN4",
+   "Lago T\u00e9mpanos Dos",
+   "Occidental",
+   "Laguna Viedma"
+  ],
+  "untestable": [],
+  "not_measured": [],
+  "refit_check": {
+   "lake + drivers": 0.0425,
+   "lake (S2)": 0.0,
+   "all variables": 0.0019
+  },
+  "sensitivity_without_flagged": {
+   "left_out": {
+    "Laguna Viedma": "outline joins glacier ice that passes the water test (measured areas up to 13.65 km\u00b2, against at most 3.30 km\u00b2 in the database for 2017 to 2025)"
+   },
+   "caught": "45 of 110",
+   "alert_rate": 0.078,
+   "auc_frozen": 0.782,
+   "auc_own_calendar": 0.816,
+   "criteria_met": [
+    false,
+    false,
+    false
+   ],
+   "all_met": false
+  },
+  "lake_weighted": {
+   "lakes": 17,
+   "mean_share_caught": 0.445,
+   "median_alert_rate": 0.072,
+   "mean_auc_lake_present": 0.657
+  },
+  "early_in_season": {
+   "first two months of a season": {
+    "tested": 19,
+    "caught": 0
+   },
+   "later in the season": {
+    "tested": 95,
+    "caught": 45
+   }
+  }
+ },
+ "settings": {
+  "horizons_days": [
+   14,
+   7,
+   30
+  ],
+  "primary": 14,
+  "threshold": 0.5,
+  "C": 1.0,
+  "lake_and_radar_values": "latest observation of the hydrological year; empty before the first and after a recorded outburst until the next",
+  "growth_lag_days": 30,
+  "snow_max_age_days": 8,
+  "small_lake_km2": 0.02,
+  "lapse_rate_c_per_km": 6.5,
+  "min_varied_share": 0.01,
+  "snow_min_clear": 0.5,
+  "albedo_max_age_days": 16,
+  "albedo_min_valid": 0.3,
+  "lake_present_km2": 0.05,
+  "lake_rule_factor": 0.8,
+  "lead_window_days": 60,
+  "bootstrap_resamples": 500,
+  "designs": [
+   "seasons held out",
+   "forward in time",
+   "lakes held out"
+  ],
+  "primary_design": "seasons held out",
+  "with_merzbacher": false,
+  "mode": "frozen test",
+  "seasons": "1 October to 30 September in the north, 1 April to 31 March in the south",
+  "criteria": {
+   "min_caught_fraction": 0.6666666666666666,
+   "max_alert_rate": 0.05,
+   "beat_seasonal_auc_on_lake_present_days": true,
+   "shisper_min_caught": 3
+  }
+ },
+ "sources": {
+  "shisper": {
+   "temperature": "catchment mean moved from 4570 m to the lake at 2656 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "khurdopin": {
+   "temperature": "catchment mean moved from 5018 m to the lake at 3435 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "kyagar": {
+   "temperature": "catchment mean moved from 5559 m to the lake at 4799 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "merzbacher": {
+   "temperature": "catchment mean moved from 4559 m to the lake at 3260 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "field_pm29": {
+   "temperature": "catchment mean moved from 1220 m to the lake at 577 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "lake_no_lake": {
+   "temperature": "catchment mean moved from 1243 m to the lake at 396 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "fairweather_n746": {
+   "temperature": "catchment mean moved from 1496 m to the lake at 338 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "gilkey_pm31": {
+   "temperature": "catchment mean moved from 1343 m to the lake at 403 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "desolation": {
+   "temperature": "catchment mean moved from 1023 m to the lake at 198 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "suicide": {
+   "temperature": "catchment mean moved from 1058 m to the lake at 415 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "brady_pm46": {
+   "temperature": "catchment mean moved from 207 m to the lake at 214 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "summit": {
+   "temperature": "catchment mean moved from 1398 m to the lake at 697 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "san_rafael_u004": {
+   "temperature": "catchment mean moved from 1469 m to the lake at 722 m",
+   "sunlight": "incoming only (no albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "cachet2_upstream": {
+   "temperature": "catchment mean moved from 1309 m to the lake at 774 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "cachet2": {
+   "temperature": "catchment mean moved from 1200 m to the lake at 409 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "hpn1": {
+   "temperature": "catchment mean moved from 855 m to the lake at 240 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "acodado": {
+   "temperature": "catchment mean moved from 753 m to the lake at 125 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "hpn4": {
+   "temperature": "catchment mean moved from 984 m to the lake at 630 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "tempanos_dos": {
+   "temperature": "catchment mean moved from 641 m to the lake at 391 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "occidental": {
+   "temperature": "catchment mean moved from 1082 m to the lake at 228 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  },
+  "viedma": {
+   "temperature": "catchment mean moved from 1121 m to the lake at 466 m",
+   "sunlight": "absorbed (MODIS albedo)",
+   "snow": "MODIS MOD10A1, gaps from ERA5-Land"
+  }
+ },
+ "footprint_km2": {
+  "field_pm29": 0.874,
+  "lake_no_lake": 2.2,
+  "fairweather_n746": 0.656,
+  "gilkey_pm31": 0.982,
+  "desolation": 16.28,
+  "suicide": 0.632,
+  "brady_pm46": 0.616,
+  "summit": 0.446,
+  "san_rafael_u004": 0.562,
+  "cachet2_upstream": 0.898,
+  "cachet2": 3.636,
+  "hpn1": 0.941,
+  "acodado": 1.018,
+  "hpn4": 1.28,
+  "tempanos_dos": 0.778,
+  "occidental": 1.506,
+  "viedma": 17.372
+ },
+ "availability": {
+  "field_pm29": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 1.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "lake_no_lake": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "fairweather_n746": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "gilkey_pm31": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 1.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "desolation": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "suicide": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "brady_pm46": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "summit": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 1.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "san_rafael_u004": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "cachet2_upstream": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "cachet2": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 1.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "hpn1": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 1.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "acodado": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 1.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "hpn4": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "tempanos_dos": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "occidental": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  },
+  "viedma": {
+   "lake_area": 1.0,
+   "lake_depth": 1.0,
+   "lake_vol_growth": 0.99,
+   "lake_max_season": 1.0,
+   "s1_dark": 0.0,
+   "pdd_cum": 1.0,
+   "pdd_7": 1.0,
+   "sw_abs_7": 1.0,
+   "rain_7": 1.0,
+   "rain_cum": 1.0,
+   "snowfall_cum": 1.0,
+   "melt_cum": 1.0,
+   "runoff_cum": 1.0,
+   "snow_frac": 1.0,
+   "vel_anom": 0.0,
+   "temp_anom": 0.0
+  }
+ }
+}

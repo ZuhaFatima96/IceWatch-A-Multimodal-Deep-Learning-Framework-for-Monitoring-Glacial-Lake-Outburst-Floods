@@ -1,0 +1,622 @@
+design,group,horizon_days,lake,outburst,tested,caught,max_p_before,first_alert,lead_days
+seasons held out,seasonal baseline,14,Shisper,2019-06-22,True,True,0.681,2019-04-23,60.0
+seasons held out,seasonal baseline,14,Shisper,2020-05-29,True,True,0.927,2020-04-13,46.0
+seasons held out,seasonal baseline,14,Shisper,2021-05-15,True,True,0.919,2021-04-15,30.0
+seasons held out,seasonal baseline,14,Shisper,2022-05-07,True,True,0.83,2022-04-21,16.0
+seasons held out,seasonal baseline,14,Khurdopin,2018-05-10,True,True,0.812,2018-05-01,9.0
+seasons held out,seasonal baseline,14,Khurdopin,2019-05-10,True,True,0.818,2019-04-07,33.0
+seasons held out,seasonal baseline,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.819,2021-04-03,38.0
+seasons held out,seasonal baseline,14,Kyagar,2018-08-10,True,True,0.718,2018-06-24,47.0
+seasons held out,seasonal baseline,14,Kyagar,2019-07-25,True,True,0.756,2019-07-08,17.0
+seasons held out,seasonal baseline,7,Shisper,2019-06-22,True,True,0.572,2019-04-23,60.0
+seasons held out,seasonal baseline,7,Shisper,2020-05-29,True,True,0.925,2020-04-17,42.0
+seasons held out,seasonal baseline,7,Shisper,2021-05-15,True,True,0.901,2021-04-20,25.0
+seasons held out,seasonal baseline,7,Shisper,2022-05-07,True,True,0.777,2022-04-25,12.0
+seasons held out,seasonal baseline,7,Khurdopin,2018-05-10,True,True,0.77,2018-05-01,9.0
+seasons held out,seasonal baseline,7,Khurdopin,2019-05-10,True,True,0.809,2019-04-09,31.0
+seasons held out,seasonal baseline,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.828,2021-04-05,36.0
+seasons held out,seasonal baseline,7,Kyagar,2018-08-10,True,True,0.698,2018-06-27,44.0
+seasons held out,seasonal baseline,7,Kyagar,2019-07-25,True,True,0.722,2019-07-12,13.0
+seasons held out,seasonal baseline,30,Shisper,2019-06-22,True,True,0.854,2019-04-23,60.0
+seasons held out,seasonal baseline,30,Shisper,2020-05-29,True,True,0.934,2020-04-02,57.0
+seasons held out,seasonal baseline,30,Shisper,2021-05-15,True,True,0.937,2021-04-05,40.0
+seasons held out,seasonal baseline,30,Shisper,2022-05-07,True,True,0.903,2022-04-11,26.0
+seasons held out,seasonal baseline,30,Khurdopin,2018-05-10,True,True,0.829,2018-05-01,9.0
+seasons held out,seasonal baseline,30,Khurdopin,2019-05-10,True,True,0.816,2019-04-01,39.0
+seasons held out,seasonal baseline,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.802,2021-03-26,46.0
+seasons held out,seasonal baseline,30,Kyagar,2018-08-10,True,True,0.745,2018-06-14,57.0
+seasons held out,seasonal baseline,30,Kyagar,2019-07-25,True,True,0.805,2019-06-28,27.0
+seasons held out,lake (S2),14,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake (S2),14,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+seasons held out,lake (S2),14,Shisper,2021-05-15,True,True,0.701,2021-03-31,45.0
+seasons held out,lake (S2),14,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+seasons held out,lake (S2),14,Khurdopin,2018-05-10,True,False,0.419,,
+seasons held out,lake (S2),14,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,lake (S2),14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake (S2),14,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+seasons held out,lake (S2),14,Kyagar,2019-07-25,True,True,0.932,2019-07-17,8.0
+seasons held out,lake (S2),7,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake (S2),7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+seasons held out,lake (S2),7,Shisper,2021-05-15,True,True,0.615,2021-04-10,35.0
+seasons held out,lake (S2),7,Shisper,2022-05-07,True,False,0.403,2022-04-10,27.0
+seasons held out,lake (S2),7,Khurdopin,2018-05-10,True,False,0.424,,
+seasons held out,lake (S2),7,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,lake (S2),7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake (S2),7,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+seasons held out,lake (S2),7,Kyagar,2019-07-25,True,True,0.884,2019-07-17,8.0
+seasons held out,lake (S2),30,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake (S2),30,Shisper,2020-05-29,True,True,0.997,2020-04-30,29.0
+seasons held out,lake (S2),30,Shisper,2021-05-15,True,True,0.761,2021-03-16,60.0
+seasons held out,lake (S2),30,Shisper,2022-05-07,True,True,0.999,2022-03-26,42.0
+seasons held out,lake (S2),30,Khurdopin,2018-05-10,True,False,0.283,,
+seasons held out,lake (S2),30,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,lake (S2),30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake (S2),30,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+seasons held out,lake (S2),30,Kyagar,2019-07-25,True,True,0.985,2019-07-17,8.0
+seasons held out,lake (S2 + S1),14,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake (S2 + S1),14,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+seasons held out,lake (S2 + S1),14,Shisper,2021-05-15,True,True,0.718,2021-04-02,43.0
+seasons held out,lake (S2 + S1),14,Shisper,2022-05-07,True,True,1.0,2022-04-10,27.0
+seasons held out,lake (S2 + S1),14,Khurdopin,2018-05-10,True,False,0.446,,
+seasons held out,lake (S2 + S1),14,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,lake (S2 + S1),14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake (S2 + S1),14,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+seasons held out,lake (S2 + S1),14,Kyagar,2019-07-25,True,True,0.917,2019-07-17,8.0
+seasons held out,lake (S2 + S1),7,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake (S2 + S1),7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+seasons held out,lake (S2 + S1),7,Shisper,2021-05-15,True,True,0.624,2021-04-10,35.0
+seasons held out,lake (S2 + S1),7,Shisper,2022-05-07,True,False,0.465,2022-04-10,27.0
+seasons held out,lake (S2 + S1),7,Khurdopin,2018-05-10,True,True,0.666,2018-05-01,9.0
+seasons held out,lake (S2 + S1),7,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,lake (S2 + S1),7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake (S2 + S1),7,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+seasons held out,lake (S2 + S1),7,Kyagar,2019-07-25,True,True,0.813,2019-07-17,8.0
+seasons held out,lake (S2 + S1),30,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake (S2 + S1),30,Shisper,2020-05-29,True,True,0.997,2020-04-30,29.0
+seasons held out,lake (S2 + S1),30,Shisper,2021-05-15,True,True,0.771,2021-03-16,60.0
+seasons held out,lake (S2 + S1),30,Shisper,2022-05-07,True,True,0.999,2022-03-26,42.0
+seasons held out,lake (S2 + S1),30,Khurdopin,2018-05-10,True,False,0.323,,
+seasons held out,lake (S2 + S1),30,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,lake (S2 + S1),30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake (S2 + S1),30,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+seasons held out,lake (S2 + S1),30,Kyagar,2019-07-25,True,True,0.978,2019-07-17,8.0
+seasons held out,catchment drivers,14,Shisper,2019-06-22,True,True,0.909,2019-04-25,58.0
+seasons held out,catchment drivers,14,Shisper,2020-05-29,True,True,0.975,2020-03-30,60.0
+seasons held out,catchment drivers,14,Shisper,2021-05-15,True,True,0.944,2021-03-19,57.0
+seasons held out,catchment drivers,14,Shisper,2022-05-07,True,True,0.829,2022-04-05,32.0
+seasons held out,catchment drivers,14,Khurdopin,2018-05-10,True,False,0.473,,
+seasons held out,catchment drivers,14,Khurdopin,2019-05-10,True,True,0.7,2019-05-07,3.0
+seasons held out,catchment drivers,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.842,2021-04-24,17.0
+seasons held out,catchment drivers,14,Kyagar,2018-08-10,True,False,0.001,2018-06-11,60.0
+seasons held out,catchment drivers,14,Kyagar,2019-07-25,True,True,0.958,2019-05-26,60.0
+seasons held out,catchment drivers,7,Shisper,2019-06-22,True,True,0.949,2019-04-23,60.0
+seasons held out,catchment drivers,7,Shisper,2020-05-29,True,True,0.965,2020-03-30,60.0
+seasons held out,catchment drivers,7,Shisper,2021-05-15,True,True,0.834,2021-03-19,57.0
+seasons held out,catchment drivers,7,Shisper,2022-05-07,True,True,0.857,2022-03-16,52.0
+seasons held out,catchment drivers,7,Khurdopin,2018-05-10,True,True,0.5,2018-05-01,9.0
+seasons held out,catchment drivers,7,Khurdopin,2019-05-10,True,True,0.753,2019-05-06,4.0
+seasons held out,catchment drivers,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.886,2021-04-23,18.0
+seasons held out,catchment drivers,7,Kyagar,2018-08-10,True,False,0.009,2018-06-11,60.0
+seasons held out,catchment drivers,7,Kyagar,2019-07-25,True,True,0.918,2019-05-26,60.0
+seasons held out,catchment drivers,30,Shisper,2019-06-22,True,True,0.98,2019-04-23,60.0
+seasons held out,catchment drivers,30,Shisper,2020-05-29,True,True,0.984,2020-03-30,60.0
+seasons held out,catchment drivers,30,Shisper,2021-05-15,True,True,0.95,2021-03-19,57.0
+seasons held out,catchment drivers,30,Shisper,2022-05-07,True,True,0.715,2022-04-07,30.0
+seasons held out,catchment drivers,30,Khurdopin,2018-05-10,True,True,0.581,2018-05-01,9.0
+seasons held out,catchment drivers,30,Khurdopin,2019-05-10,True,True,0.747,2019-04-18,22.0
+seasons held out,catchment drivers,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.851,2021-04-23,18.0
+seasons held out,catchment drivers,30,Kyagar,2018-08-10,True,False,0.094,2018-06-11,60.0
+seasons held out,catchment drivers,30,Kyagar,2019-07-25,True,True,0.946,2019-05-26,60.0
+seasons held out,surface anomalies (Shisper),14,Shisper,2019-06-22,True,False,0.432,2019-05-27,26.0
+seasons held out,surface anomalies (Shisper),14,Shisper,2020-05-29,True,True,0.96,2020-05-03,26.0
+seasons held out,surface anomalies (Shisper),14,Shisper,2021-05-15,True,True,0.591,2021-04-16,29.0
+seasons held out,surface anomalies (Shisper),14,Shisper,2022-05-07,True,False,0.002,,
+seasons held out,surface anomalies (Shisper),14,Khurdopin,2018-05-10,False,False,,,
+seasons held out,surface anomalies (Shisper),14,Khurdopin,2019-05-10,False,False,,,
+seasons held out,surface anomalies (Shisper),14,Khurdopin,2021-05-11 to 2021-05-17,False,False,,,
+seasons held out,surface anomalies (Shisper),14,Kyagar,2018-08-10,False,False,,,
+seasons held out,surface anomalies (Shisper),14,Kyagar,2019-07-25,False,False,,,
+seasons held out,surface anomalies (Shisper),7,Shisper,2019-06-22,True,False,0.485,2019-05-26,27.0
+seasons held out,surface anomalies (Shisper),7,Shisper,2020-05-29,True,True,0.877,2020-05-03,26.0
+seasons held out,surface anomalies (Shisper),7,Shisper,2021-05-15,True,True,0.565,2021-04-16,29.0
+seasons held out,surface anomalies (Shisper),7,Shisper,2022-05-07,True,False,0.002,,
+seasons held out,surface anomalies (Shisper),7,Khurdopin,2018-05-10,False,False,,,
+seasons held out,surface anomalies (Shisper),7,Khurdopin,2019-05-10,False,False,,,
+seasons held out,surface anomalies (Shisper),7,Khurdopin,2021-05-11 to 2021-05-17,False,False,,,
+seasons held out,surface anomalies (Shisper),7,Kyagar,2018-08-10,False,False,,,
+seasons held out,surface anomalies (Shisper),7,Kyagar,2019-07-25,False,False,,,
+seasons held out,surface anomalies (Shisper),30,Shisper,2019-06-22,True,True,0.77,2019-05-27,26.0
+seasons held out,surface anomalies (Shisper),30,Shisper,2020-05-29,True,True,0.937,2020-05-03,26.0
+seasons held out,surface anomalies (Shisper),30,Shisper,2021-05-15,True,True,0.727,2021-04-16,29.0
+seasons held out,surface anomalies (Shisper),30,Shisper,2022-05-07,True,False,0.0,,
+seasons held out,surface anomalies (Shisper),30,Khurdopin,2018-05-10,False,False,,,
+seasons held out,surface anomalies (Shisper),30,Khurdopin,2019-05-10,False,False,,,
+seasons held out,surface anomalies (Shisper),30,Khurdopin,2021-05-11 to 2021-05-17,False,False,,,
+seasons held out,surface anomalies (Shisper),30,Kyagar,2018-08-10,False,False,,,
+seasons held out,surface anomalies (Shisper),30,Kyagar,2019-07-25,False,False,,,
+seasons held out,lake + drivers,14,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake + drivers,14,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+seasons held out,lake + drivers,14,Shisper,2021-05-15,True,True,0.939,2021-04-03,42.0
+seasons held out,lake + drivers,14,Shisper,2022-05-07,True,True,0.999,2022-04-10,27.0
+seasons held out,lake + drivers,14,Khurdopin,2018-05-10,True,False,0.003,,
+seasons held out,lake + drivers,14,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,lake + drivers,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake + drivers,14,Kyagar,2018-08-10,True,False,0.0,2018-07-02,39.0
+seasons held out,lake + drivers,14,Kyagar,2019-07-25,True,True,0.939,2019-07-17,8.0
+seasons held out,lake + drivers,7,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake + drivers,7,Shisper,2020-05-29,True,True,1.0,2020-04-27,32.0
+seasons held out,lake + drivers,7,Shisper,2021-05-15,True,True,0.54,2021-04-03,42.0
+seasons held out,lake + drivers,7,Shisper,2022-05-07,True,False,0.435,2022-04-10,27.0
+seasons held out,lake + drivers,7,Khurdopin,2018-05-10,True,False,0.002,,
+seasons held out,lake + drivers,7,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,lake + drivers,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake + drivers,7,Kyagar,2018-08-10,True,False,0.0,2018-07-02,39.0
+seasons held out,lake + drivers,7,Kyagar,2019-07-25,True,True,0.896,2019-07-17,8.0
+seasons held out,lake + drivers,30,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake + drivers,30,Shisper,2020-05-29,True,True,0.999,2020-04-25,34.0
+seasons held out,lake + drivers,30,Shisper,2021-05-15,True,True,0.979,2021-03-16,60.0
+seasons held out,lake + drivers,30,Shisper,2022-05-07,True,True,0.994,2022-04-10,27.0
+seasons held out,lake + drivers,30,Khurdopin,2018-05-10,True,False,0.073,,
+seasons held out,lake + drivers,30,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,lake + drivers,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake + drivers,30,Kyagar,2018-08-10,True,True,0.977,2018-07-02,39.0
+seasons held out,lake + drivers,30,Kyagar,2019-07-25,True,True,1.0,2019-07-07,18.0
+seasons held out,all variables,14,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,all variables,14,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+seasons held out,all variables,14,Shisper,2021-05-15,True,True,0.942,2021-04-18,27.0
+seasons held out,all variables,14,Shisper,2022-05-07,True,True,1.0,2022-03-08,60.0
+seasons held out,all variables,14,Khurdopin,2018-05-10,True,False,0.001,,
+seasons held out,all variables,14,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,all variables,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,all variables,14,Kyagar,2018-08-10,True,False,0.011,2018-07-02,39.0
+seasons held out,all variables,14,Kyagar,2019-07-25,True,True,0.788,2019-07-17,8.0
+seasons held out,all variables,7,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,all variables,7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+seasons held out,all variables,7,Shisper,2021-05-15,True,True,0.629,2021-04-25,20.0
+seasons held out,all variables,7,Shisper,2022-05-07,True,True,0.999,2022-03-08,60.0
+seasons held out,all variables,7,Khurdopin,2018-05-10,True,False,0.001,,
+seasons held out,all variables,7,Khurdopin,2019-05-10,True,True,1.0,2019-04-21,19.0
+seasons held out,all variables,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,all variables,7,Kyagar,2018-08-10,True,False,0.0,2018-07-02,39.0
+seasons held out,all variables,7,Kyagar,2019-07-25,True,True,0.548,2019-07-17,8.0
+seasons held out,all variables,30,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,all variables,30,Shisper,2020-05-29,True,True,1.0,2020-04-25,34.0
+seasons held out,all variables,30,Shisper,2021-05-15,True,True,0.989,2021-04-13,32.0
+seasons held out,all variables,30,Shisper,2022-05-07,True,True,1.0,2022-03-08,60.0
+seasons held out,all variables,30,Khurdopin,2018-05-10,True,False,0.109,,
+seasons held out,all variables,30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+seasons held out,all variables,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,all variables,30,Kyagar,2018-08-10,True,True,0.998,2018-07-02,39.0
+seasons held out,all variables,30,Kyagar,2019-07-25,True,True,1.0,2019-07-07,18.0
+forward in time,seasonal baseline,14,Shisper,2019-06-22,True,False,0.002,,
+forward in time,seasonal baseline,14,Shisper,2020-05-29,True,True,0.695,2020-05-14,15.0
+forward in time,seasonal baseline,14,Shisper,2021-05-15,True,True,0.777,2021-04-29,16.0
+forward in time,seasonal baseline,14,Shisper,2022-05-07,True,True,0.827,2022-04-19,18.0
+forward in time,seasonal baseline,14,Khurdopin,2018-05-10,False,False,,,
+forward in time,seasonal baseline,14,Khurdopin,2019-05-10,True,True,0.873,2019-03-19,52.0
+forward in time,seasonal baseline,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.837,2021-03-28,44.0
+forward in time,seasonal baseline,14,Kyagar,2018-08-10,False,False,,,
+forward in time,seasonal baseline,14,Kyagar,2019-07-25,True,True,0.891,2019-06-22,33.0
+forward in time,seasonal baseline,7,Shisper,2019-06-22,True,False,0.002,,
+forward in time,seasonal baseline,7,Shisper,2020-05-29,True,True,0.641,2020-05-19,10.0
+forward in time,seasonal baseline,7,Shisper,2021-05-15,True,True,0.718,2021-05-03,12.0
+forward in time,seasonal baseline,7,Shisper,2022-05-07,True,True,0.782,2022-04-23,14.0
+forward in time,seasonal baseline,7,Khurdopin,2018-05-10,False,False,,,
+forward in time,seasonal baseline,7,Khurdopin,2019-05-10,True,True,0.893,2019-03-18,53.0
+forward in time,seasonal baseline,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.84,2021-03-30,42.0
+forward in time,seasonal baseline,7,Kyagar,2018-08-10,False,False,,,
+forward in time,seasonal baseline,7,Kyagar,2019-07-25,True,True,0.85,2019-06-28,27.0
+forward in time,seasonal baseline,30,Shisper,2019-06-22,True,False,0.002,,
+forward in time,seasonal baseline,30,Shisper,2020-05-29,True,True,0.772,2020-05-04,25.0
+forward in time,seasonal baseline,30,Shisper,2021-05-15,True,True,0.86,2021-04-19,26.0
+forward in time,seasonal baseline,30,Shisper,2022-05-07,True,True,0.897,2022-04-09,28.0
+forward in time,seasonal baseline,30,Khurdopin,2018-05-10,False,False,,,
+forward in time,seasonal baseline,30,Khurdopin,2019-05-10,True,True,0.8,2019-03-24,47.0
+forward in time,seasonal baseline,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.831,2021-03-21,51.0
+forward in time,seasonal baseline,30,Kyagar,2018-08-10,False,False,,,
+forward in time,seasonal baseline,30,Kyagar,2019-07-25,True,True,0.937,2019-06-11,44.0
+forward in time,lake (S2),14,Shisper,2019-06-22,True,False,0.0,,
+forward in time,lake (S2),14,Shisper,2020-05-29,True,True,0.986,2020-04-30,29.0
+forward in time,lake (S2),14,Shisper,2021-05-15,True,True,0.637,2021-03-31,45.0
+forward in time,lake (S2),14,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+forward in time,lake (S2),14,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake (S2),14,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake (S2),14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake (S2),14,Kyagar,2018-08-10,False,False,,,
+forward in time,lake (S2),14,Kyagar,2019-07-25,True,False,0.483,,
+forward in time,lake (S2),7,Shisper,2019-06-22,True,False,0.0,,
+forward in time,lake (S2),7,Shisper,2020-05-29,True,True,0.935,2020-04-30,29.0
+forward in time,lake (S2),7,Shisper,2021-05-15,True,True,0.54,2021-04-10,35.0
+forward in time,lake (S2),7,Shisper,2022-05-07,True,False,0.358,2022-04-10,27.0
+forward in time,lake (S2),7,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake (S2),7,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake (S2),7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake (S2),7,Kyagar,2018-08-10,False,False,,,
+forward in time,lake (S2),7,Kyagar,2019-07-25,True,False,0.194,,
+forward in time,lake (S2),30,Shisper,2019-06-22,True,False,0.0,,
+forward in time,lake (S2),30,Shisper,2020-05-29,True,True,0.999,2020-04-30,29.0
+forward in time,lake (S2),30,Shisper,2021-05-15,True,True,0.679,2021-03-16,60.0
+forward in time,lake (S2),30,Shisper,2022-05-07,True,True,0.996,2022-03-26,42.0
+forward in time,lake (S2),30,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake (S2),30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake (S2),30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake (S2),30,Kyagar,2018-08-10,False,False,,,
+forward in time,lake (S2),30,Kyagar,2019-07-25,True,True,0.871,2019-07-17,8.0
+forward in time,lake (S2 + S1),14,Shisper,2019-06-22,True,False,0.001,,
+forward in time,lake (S2 + S1),14,Shisper,2020-05-29,True,True,0.773,2020-04-30,29.0
+forward in time,lake (S2 + S1),14,Shisper,2021-05-15,True,True,0.666,2021-04-02,43.0
+forward in time,lake (S2 + S1),14,Shisper,2022-05-07,True,True,0.999,2022-04-10,27.0
+forward in time,lake (S2 + S1),14,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake (S2 + S1),14,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake (S2 + S1),14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake (S2 + S1),14,Kyagar,2018-08-10,False,False,,,
+forward in time,lake (S2 + S1),14,Kyagar,2019-07-25,True,True,0.637,2019-07-20,5.0
+forward in time,lake (S2 + S1),7,Shisper,2019-06-22,True,False,0.0,2019-05-02,51.0
+forward in time,lake (S2 + S1),7,Shisper,2020-05-29,True,True,0.841,2020-04-30,29.0
+forward in time,lake (S2 + S1),7,Shisper,2021-05-15,True,True,0.542,2021-04-10,35.0
+forward in time,lake (S2 + S1),7,Shisper,2022-05-07,True,False,0.383,2022-04-10,27.0
+forward in time,lake (S2 + S1),7,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake (S2 + S1),7,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake (S2 + S1),7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake (S2 + S1),7,Kyagar,2018-08-10,False,False,,,
+forward in time,lake (S2 + S1),7,Kyagar,2019-07-25,True,False,0.096,,
+forward in time,lake (S2 + S1),30,Shisper,2019-06-22,True,False,0.002,,
+forward in time,lake (S2 + S1),30,Shisper,2020-05-29,True,True,0.985,2020-04-30,29.0
+forward in time,lake (S2 + S1),30,Shisper,2021-05-15,True,True,0.684,2021-03-16,60.0
+forward in time,lake (S2 + S1),30,Shisper,2022-05-07,True,True,0.996,2022-03-26,42.0
+forward in time,lake (S2 + S1),30,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake (S2 + S1),30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake (S2 + S1),30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake (S2 + S1),30,Kyagar,2018-08-10,False,False,,,
+forward in time,lake (S2 + S1),30,Kyagar,2019-07-25,True,True,0.951,2019-07-17,8.0
+forward in time,catchment drivers,14,Shisper,2019-06-22,True,False,0.336,2019-05-08,45.0
+forward in time,catchment drivers,14,Shisper,2020-05-29,True,True,0.898,2020-04-04,55.0
+forward in time,catchment drivers,14,Shisper,2021-05-15,True,True,0.874,2021-03-31,45.0
+forward in time,catchment drivers,14,Shisper,2022-05-07,True,True,0.886,2022-03-14,54.0
+forward in time,catchment drivers,14,Khurdopin,2018-05-10,False,False,,,
+forward in time,catchment drivers,14,Khurdopin,2019-05-10,True,True,0.672,2019-04-18,22.0
+forward in time,catchment drivers,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.772,2021-04-25,16.0
+forward in time,catchment drivers,14,Kyagar,2018-08-10,False,False,,,
+forward in time,catchment drivers,14,Kyagar,2019-07-25,True,True,0.97,2019-05-26,60.0
+forward in time,catchment drivers,7,Shisper,2019-06-22,True,True,0.631,2019-05-07,46.0
+forward in time,catchment drivers,7,Shisper,2020-05-29,True,True,0.855,2020-04-03,56.0
+forward in time,catchment drivers,7,Shisper,2021-05-15,True,True,0.636,2021-03-31,45.0
+forward in time,catchment drivers,7,Shisper,2022-05-07,True,True,0.933,2022-03-10,58.0
+forward in time,catchment drivers,7,Khurdopin,2018-05-10,False,False,,,
+forward in time,catchment drivers,7,Khurdopin,2019-05-10,True,True,0.816,2019-04-07,33.0
+forward in time,catchment drivers,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.876,2021-04-24,17.0
+forward in time,catchment drivers,7,Kyagar,2018-08-10,False,False,,,
+forward in time,catchment drivers,7,Kyagar,2019-07-25,True,True,0.935,2019-05-26,60.0
+forward in time,catchment drivers,30,Shisper,2019-06-22,True,True,0.719,2019-05-10,43.0
+forward in time,catchment drivers,30,Shisper,2020-05-29,True,True,0.941,2020-04-04,55.0
+forward in time,catchment drivers,30,Shisper,2021-05-15,True,True,0.884,2021-03-30,46.0
+forward in time,catchment drivers,30,Shisper,2022-05-07,True,True,0.813,2022-03-15,53.0
+forward in time,catchment drivers,30,Khurdopin,2018-05-10,False,False,,,
+forward in time,catchment drivers,30,Khurdopin,2019-05-10,True,True,0.589,2019-04-18,22.0
+forward in time,catchment drivers,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.793,2021-04-25,16.0
+forward in time,catchment drivers,30,Kyagar,2018-08-10,False,False,,,
+forward in time,catchment drivers,30,Kyagar,2019-07-25,True,True,0.965,2019-05-26,60.0
+forward in time,surface anomalies (Shisper),14,Shisper,2019-06-22,False,False,,,
+forward in time,surface anomalies (Shisper),14,Shisper,2020-05-29,True,True,1.0,2020-04-28,31.0
+forward in time,surface anomalies (Shisper),14,Shisper,2021-05-15,True,False,0.004,2021-04-16,29.0
+forward in time,surface anomalies (Shisper),14,Shisper,2022-05-07,True,False,0.008,,
+forward in time,surface anomalies (Shisper),14,Khurdopin,2018-05-10,False,False,,,
+forward in time,surface anomalies (Shisper),14,Khurdopin,2019-05-10,False,False,,,
+forward in time,surface anomalies (Shisper),14,Khurdopin,2021-05-11 to 2021-05-17,False,False,,,
+forward in time,surface anomalies (Shisper),14,Kyagar,2018-08-10,False,False,,,
+forward in time,surface anomalies (Shisper),14,Kyagar,2019-07-25,False,False,,,
+forward in time,surface anomalies (Shisper),7,Shisper,2019-06-22,False,False,,,
+forward in time,surface anomalies (Shisper),7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+forward in time,surface anomalies (Shisper),7,Shisper,2021-05-15,True,False,0.0,2021-04-16,29.0
+forward in time,surface anomalies (Shisper),7,Shisper,2022-05-07,True,False,0.011,,
+forward in time,surface anomalies (Shisper),7,Khurdopin,2018-05-10,False,False,,,
+forward in time,surface anomalies (Shisper),7,Khurdopin,2019-05-10,False,False,,,
+forward in time,surface anomalies (Shisper),7,Khurdopin,2021-05-11 to 2021-05-17,False,False,,,
+forward in time,surface anomalies (Shisper),7,Kyagar,2018-08-10,False,False,,,
+forward in time,surface anomalies (Shisper),7,Kyagar,2019-07-25,False,False,,,
+forward in time,surface anomalies (Shisper),30,Shisper,2019-06-22,False,False,,,
+forward in time,surface anomalies (Shisper),30,Shisper,2020-05-29,True,True,0.995,2020-04-26,33.0
+forward in time,surface anomalies (Shisper),30,Shisper,2021-05-15,True,True,0.687,2021-04-16,29.0
+forward in time,surface anomalies (Shisper),30,Shisper,2022-05-07,True,False,0.0,,
+forward in time,surface anomalies (Shisper),30,Khurdopin,2018-05-10,False,False,,,
+forward in time,surface anomalies (Shisper),30,Khurdopin,2019-05-10,False,False,,,
+forward in time,surface anomalies (Shisper),30,Khurdopin,2021-05-11 to 2021-05-17,False,False,,,
+forward in time,surface anomalies (Shisper),30,Kyagar,2018-08-10,False,False,,,
+forward in time,surface anomalies (Shisper),30,Kyagar,2019-07-25,False,False,,,
+forward in time,lake + drivers,14,Shisper,2019-06-22,True,False,0.0,,
+forward in time,lake + drivers,14,Shisper,2020-05-29,True,True,0.923,2020-04-30,29.0
+forward in time,lake + drivers,14,Shisper,2021-05-15,True,True,0.912,2021-04-03,42.0
+forward in time,lake + drivers,14,Shisper,2022-05-07,True,True,0.996,2022-04-10,27.0
+forward in time,lake + drivers,14,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake + drivers,14,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake + drivers,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake + drivers,14,Kyagar,2018-08-10,False,False,,,
+forward in time,lake + drivers,14,Kyagar,2019-07-25,True,False,0.008,,
+forward in time,lake + drivers,7,Shisper,2019-06-22,True,False,0.0,,
+forward in time,lake + drivers,7,Shisper,2020-05-29,True,True,0.669,2020-04-30,29.0
+forward in time,lake + drivers,7,Shisper,2021-05-15,True,False,0.37,2021-04-04,41.0
+forward in time,lake + drivers,7,Shisper,2022-05-07,True,True,0.56,2022-04-10,27.0
+forward in time,lake + drivers,7,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake + drivers,7,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake + drivers,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake + drivers,7,Kyagar,2018-08-10,False,False,,,
+forward in time,lake + drivers,7,Kyagar,2019-07-25,True,False,0.034,,
+forward in time,lake + drivers,30,Shisper,2019-06-22,True,False,0.002,,
+forward in time,lake + drivers,30,Shisper,2020-05-29,True,True,0.975,2020-04-25,34.0
+forward in time,lake + drivers,30,Shisper,2021-05-15,True,True,0.958,2021-03-16,60.0
+forward in time,lake + drivers,30,Shisper,2022-05-07,True,True,0.984,2022-03-16,52.0
+forward in time,lake + drivers,30,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake + drivers,30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake + drivers,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake + drivers,30,Kyagar,2018-08-10,False,False,,,
+forward in time,lake + drivers,30,Kyagar,2019-07-25,True,True,0.857,2019-07-17,8.0
+forward in time,all variables,14,Shisper,2019-06-22,True,False,0.0,,
+forward in time,all variables,14,Shisper,2020-05-29,True,True,1.0,2020-05-03,26.0
+forward in time,all variables,14,Shisper,2021-05-15,True,True,0.991,2021-04-18,27.0
+forward in time,all variables,14,Shisper,2022-05-07,True,True,1.0,2022-03-08,60.0
+forward in time,all variables,14,Khurdopin,2018-05-10,False,False,,,
+forward in time,all variables,14,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,all variables,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,all variables,14,Kyagar,2018-08-10,False,False,,,
+forward in time,all variables,14,Kyagar,2019-07-25,True,False,0.013,,
+forward in time,all variables,7,Shisper,2019-06-22,True,False,0.0,,
+forward in time,all variables,7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+forward in time,all variables,7,Shisper,2021-05-15,True,True,0.897,2021-04-25,20.0
+forward in time,all variables,7,Shisper,2022-05-07,True,True,1.0,2022-03-08,60.0
+forward in time,all variables,7,Khurdopin,2018-05-10,False,False,,,
+forward in time,all variables,7,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,all variables,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,all variables,7,Kyagar,2018-08-10,False,False,,,
+forward in time,all variables,7,Kyagar,2019-07-25,True,False,0.053,,
+forward in time,all variables,30,Shisper,2019-06-22,True,False,0.005,,
+forward in time,all variables,30,Shisper,2020-05-29,True,True,1.0,2020-04-27,32.0
+forward in time,all variables,30,Shisper,2021-05-15,True,True,0.995,2021-04-16,29.0
+forward in time,all variables,30,Shisper,2022-05-07,True,True,1.0,2022-03-08,60.0
+forward in time,all variables,30,Khurdopin,2018-05-10,False,False,,,
+forward in time,all variables,30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,all variables,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,all variables,30,Kyagar,2018-08-10,False,False,,,
+forward in time,all variables,30,Kyagar,2019-07-25,True,True,0.905,2019-07-17,8.0
+lakes held out,seasonal baseline,14,Shisper,2019-06-22,True,False,0.0,,
+lakes held out,seasonal baseline,14,Shisper,2020-05-29,True,False,0.0,,
+lakes held out,seasonal baseline,14,Shisper,2021-05-15,True,False,0.0,,
+lakes held out,seasonal baseline,14,Shisper,2022-05-07,True,False,0.0,,
+lakes held out,seasonal baseline,14,Khurdopin,2018-05-10,True,False,0.0,,
+lakes held out,seasonal baseline,14,Khurdopin,2019-05-10,True,False,0.0,,
+lakes held out,seasonal baseline,14,Khurdopin,2021-05-11 to 2021-05-17,True,False,0.0,,
+lakes held out,seasonal baseline,14,Kyagar,2018-08-10,True,False,0.0,,
+lakes held out,seasonal baseline,14,Kyagar,2019-07-25,True,False,0.0,,
+lakes held out,seasonal baseline,7,Shisper,2019-06-22,True,False,0.0,,
+lakes held out,seasonal baseline,7,Shisper,2020-05-29,True,False,0.0,,
+lakes held out,seasonal baseline,7,Shisper,2021-05-15,True,False,0.0,,
+lakes held out,seasonal baseline,7,Shisper,2022-05-07,True,False,0.0,,
+lakes held out,seasonal baseline,7,Khurdopin,2018-05-10,True,False,0.0,,
+lakes held out,seasonal baseline,7,Khurdopin,2019-05-10,True,False,0.0,,
+lakes held out,seasonal baseline,7,Khurdopin,2021-05-11 to 2021-05-17,True,False,0.0,,
+lakes held out,seasonal baseline,7,Kyagar,2018-08-10,True,False,0.0,,
+lakes held out,seasonal baseline,7,Kyagar,2019-07-25,True,False,0.0,,
+lakes held out,seasonal baseline,30,Shisper,2019-06-22,True,False,0.0,,
+lakes held out,seasonal baseline,30,Shisper,2020-05-29,True,False,0.0,,
+lakes held out,seasonal baseline,30,Shisper,2021-05-15,True,False,0.0,,
+lakes held out,seasonal baseline,30,Shisper,2022-05-07,True,False,0.0,,
+lakes held out,seasonal baseline,30,Khurdopin,2018-05-10,True,False,0.0,,
+lakes held out,seasonal baseline,30,Khurdopin,2019-05-10,True,False,0.0,,
+lakes held out,seasonal baseline,30,Khurdopin,2021-05-11 to 2021-05-17,True,False,0.0,,
+lakes held out,seasonal baseline,30,Kyagar,2018-08-10,True,False,0.0,,
+lakes held out,seasonal baseline,30,Kyagar,2019-07-25,True,False,0.0,,
+lakes held out,lake (S2),14,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+lakes held out,lake (S2),14,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+lakes held out,lake (S2),14,Shisper,2021-05-15,True,True,0.744,2021-04-10,35.0
+lakes held out,lake (S2),14,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+lakes held out,lake (S2),14,Khurdopin,2018-05-10,True,False,0.34,,
+lakes held out,lake (S2),14,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,lake (S2),14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+lakes held out,lake (S2),14,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+lakes held out,lake (S2),14,Kyagar,2019-07-25,True,True,0.994,2019-07-17,8.0
+lakes held out,lake (S2),7,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+lakes held out,lake (S2),7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+lakes held out,lake (S2),7,Shisper,2021-05-15,True,True,0.767,2021-04-10,35.0
+lakes held out,lake (S2),7,Shisper,2022-05-07,True,False,0.113,2022-04-10,27.0
+lakes held out,lake (S2),7,Khurdopin,2018-05-10,True,False,0.36,,
+lakes held out,lake (S2),7,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,lake (S2),7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+lakes held out,lake (S2),7,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+lakes held out,lake (S2),7,Kyagar,2019-07-25,True,True,0.992,2019-07-17,8.0
+lakes held out,lake (S2),30,Shisper,2019-06-22,True,True,0.957,2019-04-23,60.0
+lakes held out,lake (S2),30,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+lakes held out,lake (S2),30,Shisper,2021-05-15,True,True,0.621,2021-03-16,60.0
+lakes held out,lake (S2),30,Shisper,2022-05-07,True,True,1.0,2022-03-11,57.0
+lakes held out,lake (S2),30,Khurdopin,2018-05-10,True,False,0.311,,
+lakes held out,lake (S2),30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,lake (S2),30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+lakes held out,lake (S2),30,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+lakes held out,lake (S2),30,Kyagar,2019-07-25,True,True,0.996,2019-07-07,18.0
+lakes held out,lake (S2 + S1),14,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+lakes held out,lake (S2 + S1),14,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+lakes held out,lake (S2 + S1),14,Shisper,2021-05-15,True,True,0.871,2021-04-10,35.0
+lakes held out,lake (S2 + S1),14,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+lakes held out,lake (S2 + S1),14,Khurdopin,2018-05-10,True,False,0.341,,
+lakes held out,lake (S2 + S1),14,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,lake (S2 + S1),14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+lakes held out,lake (S2 + S1),14,Kyagar,2018-08-10,True,True,0.994,2018-07-12,29.0
+lakes held out,lake (S2 + S1),14,Kyagar,2019-07-25,True,False,0.016,,
+lakes held out,lake (S2 + S1),7,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+lakes held out,lake (S2 + S1),7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+lakes held out,lake (S2 + S1),7,Shisper,2021-05-15,True,True,0.769,2021-04-10,35.0
+lakes held out,lake (S2 + S1),7,Shisper,2022-05-07,True,False,0.082,2022-04-10,27.0
+lakes held out,lake (S2 + S1),7,Khurdopin,2018-05-10,True,False,0.463,,
+lakes held out,lake (S2 + S1),7,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,lake (S2 + S1),7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+lakes held out,lake (S2 + S1),7,Kyagar,2018-08-10,True,True,0.999,2018-07-12,29.0
+lakes held out,lake (S2 + S1),7,Kyagar,2019-07-25,True,False,0.067,,
+lakes held out,lake (S2 + S1),30,Shisper,2019-06-22,True,True,0.957,2019-04-23,60.0
+lakes held out,lake (S2 + S1),30,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+lakes held out,lake (S2 + S1),30,Shisper,2021-05-15,True,True,0.62,2021-03-16,60.0
+lakes held out,lake (S2 + S1),30,Shisper,2022-05-07,True,True,1.0,2022-03-11,57.0
+lakes held out,lake (S2 + S1),30,Khurdopin,2018-05-10,True,False,0.311,,
+lakes held out,lake (S2 + S1),30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,lake (S2 + S1),30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+lakes held out,lake (S2 + S1),30,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+lakes held out,lake (S2 + S1),30,Kyagar,2019-07-25,True,True,0.862,2019-07-07,18.0
+lakes held out,catchment drivers,14,Shisper,2019-06-22,True,True,0.869,2019-04-23,60.0
+lakes held out,catchment drivers,14,Shisper,2020-05-29,True,True,0.959,2020-03-30,60.0
+lakes held out,catchment drivers,14,Shisper,2021-05-15,True,True,0.944,2021-03-16,60.0
+lakes held out,catchment drivers,14,Shisper,2022-05-07,True,True,0.945,2022-03-08,60.0
+lakes held out,catchment drivers,14,Khurdopin,2018-05-10,True,False,0.171,,
+lakes held out,catchment drivers,14,Khurdopin,2019-05-10,True,False,0.302,,
+lakes held out,catchment drivers,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.654,2021-05-04,7.0
+lakes held out,catchment drivers,14,Kyagar,2018-08-10,True,True,0.694,2018-06-11,60.0
+lakes held out,catchment drivers,14,Kyagar,2019-07-25,True,True,0.983,2019-05-26,60.0
+lakes held out,catchment drivers,7,Shisper,2019-06-22,True,True,0.968,2019-04-23,60.0
+lakes held out,catchment drivers,7,Shisper,2020-05-29,True,True,0.905,2020-03-30,60.0
+lakes held out,catchment drivers,7,Shisper,2021-05-15,True,True,0.531,2021-03-16,60.0
+lakes held out,catchment drivers,7,Shisper,2022-05-07,True,True,0.978,2022-03-08,60.0
+lakes held out,catchment drivers,7,Khurdopin,2018-05-10,True,False,0.067,,
+lakes held out,catchment drivers,7,Khurdopin,2019-05-10,True,False,0.175,,
+lakes held out,catchment drivers,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.531,2021-05-10,1.0
+lakes held out,catchment drivers,7,Kyagar,2018-08-10,True,True,0.613,2018-06-11,60.0
+lakes held out,catchment drivers,7,Kyagar,2019-07-25,True,True,0.976,2019-05-26,60.0
+lakes held out,catchment drivers,30,Shisper,2019-06-22,True,True,0.949,2019-04-23,60.0
+lakes held out,catchment drivers,30,Shisper,2020-05-29,True,True,0.97,2020-03-30,60.0
+lakes held out,catchment drivers,30,Shisper,2021-05-15,True,True,0.952,2021-03-16,60.0
+lakes held out,catchment drivers,30,Shisper,2022-05-07,True,True,0.88,2022-03-08,60.0
+lakes held out,catchment drivers,30,Khurdopin,2018-05-10,True,False,0.299,,
+lakes held out,catchment drivers,30,Khurdopin,2019-05-10,True,True,0.536,2019-05-09,1.0
+lakes held out,catchment drivers,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,0.725,2021-04-29,12.0
+lakes held out,catchment drivers,30,Kyagar,2018-08-10,True,True,0.955,2018-06-11,60.0
+lakes held out,catchment drivers,30,Kyagar,2019-07-25,True,True,0.975,2019-05-26,60.0
+lakes held out,lake + drivers,14,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+lakes held out,lake + drivers,14,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+lakes held out,lake + drivers,14,Shisper,2021-05-15,True,True,0.993,2021-03-31,45.0
+lakes held out,lake + drivers,14,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+lakes held out,lake + drivers,14,Khurdopin,2018-05-10,True,False,0.016,,
+lakes held out,lake + drivers,14,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,lake + drivers,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+lakes held out,lake + drivers,14,Kyagar,2018-08-10,True,True,0.998,2018-07-05,36.0
+lakes held out,lake + drivers,14,Kyagar,2019-07-25,True,True,0.986,2019-07-07,18.0
+lakes held out,lake + drivers,7,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+lakes held out,lake + drivers,7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+lakes held out,lake + drivers,7,Shisper,2021-05-15,True,True,0.572,2021-03-31,45.0
+lakes held out,lake + drivers,7,Shisper,2022-05-07,True,True,0.844,2022-04-10,27.0
+lakes held out,lake + drivers,7,Khurdopin,2018-05-10,True,False,0.023,,
+lakes held out,lake + drivers,7,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,lake + drivers,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-05,36.0
+lakes held out,lake + drivers,7,Kyagar,2018-08-10,True,True,0.999,2018-06-11,60.0
+lakes held out,lake + drivers,7,Kyagar,2019-07-25,True,True,0.984,2019-07-07,18.0
+lakes held out,lake + drivers,30,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+lakes held out,lake + drivers,30,Shisper,2020-05-29,True,True,1.0,2020-04-02,57.0
+lakes held out,lake + drivers,30,Shisper,2021-05-15,True,True,0.996,2021-03-16,60.0
+lakes held out,lake + drivers,30,Shisper,2022-05-07,True,True,1.0,2022-03-11,57.0
+lakes held out,lake + drivers,30,Khurdopin,2018-05-10,True,False,0.055,,
+lakes held out,lake + drivers,30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,lake + drivers,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+lakes held out,lake + drivers,30,Kyagar,2018-08-10,True,True,0.992,2018-07-02,39.0
+lakes held out,lake + drivers,30,Kyagar,2019-07-25,True,True,0.995,2019-07-07,18.0
+lakes held out,all variables,14,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+lakes held out,all variables,14,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+lakes held out,all variables,14,Shisper,2021-05-15,True,True,0.99,2021-03-31,45.0
+lakes held out,all variables,14,Shisper,2022-05-07,True,True,1.0,2022-03-27,41.0
+lakes held out,all variables,14,Khurdopin,2018-05-10,True,False,0.004,,
+lakes held out,all variables,14,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,all variables,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+lakes held out,all variables,14,Kyagar,2018-08-10,True,False,0.02,,
+lakes held out,all variables,14,Kyagar,2019-07-25,True,False,0.055,2019-07-07,18.0
+lakes held out,all variables,7,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+lakes held out,all variables,7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+lakes held out,all variables,7,Shisper,2021-05-15,True,False,0.486,2021-03-31,45.0
+lakes held out,all variables,7,Shisper,2022-05-07,True,True,0.795,2022-04-10,27.0
+lakes held out,all variables,7,Khurdopin,2018-05-10,True,False,0.006,,
+lakes held out,all variables,7,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,all variables,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-12,29.0
+lakes held out,all variables,7,Kyagar,2018-08-10,True,False,0.015,,
+lakes held out,all variables,7,Kyagar,2019-07-25,True,False,0.138,2019-07-07,18.0
+lakes held out,all variables,30,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+lakes held out,all variables,30,Shisper,2020-05-29,True,True,1.0,2020-04-02,57.0
+lakes held out,all variables,30,Shisper,2021-05-15,True,True,0.995,2021-03-16,60.0
+lakes held out,all variables,30,Shisper,2022-05-07,True,True,1.0,2022-03-11,57.0
+lakes held out,all variables,30,Khurdopin,2018-05-10,True,False,0.025,,
+lakes held out,all variables,30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+lakes held out,all variables,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+lakes held out,all variables,30,Kyagar,2018-08-10,True,True,0.941,2018-07-06,35.0
+lakes held out,all variables,30,Kyagar,2019-07-25,True,True,0.949,2019-07-07,18.0
+seasons held out,lake-area rule,14,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake-area rule,14,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+seasons held out,lake-area rule,14,Shisper,2021-05-15,True,False,0.0,2021-04-10,35.0
+seasons held out,lake-area rule,14,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+seasons held out,lake-area rule,14,Khurdopin,2018-05-10,True,False,0.0,,
+seasons held out,lake-area rule,14,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+seasons held out,lake-area rule,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake-area rule,14,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+seasons held out,lake-area rule,14,Kyagar,2019-07-25,True,False,0.0,,
+seasons held out,lake-area rule,7,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake-area rule,7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+seasons held out,lake-area rule,7,Shisper,2021-05-15,True,False,0.0,2021-04-10,35.0
+seasons held out,lake-area rule,7,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+seasons held out,lake-area rule,7,Khurdopin,2018-05-10,True,False,0.0,,
+seasons held out,lake-area rule,7,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+seasons held out,lake-area rule,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake-area rule,7,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+seasons held out,lake-area rule,7,Kyagar,2019-07-25,True,False,0.0,,
+seasons held out,lake-area rule,30,Shisper,2019-06-22,True,True,1.0,2019-04-23,60.0
+seasons held out,lake-area rule,30,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+seasons held out,lake-area rule,30,Shisper,2021-05-15,True,True,1.0,2021-04-10,35.0
+seasons held out,lake-area rule,30,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+seasons held out,lake-area rule,30,Khurdopin,2018-05-10,True,False,0.0,,
+seasons held out,lake-area rule,30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+seasons held out,lake-area rule,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+seasons held out,lake-area rule,30,Kyagar,2018-08-10,True,True,1.0,2018-07-02,39.0
+seasons held out,lake-area rule,30,Kyagar,2019-07-25,True,False,0.0,,
+forward in time,lake-area rule,14,Shisper,2019-06-22,False,False,,,
+forward in time,lake-area rule,14,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+forward in time,lake-area rule,14,Shisper,2021-05-15,True,False,0.0,,
+forward in time,lake-area rule,14,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+forward in time,lake-area rule,14,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake-area rule,14,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake-area rule,14,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake-area rule,14,Kyagar,2018-08-10,False,False,,,
+forward in time,lake-area rule,14,Kyagar,2019-07-25,True,False,0.0,,
+forward in time,lake-area rule,7,Shisper,2019-06-22,False,False,,,
+forward in time,lake-area rule,7,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+forward in time,lake-area rule,7,Shisper,2021-05-15,True,False,0.0,,
+forward in time,lake-area rule,7,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+forward in time,lake-area rule,7,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake-area rule,7,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake-area rule,7,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake-area rule,7,Kyagar,2018-08-10,False,False,,,
+forward in time,lake-area rule,7,Kyagar,2019-07-25,True,False,0.0,,
+forward in time,lake-area rule,30,Shisper,2019-06-22,False,False,,,
+forward in time,lake-area rule,30,Shisper,2020-05-29,True,True,1.0,2020-04-30,29.0
+forward in time,lake-area rule,30,Shisper,2021-05-15,True,False,0.0,,
+forward in time,lake-area rule,30,Shisper,2022-05-07,True,True,1.0,2022-03-26,42.0
+forward in time,lake-area rule,30,Khurdopin,2018-05-10,False,False,,,
+forward in time,lake-area rule,30,Khurdopin,2019-05-10,True,True,1.0,2019-04-08,32.0
+forward in time,lake-area rule,30,Khurdopin,2021-05-11 to 2021-05-17,True,True,1.0,2021-04-02,39.0
+forward in time,lake-area rule,30,Kyagar,2018-08-10,False,False,,,
+forward in time,lake-area rule,30,Kyagar,2019-07-25,True,False,0.0,,
+lakes held out,lake-area rule,14,Shisper,2019-06-22,False,False,,,
+lakes held out,lake-area rule,14,Shisper,2020-05-29,False,False,,,
+lakes held out,lake-area rule,14,Shisper,2021-05-15,False,False,,,
+lakes held out,lake-area rule,14,Shisper,2022-05-07,False,False,,,
+lakes held out,lake-area rule,14,Khurdopin,2018-05-10,False,False,,,
+lakes held out,lake-area rule,14,Khurdopin,2019-05-10,False,False,,,
+lakes held out,lake-area rule,14,Khurdopin,2021-05-11 to 2021-05-17,False,False,,,
+lakes held out,lake-area rule,14,Kyagar,2018-08-10,False,False,,,
+lakes held out,lake-area rule,14,Kyagar,2019-07-25,False,False,,,
+lakes held out,lake-area rule,7,Shisper,2019-06-22,False,False,,,
+lakes held out,lake-area rule,7,Shisper,2020-05-29,False,False,,,
+lakes held out,lake-area rule,7,Shisper,2021-05-15,False,False,,,
+lakes held out,lake-area rule,7,Shisper,2022-05-07,False,False,,,
+lakes held out,lake-area rule,7,Khurdopin,2018-05-10,False,False,,,
+lakes held out,lake-area rule,7,Khurdopin,2019-05-10,False,False,,,
+lakes held out,lake-area rule,7,Khurdopin,2021-05-11 to 2021-05-17,False,False,,,
+lakes held out,lake-area rule,7,Kyagar,2018-08-10,False,False,,,
+lakes held out,lake-area rule,7,Kyagar,2019-07-25,False,False,,,
+lakes held out,lake-area rule,30,Shisper,2019-06-22,False,False,,,
+lakes held out,lake-area rule,30,Shisper,2020-05-29,False,False,,,
+lakes held out,lake-area rule,30,Shisper,2021-05-15,False,False,,,
+lakes held out,lake-area rule,30,Shisper,2022-05-07,False,False,,,
+lakes held out,lake-area rule,30,Khurdopin,2018-05-10,False,False,,,
+lakes held out,lake-area rule,30,Khurdopin,2019-05-10,False,False,,,
+lakes held out,lake-area rule,30,Khurdopin,2021-05-11 to 2021-05-17,False,False,,,
+lakes held out,lake-area rule,30,Kyagar,2018-08-10,False,False,,,
+lakes held out,lake-area rule,30,Kyagar,2019-07-25,False,False,,,

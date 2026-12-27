@@ -1,0 +1,117 @@
+lake,region,season,last_view_with_lake,seen_by_before,first_view_without_lake,seen_by_after,window_days,use,lake_area_before_km2,last_clear_image_with_lake,first_clear_image_without_lake,share_left_on_it,proof,in_published_list,note
+Karakoram 250,Karakoram and West Kunlun,2020,2020-08-19,radar,2020-08-25,optical,6,scored,0.118,2020-08-18,2020-08-25,0.18,bare ground on clear images,2020 (year only),22 Aug about three quarters
+Karakoram 250,Karakoram and West Kunlun,2021,2021-08-26,radar,2021-08-30,optical,4,scored,0.133,2021-08-25,2021-09-04,0.18,bare ground on clear images,2021 (year only),
+Karakoram 250,Karakoram and West Kunlun,2022,2022-07-16,optical,2022-07-21,optical,5,scored,0.096,2022-07-16,2022-07-23,0.25,bare ground on clear images,2022 (year only),18 Jul about half
+Karakoram 250,Karakoram and West Kunlun,2023,2023-07-26,optical,2023-08-02,optical,7,scored,0.101,2023-07-26,2023-08-02,0.27,bare ground on clear images,,27 Jul nearly full
+Karakoram 250,Karakoram and West Kunlun,2024,2024-07-30,optical,2024-08-04,optical,5,scored,0.126,2024-07-30,2024-08-04,0.08,bare ground on clear images,,
+Karakoram 250,Karakoram and West Kunlun,2025,2025-07-09,optical,2025-07-13,radar,4,scored,0.112,2025-07-09,2025-07-17,0.07,bare ground on clear images,,12 Jul about 60 % through haze; bare bed 17 Jul
+Karakoram 252,Karakoram and West Kunlun,2017,2017-07-27,optical,2017-08-08,optical,12,date too loose: days left out,0.019,2017-07-27,2017-08-08,0.36,bare ground on clear images,2017 (year only),"ice-covered lake with open margin, then ice on the bed; season not scored"
+Karakoram 252,Karakoram and West Kunlun,2021,2021-08-30,optical,2021-09-02,radar,3,scored,0.188,2021-08-30,2021-09-06,0.21,bare ground on clear images,2021 (year only),optical 30 Aug to 4 Sep
+Karakoram 252,Karakoram and West Kunlun,2022,2022-09-26,optical,2022-10-03,optical,7,scored,0.209,2022-09-26,,,"fresh snow afterwards: published list, radar or lake shape",2022 (year only),water up to the outline on 26 Sep with ice on the shallow side; bare bed at the dam on 3 Oct
+Karakoram 252,Karakoram and West Kunlun,2023,2023-09-22,radar,2023-10-01,optical,9,scored,0.174,2023-09-21,,,"fresh snow afterwards: published list, radar or lake shape",2023 (year only),"optical 21 Sep through broken cloud, radar full on 22 Sep; bare bed spots 1 and 6 Oct"
+Karakoram 252,Karakoram and West Kunlun,2024,2024-08-24,optical,2024-08-26,optical,2,scored,0.183,2024-08-24,2024-08-26,0.09,bare ground on clear images,2024 (year only),
+Karakoram 252,Karakoram and West Kunlun,2025,2025-07-27,optical,2025-07-29,optical,2,scored,0.164,2025-07-27,2025-07-29,0.08,bare ground on clear images,,
+Karakoram 256,Karakoram and West Kunlun,2017,2017-07-02,optical,2017-07-14,optical,12,date too loose: days left out,0.042,2017-07-02,2017-07-14,0.15,bare ground on clear images,2017 (year only),season not scored
+Karakoram 256,Karakoram and West Kunlun,2018,2018-07-02,optical,2018-07-09,optical,7,scored,0.036,2018-07-02,2018-07-09,0.1,bare ground on clear images,2018 (year only),
+Karakoram 256,Karakoram and West Kunlun,2019,2019-07-15,optical,2019-07-22,optical,7,scored,0.052,2019-07-15,2019-07-22,0.16,bare ground on clear images,2019 (year only),just over half on 17 Jul
+Karakoram 256,Karakoram and West Kunlun,2020,2020-07-10,optical,2020-07-11,optical,1,scored,0.059,2020-07-10,2020-07-11,0.2,bare ground on clear images,2020 (year only),
+Karakoram 256,Karakoram and West Kunlun,2021,2021-07-16,optical,2021-07-18,optical,2,scored,0.048,2021-07-16,2021-07-18,0.32,bare ground on clear images,2021 (year only),
+Karakoram 256,Karakoram and West Kunlun,2022,2022-07-01,optical,2022-07-03,optical,2,scored,0.062,2022-07-01,2022-07-03,0.46,bare ground on clear images,2022 (year only),
+Karakoram 256,Karakoram and West Kunlun,2023,2023-07-21,optical,2023-07-26,optical,5,scored,0.048,2023-07-19,2023-07-26,0.26,bare ground on clear images,2023 (year only),about two thirds on 23 and 24 Jul (radar)
+Karakoram 256,Karakoram and West Kunlun,2024,2024-07-10,optical,2024-07-15,optical,5,scored,0.062,2024-07-10,2024-07-15,0.41,bare ground on clear images,2024 (year only),
+Karakoram 256,Karakoram and West Kunlun,2025,2025-07-01,radar,2025-07-05,optical,4,scored,0.083,2025-06-29,2025-07-05,0.32,bare ground on clear images,,
+E Kunlun 138,East Kunlun and inner Tibet,2018,2018-07-05,optical,2018-07-11,optical,6,scored,0.078,2018-06-25,2018-07-10,0.43,bare ground on clear images,2018-07-11 to 2018-08-18,
+E Kunlun 138,East Kunlun and inner Tibet,2019,2019-08-14,optical,2019-08-24,optical,10,scored,0.193,2019-08-14,2019-08-24,0.24,bare ground on clear images,2019-08-14 to 2019-09-13,
+E Kunlun 138,East Kunlun and inner Tibet,2020,2020-08-01,optical,2020-08-08,optical,7,scored,0.253,2020-08-01,2020-08-08,0.13,bare ground on clear images,2020-07-16 to 2020-10-07,
+E Kunlun 138,East Kunlun and inner Tibet,2021,2021-08-02,radar,2021-08-04,optical,2,scored,0.265,2021-07-29,2021-08-13,0.04,bare ground on clear images,2021-07-19 to 2021-08-18,4 Aug through thin ice cloud in SWIR; bare 13 Aug
+E Kunlun 138,East Kunlun and inner Tibet,2022,2022-07-28,radar,2022-07-30,optical,2,scored,0.389,2022-07-24,2022-07-29,0.41,bare ground on clear images,2022-07-24 to 2022-09-07,
+E Kunlun 138,East Kunlun and inner Tibet,2023,2023-08-09,radar,2023-08-15,radar,6,scored,0.354,2023-08-08,2023-09-02,0.01,bare ground on clear images,2023-08-02 to 2023-09-12,optical 8 Aug to 2 Sep
+E Kunlun 138,East Kunlun and inner Tibet,2024,2024-08-04,optical,2024-08-10,radar,6,scored,0.417,2024-08-04,2024-08-17,0.02,bare ground on clear images,2024-07-28 to 2024-09-26,optical 4 to 17 Aug
+E Kunlun 117,East Kunlun and inner Tibet,2017,2017-08-16,optical,2017-08-31,optical,15,date too loose: days left out,0.077,2017-08-16,,,see note,2017-07-27 to 2017-10-03,season not scored
+E Kunlun 117,East Kunlun and inner Tibet,2018,2018-08-06,radar,2018-08-11,radar,5,scored,0.075,2018-07-22,2018-08-21,0.1,bare ground on clear images,2018-07-10 to 2018-12-17,optical 22 Jul to 16 Aug
+E Kunlun 117,East Kunlun and inner Tibet,2021,2021-08-20,optical,2021-08-25,radar,5,scored,0.094,2021-08-18,2021-09-02,0.35,bare ground on clear images,2021-08-18 to 2021-09-27,optical 20 to 30 Aug
+E Kunlun 117,East Kunlun and inner Tibet,2022,2022-08-03,optical,2022-08-08,radar,5,scored,0.09,2022-08-03,2022-08-10,0.24,bare ground on clear images,2022-07-24 to 2022-09-07,
+E Kunlun 117,East Kunlun and inner Tibet,2023,2023-08-21,radar,2023-08-27,radar,6,scored,0.068,2023-08-20,2023-09-02,0.38,bare ground on clear images,2023-07-19 to 2023-09-12,optical 2 to 28 Aug
+E Kunlun 117,East Kunlun and inner Tibet,2024,2024-08-10,radar,2024-08-15,radar,5,scored,0.09,2024-08-09,2024-08-14,0.44,bare ground on clear images,2024-07-28 to 2024-09-26,optical 9 to 17 Aug
+E Kunlun 117,East Kunlun and inner Tibet,2025,2025-07-30,optical,2025-08-04,radar,5,scored,0.093,2025-07-30,2025-08-12,0.21,bare ground on clear images,,optical 30 Jul to 12 Aug
+Tibet 420,East Kunlun and inner Tibet,2018,2018-06-30,optical,2018-07-05,radar,5,scored,0.046,2018-06-30,2018-07-15,0.1,bare ground on clear images,,optical 30 Jun to 15 Jul
+Tibet 420,East Kunlun and inner Tibet,2019,2019-07-25,optical,2019-08-05,radar,11,date too loose: days left out,0.054,2019-07-25,2019-08-09,0.16,bare ground on clear images,2019-07-21 to 2019-08-14,optical 25 Jul to 9 Aug
+Tibet 420,East Kunlun and inner Tibet,2020,2020-07-09,optical,2020-07-13,radar,4,scored,0.042,2020-07-09,2020-07-14,0.2,bare ground on clear images,2020-07-15 to 2020-08-16,
+Tibet 420,East Kunlun and inner Tibet,2021,2021-07-10,optical,2021-07-19,optical,9,scored,0.057,2021-07-10,2021-07-19,0.14,bare ground on clear images,2021-07-10 to 2021-09-28,three quarters on 13 Jul (radar)
+Tibet 420,East Kunlun and inner Tibet,2022,2022-07-05,optical,2022-07-09,optical,4,scored,0.074,2022-07-05,2022-07-09,0.24,bare ground on clear images,,
+Tibet 420,East Kunlun and inner Tibet,2023,2023-07-19,optical,2023-07-24,optical,5,scored,0.056,2023-07-19,2023-07-24,0.27,bare ground on clear images,2023-07-10 to 2023-09-02,
+Tibet 420,East Kunlun and inner Tibet,2024,2024-07-10,radar,2024-07-18,optical,8,scored,0.056,2024-07-02,2024-07-23,0.24,bare ground on clear images,2024-07-18 to 2024-08-11,
+Tibet 420,East Kunlun and inner Tibet,2025,2025-07-16,radar,2025-07-21,optical,5,scored,0.077,2025-07-13,2025-07-21,0.28,bare ground on clear images,,
+Tibet 171,East Kunlun and inner Tibet,2020,2020-07-09,optical,2020-07-19,optical,10,scored,0.058,2020-07-09,2020-07-24,0.25,bare ground on clear images,2020-07-15 to 2020-08-16,two thirds on 14 Jul
+Tibet 171,East Kunlun and inner Tibet,2021,2021-07-14,optical,2021-07-19,optical,5,scored,0.062,2021-07-14,2021-07-24,0.34,bare ground on clear images,2021-07-10 to 2021-09-28,
+Tibet 171,East Kunlun and inner Tibet,2022,2022-07-05,optical,2022-07-13,optical,8,scored,0.068,2022-07-05,2022-07-19,0.3,bare ground on clear images,,
+Tibet 171,East Kunlun and inner Tibet,2023,2023-07-19,optical,2023-07-27,radar,8,scored,0.062,2023-07-19,2023-09-02,0.13,bare ground on clear images,2023-07-15 to 2023-09-02,
+Tibet 171,East Kunlun and inner Tibet,2024,2024-07-10,radar,2024-07-21,radar,11,date too loose: days left out,0.046,2024-06-28,2024-07-28,0.49,bare ground on clear images,2024-07-18 to 2024-08-11,just over half on 18 Jul
+Tibet 171,East Kunlun and inner Tibet,2025,2025-07-13,optical,2025-07-16,radar,3,scored,0.076,2025-07-13,2025-08-07,0.22,bare ground on clear images,,optical 13 to 21 Jul
+Karakoram 294,Karakoram and West Kunlun,2017,2017-09-29,radar,2017-10-04,radar,5,"dated, first season (not scored)",0.208,2017-09-27,2017-10-29,0.39,bare ground on clear images,2017 (year only),optical 27 Sep to 6 Oct
+Karakoram 294,Karakoram and West Kunlun,2018,2018-07-26,radar,2018-07-31,radar,5,scored,0.026,2018-07-12,2018-08-06,0.16,bare ground on clear images,2018 (year only),optical 22 Jul to 6 Aug
+Karakoram 294,Karakoram and West Kunlun,2020,2020-07-21,radar,2020-07-26,optical,5,scored,0.042,2020-07-16,2020-08-02,0.39,bare ground on clear images,,
+Karakoram 294,Karakoram and West Kunlun,2021,2021-09-07,radar,2021-09-14,optical,7,scored,0.123,2021-09-06,2021-09-15,0.18,bare ground on clear images,2021 (year only),
+Karakoram 294,Karakoram and West Kunlun,2022,2022-07-16,radar,2022-07-21,optical,5,scored,0.041,2022-07-15,2022-07-21,0.07,bare ground on clear images,,
+Karakoram 294,Karakoram and West Kunlun,2023,2023-08-05,optical,2023-08-10,radar,5,scored,0.12,2023-08-04,2023-08-11,0.16,bare ground on clear images,2023 (year only),
+Karakoram 294,Karakoram and West Kunlun,2024,2024-09-18,optical,2024-09-21,radar,3,scored,0.29,2024-09-18,2024-09-22,0.15,bare ground on clear images,2024 (year only),
+Karakoram 294,Karakoram and West Kunlun,2025,2025-07-06,radar,2025-07-10,optical,4,scored,0.041,2025-07-05,2025-07-10,0.23,bare ground on clear images,,
+E Kunlun 90,East Kunlun and inner Tibet,2017,2017-07-10,optical,2017-08-03,optical,24,date too loose: days left out,0.075,2017-07-10,2017-08-03,0.17,bare ground on clear images,2017-07-10 to 2017-08-03,season not scored
+E Kunlun 90,East Kunlun and inner Tibet,2018,2018-07-24,optical,2018-07-26,radar,2,scored,0.088,2018-07-24,2018-08-08,0.32,bare ground on clear images,,optical 24 Jul to 8 Aug
+E Kunlun 90,East Kunlun and inner Tibet,2019,2019-08-26,radar,2019-08-31,radar,5,scored,0.084,2019-08-13,2019-09-12,0.11,bare ground on clear images,,optical 13 Aug to 7 Sep
+E Kunlun 90,East Kunlun and inner Tibet,2022,2022-07-17,radar,2022-07-22,radar,5,scored,0.08,2022-07-08,2022-07-23,0.07,bare ground on clear images,2022-07-08 to 2022-07-23,optical 8 to 23 Jul
+E Kunlun 90,East Kunlun and inner Tibet,2023,2023-07-30,radar,2023-08-10,radar,11,date too loose: days left out,0.092,2023-07-28,2023-08-12,0.09,bare ground on clear images,,optical 28 Jul to 12 Aug
+E Kunlun 90,East Kunlun and inner Tibet,2024,2024-07-17,optical,2024-07-23,radar,6,scored,0.089,2024-07-17,2024-07-29,0.1,bare ground on clear images,,optical 17 to 29 Jul
+E Kunlun 90,East Kunlun and inner Tibet,2025,2025-07-19,radar,2025-07-24,radar,5,scored,0.104,2025-07-16,2025-08-03,0.06,bare ground on clear images,,optical 14 Jul to 3 Aug
+Tibet 2,East Kunlun and inner Tibet,2018,2018-07-02,radar,2018-07-08,radar,6,scored,0.036,2018-06-29,2018-07-09,0.19,bare ground on clear images,2018-06-04 to 2018-07-22,optical 29 Jun to 9 Jul
+Tibet 2,East Kunlun and inner Tibet,2019,2019-08-07,radar,2019-08-08,optical,1,scored,0.111,2019-07-25,2019-08-08,0.21,bare ground on clear images,2019-07-24 to 2019-08-13,optical 25 Jul to 8 Aug
+Tibet 2,East Kunlun and inner Tibet,2020,2020-06-27,radar,2020-07-03,optical,6,scored,0.031,2020-06-23,2020-07-18,0.35,bare ground on clear images,,
+Tibet 2,East Kunlun and inner Tibet,2021,2021-08-03,radar,2021-08-08,radar,5,scored,0.111,2021-07-30,2021-08-17,0.37,bare ground on clear images,2021-07-30 to 2021-08-23,optical 30 Jul to 17 Aug
+Tibet 2,East Kunlun and inner Tibet,2022,2022-06-23,optical,2022-06-28,radar,5,scored,0.061,2022-06-23,2022-07-08,0.34,bare ground on clear images,2022-06-23 to 2022-07-01,optical 23 Jun to 8 Jul
+Tibet 2,East Kunlun and inner Tibet,2023,2023-07-20,optical,2023-07-24,radar,4,scored,0.096,2023-07-20,2023-08-05,0.28,bare ground on clear images,2023-07-20 to 2023-07-28,optical 20 Jul to 5 Aug
+Tibet 2,East Kunlun and inner Tibet,2024,2024-07-24,radar,2024-07-30,optical,6,scored,0.104,2024-07-22,2024-07-30,0.49,bare ground on clear images,2024-06-04 to 2024-07-30,
+Tibet 2,East Kunlun and inner Tibet,2025,2025-07-19,radar,2025-07-25,radar,6,scored,0.076,2025-07-17,2025-08-03,0.21,bare ground on clear images,,optical 17 Jul to 3 Aug
+Tibet 34,East Kunlun and inner Tibet,2017,2017-08-18,optical,2017-08-31,optical,13,date too loose: days left out,0.082,2017-08-18,2017-10-10,0.23,bare ground on clear images,2017-08-18 to 2017-09-28,season not scored
+Tibet 34,East Kunlun and inner Tibet,2018,2018-08-12,radar,2018-08-31,optical,19,date too loose: days left out,0.04,2018-08-11,2018-08-31,0.06,bare ground on clear images,2018-07-22 to 2018-11-24,class maps only for 31 Aug
+Tibet 34,East Kunlun and inner Tibet,2022,2022-08-16,radar,2022-08-20,optical,4,scored,0.094,2022-08-15,,,"fresh snow afterwards: published list, radar or lake shape",2022-08-09 to 2022-09-08,under fresh snow only two ponds stay dark; bare bed 9 Sep
+W Kunlun 350,Karakoram and West Kunlun,2018,2018-09-02,radar,2018-09-07,radar,5,scored,0.102,2018-08-30,,,"fresh snow afterwards: published list, radar or lake shape",2018-08-31 to 2018-09-25,optical 30 Aug to 19 Sep
+W Kunlun 350,Karakoram and West Kunlun,2022,2022-08-27,optical,2022-08-29,radar,2,scored,0.124,2022-08-27,2022-09-03,0.16,bare ground on clear images,2022-08-27 to 2022-09-03,optical 27 Aug to 3 Sep
+W Kunlun 350,Karakoram and West Kunlun,2024,2024-08-18,radar,2024-08-24,radar,6,scored,0.065,2024-08-13,2024-08-28,0.29,bare ground on clear images,2024-08-16 to 2024-09-17,optical 16 to 28 Aug
+Karakoram 281,Karakoram and West Kunlun,2017,2017-08-19,optical,2017-08-26,optical,7,"dated, first season (not scored)",0.048,2017-08-19,2017-09-05,0.24,bare ground on clear images,2017 (year only),season not scored
+Karakoram 281,Karakoram and West Kunlun,2020,2020-09-07,radar,2020-09-09,optical,2,scored,0.047,2020-09-03,2020-09-09,0.26,bare ground on clear images,2020 (year only),
+Karakoram 281,Karakoram and West Kunlun,2022,2022-08-17,optical,2022-08-20,optical,3,scored,0.05,2022-08-17,2022-08-20,0.06,bare ground on clear images,2022 (year only),
+Karakoram 281,Karakoram and West Kunlun,2023,2023-09-09,optical,2023-09-13,optical,4,scored,0.044,2023-09-09,2023-09-13,0.42,bare ground on clear images,2023 (year only),
+Karakoram 281,Karakoram and West Kunlun,2024,2024-08-14,optical,2024-08-19,optical,5,scored,0.054,2024-08-14,2024-08-19,0.15,bare ground on clear images,2024 (year only),
+Karakoram 281,Karakoram and West Kunlun,2025,2025-07-30,optical,2025-07-31,optical,1,scored,0.028,2025-07-30,2025-07-31,0.06,bare ground on clear images,,"30 Jul through haze, lake shape clear"
+Tibet 75,East Kunlun and inner Tibet,2022,2022-08-17,optical,2022-08-25,optical,8,scored,0.156,2022-08-09,2022-08-25,0.14,bare ground on clear images,2022-08-09 to 2022-09-09,a pond of 0.03 km2 stays
+Tibet 75,East Kunlun and inner Tibet,2024,2024-09-15,optical,2024-09-21,radar,6,scored,0.358,2024-09-15,2024-09-22,0.32,bare ground on clear images,2024-09-06 to 2024-09-23,optical 15 to 22 Sep; a pond of 0.05 km2 stays
+Tibet 74,East Kunlun and inner Tibet,2024,2024-09-15,optical,2024-09-21,radar,6,scored,0.153,2024-09-15,2024-09-22,0.44,bare ground on clear images,2024-09-06 to 2024-09-23,optical 15 to 22 Sep
+E Kunlun 99,East Kunlun and inner Tibet,2021,2021-08-22,optical,2021-08-27,optical,5,scored,0.125,2021-08-22,2021-08-27,0.21,bare ground on clear images,2021-08-22 to 2021-09-07,
+E Kunlun 99,East Kunlun and inner Tibet,2022,2022-07-24,optical,2022-07-28,optical,4,scored,0.051,2022-07-24,2022-07-28,0.24,bare ground on clear images,2022-07-23 to 2022-08-09,
+E Kunlun 99,East Kunlun and inner Tibet,2023,2023-08-23,radar,2023-08-29,radar,6,scored,0.063,2023-08-22,2023-09-05,0.1,bare ground on clear images,2023-08-12 to 2023-09-13,optical 22 Aug to 5 Sep
+E Kunlun 99,East Kunlun and inner Tibet,2024,2024-07-12,radar,2024-07-23,radar,11,date too loose: days left out,0.02,2024-07-07,2024-07-29,0.27,bare ground on clear images,,lake of only 0.02 km2
+Karakoram 300,Karakoram and West Kunlun,2022,2022-09-01,optical,2022-09-14,optical,13,date too loose: days left out,0.249,2022-09-01,2022-09-14,0.4,bare ground on clear images,2022 (year only),falls slowly under snow showers
+Karakoram 300,Karakoram and West Kunlun,2024,2024-09-09,radar,2024-09-13,optical,4,scored,0.341,2024-09-08,2024-09-13,0.16,bare ground on clear images,,
+Karakoram 317,Karakoram and West Kunlun,2024,2024-08-14,optical,2024-09-06,optical,23,date too loose: days left out,0.086,2024-08-14,2024-09-06,0.12,bare ground on clear images,2024 (year only),falls slowly; two thirds of the ground-lying part lost
+Karakoram 317,Karakoram and West Kunlun,2025,2025-09-13,optical,2025-09-18,optical,5,scored,0.206,2025-09-13,2025-09-17,0.49,bare ground on clear images,,"falls over a week, bare on 23 Sep"
+Karakoram 244,Karakoram and West Kunlun,2022,2022-08-20,optical,2022-08-21,radar,1,scored,0.06,2022-08-20,2022-08-22,0.34,bare ground on clear images,2022 (year only),
+Karakoram 244,Karakoram and West Kunlun,2023,2023-08-02,optical,2023-08-04,radar,2,scored,0.041,2023-08-02,2023-08-12,0.24,bare ground on clear images,2023 (year only),
+Karakoram 244,Karakoram and West Kunlun,2024,2024-07-07,optical,2024-07-15,optical,8,scored,0.027,2024-07-07,2024-07-15,0.14,bare ground on clear images,,
+Karakoram 244,Karakoram and West Kunlun,2025,2025-07-17,optical,2025-07-24,radar,7,scored,0.06,2025-07-17,2025-07-27,0.1,bare ground on clear images,,
+W Kunlun 371,Karakoram and West Kunlun,2021,2021-08-19,optical,2021-09-03,optical,15,date too loose: days left out,0.026,2021-08-19,,,see note,2021-08-19 to 2021-10-12,43 % left
+W Kunlun 371,Karakoram and West Kunlun,2022,2022-08-04,optical,2022-08-27,optical,23,date too loose: days left out,0.031,2022-08-04,2022-08-27,0.5,bare ground on clear images,2022-08-04 to 2022-08-28,slow fall
+W Kunlun 371,Karakoram and West Kunlun,2023,2023-08-22,optical,2023-08-31,radar,9,scored,0.028,2023-08-22,,,"fresh snow afterwards: published list, radar or lake shape",2023-08-22 to 2023-08-31,45 % left on 3 Sep; published 22 to 31 Aug
+W Kunlun 371,Karakoram and West Kunlun,2024,2024-08-13,optical,2024-09-01,optical,19,date too loose: days left out,0.044,2024-08-13,2024-09-01,0.38,bare ground on clear images,2024-08-09 to 2024-09-01,"about 60 % on 16 Aug, then cloud"
+W Kunlun 371,Karakoram and West Kunlun,2025,2025-07-15,radar,2025-07-26,radar,11,date too loose: days left out,0.05,2025-07-09,2025-07-26,0.23,bare ground on clear images,,
+Tibet 28,East Kunlun and inner Tibet,2021,2021-08-09,radar,2021-08-30,optical,21,date too loose: days left out,0.012,2021-07-28,2021-08-30,0.48,bare ground on clear images,2021-07-28 to 2021-09-07,ice-covered lake; land over half the outline on 30 Aug (class maps)
+Tibet 28,East Kunlun and inner Tibet,2022,2022-08-16,optical,2022-08-24,optical,8,scored,0.108,2022-08-16,2022-09-01,0.15,bare ground on clear images,2022-08-10 to 2022-09-08,
+Tibet 28,East Kunlun and inner Tibet,2023,2023-08-16,radar,2023-08-23,radar,7,scored,0.097,2023-08-15,2023-08-30,0.19,bare ground on clear images,2023-07-11 to 2023-09-12,optical 15 to 30 Aug
+Tibet 28,East Kunlun and inner Tibet,2024,2024-07-29,optical,2024-08-09,optical,11,date too loose: days left out,0.098,2024-07-29,2024-08-09,0.23,bare ground on clear images,2024-08-19 to 2024-10-08,about half on 5 Aug (radar)
+Tibet 28,East Kunlun and inner Tibet,2025,2025-07-31,radar,2025-08-12,radar,12,date too loose: days left out,0.039,2025-07-20,2025-08-14,0.31,bare ground on clear images,,optical 20 Jul to 14 Aug
+W Kunlun 405,Karakoram and West Kunlun,2017,2017-08-22,optical,2017-09-04,optical,13,date too loose: days left out,0.403,2017-08-22,2017-09-22,0.34,bare ground on clear images,2017-08-21 to 2017-10-01,season not scored
+W Kunlun 405,Karakoram and West Kunlun,2022,2022-07-11,optical,2022-08-19,optical,39,date too loose: days left out,0.238,2022-07-11,2022-08-26,0.43,bare ground on clear images,2022-07-11 to 2022-08-19,"lower arm empty on 18 Jul, but ice and water keep over half until August; published end date"
+W Kunlun 405,Karakoram and West Kunlun,2023,2023-07-20,optical,2023-08-07,optical,18,date too loose: days left out,0.131,2023-07-20,2023-08-07,0.21,bare ground on clear images,2023-07-14 to 2023-08-07,"lower arm empty on 25 Jul, ice keeps over half; published end date"
+W Kunlun 405,Karakoram and West Kunlun,2024,2024-07-16,optical,2024-07-19,optical,3,scored,0.119,2024-07-16,2024-07-19,0.42,bare ground on clear images,2024-07-16 to 2024-08-08,
+E Kunlun 129,East Kunlun and inner Tibet,2022,2022-09-08,optical,2022-09-13,radar,5,scored,0.27,2022-09-08,2022-10-07,0.43,bare ground on clear images,2022-09-08 to 2022-10-10,bare bed 7 Oct
+E Kunlun 129,East Kunlun and inner Tibet,2023,2023-08-09,radar,2023-08-15,radar,6,scored,0.306,2023-08-02,2023-08-23,0.09,bare ground on clear images,2023-07-19 to 2023-09-12,optical 2 to 28 Aug
+Tibet 7,East Kunlun and inner Tibet,2023,2023-09-11,optical,2023-09-15,radar,4,scored,0.132,2023-09-11,2023-10-01,0.34,bare ground on clear images,2023-09-01 to 2023-12-19,optical 11 to 16 Sep
