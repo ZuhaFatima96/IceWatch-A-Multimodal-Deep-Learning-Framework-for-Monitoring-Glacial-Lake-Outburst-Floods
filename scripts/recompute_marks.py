@@ -60,8 +60,11 @@ def main(repo='.'):
             '17 new lakes (test, model fixed)':
             (r('results/frozen_test/frozen_test_daily.csv.gz'), r('data/frozen_test_outbursts.csv'),
              'p_lake + drivers (frozen)', "p_each lake's own calendar"),
-            '24 lakes in Asia (test, model fixed)':
-            (r('results/asia_test/frozen_test_daily.csv.gz'), r('data/asia_outbursts.json'),
+            'Lakes near Shisper (second test, model fixed)':
+            (r('results/asia_test_nearby/frozen_test_daily.csv.gz'), r('data/asia_outbursts.json'),
+             'p_lake + drivers (frozen)', "p_each lake's own calendar"),
+            'Farther lakes in Asia (beside the second test)':
+            (r('results/asia_test_farther/frozen_test_daily.csv.gz'), r('data/asia_outbursts.json'),
              'p_lake + drivers (frozen)', "p_each lake's own calendar")}
     for name, (daily, events, model, calendar) in runs.items():
         if not os.path.exists(daily):

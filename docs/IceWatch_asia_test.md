@@ -1,6 +1,6 @@
 # IceWatch test on unseen ice-dammed lakes in Asia: how the lakes were chosen and the outbursts dated
 
-Question: does the first test's frozen model, unchanged, warn of outbursts at unseen ice-dammed lakes of the region of Shisper that drain about once a year? The test is fixed in `IceWatch_asia_preregistration.md`. This text says how its lakes were chosen and how their outbursts were dated. All of it was done on 27 December 2026, before any score.
+Question: does the first test's frozen model, unchanged, warn of outbursts at unseen ice-dammed lakes of the region of Shisper that drain about once a year? The lakes in the Karakoram and West Kunlun, 226 to 700 km from Shisper, decide the test; the farther ones, in the East Kunlun and inner Tibet, are reported beside it. The test is fixed in `IceWatch_asia_preregistration.md`. This text says how its lakes were chosen and how their outbursts were dated. All of it was done on 27 December 2026, before any score.
 
 ## Why these lakes
 
@@ -84,7 +84,7 @@ Amended while reading: where fresh snow hides the ground afterwards, a drainage 
 
 ## Processing
 
-- Notebook 15, in two parts: the first test's notebooks 06 and 07, code and settings unchanged (compared line by line), at 12 lakes each. Left out: the Sentinel-1 part of 07, so the "all variables" group will not be reported. Not run: E Kunlun 95 (no lake seen), E Kunlun 98 (outline 0.02 km2, under the first test's 0.05 km2 limit), Tibet 168, 187 and 188 (no confirmed drainage that can be scored).
+- Notebook 15, in two parts: the first test's notebooks 06 and 07, code and settings unchanged (compared line by line), at 12 lakes each. Left out: the Sentinel-1 part of 07, so the "all variables" group will not be reported. Not run: E Kunlun 95 (no lake seen), E Kunlun 98 (outline 0.02 km2, under the first test's 0.05 km2 limit), Tibet 168, 187 and 188 (no confirmed drainage that can be scored). W Kunlun 371 was measured but is left out of the test: its outline there is 0.0496 km2, under the same limit.
 - Scoring code: the first test's own cells of notebook 50 (`scripts/asia_scoring.py`). On the first test's tables it gives the first test's result exactly (45 of 114, 7.4 %, 0.775 against 0.798).
 
 ## Check of notebook 13 on made-up lakes

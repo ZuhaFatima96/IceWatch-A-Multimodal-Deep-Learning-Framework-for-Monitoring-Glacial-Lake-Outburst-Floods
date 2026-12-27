@@ -43,7 +43,7 @@ Added in December 2026: does an outburst follow within the next 14 days? A logis
 
 At the new lakes the model ranked the days before an outburst better than chance but did not meet the criteria. Lake filling precedes outbursts; the model is not a working warning system. The tables and figures are in [`results`](results), and `python scripts/recompute_marks.py` computes this table again from the daily records. [`after_test_comparisons.csv`](results/frozen_test/after_test_comparisons.csv) says for each outburst whether it was caught, whether a clear image had been acquired in the 14 days before, and how many outbursts its season had.
 
-**Second test, not scored yet.** The same model, unchanged, will be scored at 24 ice-dammed lakes in the Karakoram, the Kunlun and inner Tibet, with 92 outbursts dated from satellite images. Lakes, dates and criteria were [fixed](docs/IceWatch_asia_preregistration.md) on 27 December 2026. The result will be added here whatever it shows.
+**Second test, not scored yet.** The same model, unchanged, will be scored at unseen ice-dammed lakes near Shisper, in the Karakoram and West Kunlun: ten lakes with 41 outbursts dated from satellite images. Thirteen farther lakes, in the East Kunlun and inner Tibet, are reported beside them. Lakes, dates and criteria were [fixed](docs/IceWatch_asia_preregistration.md) on 27 December 2026. The result will be added here whatever it shows.
 
 **Lake levels from SWOT.** At four of these 21 lakes (4 for development, 17 for the test) the SWOT radar satellite follows the level of the lake as it fills and drains ([figure](results/swot/IceWatch_swot_lake_levels.png), [table](results/swot/IceWatch_swot_lake_levels.csv)).
 

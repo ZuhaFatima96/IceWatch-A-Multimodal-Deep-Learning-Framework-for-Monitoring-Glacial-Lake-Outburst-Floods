@@ -2,11 +2,17 @@
 
 Written on 27 December 2026 (Asia/Karachi), after the outbursts had been dated from images and before any model input at these lakes (lake areas of notebook 06, catchment drivers of notebook 07) had been received or looked at. The dating itself used images and water maps of the same satellites. How the lakes were chosen and the dates read is in `IceWatch_asia_test.md`. This test is reported beside the first one (17 lakes in the Alaska region and Patagonia, where the model did not meet its three marks), whatever it shows.
 
-Amended later on the same day, still before any model input had been received: the scoring script now finds notebook 50 beside itself in the repository and stops if its code has changed, the separate code for the recomputation is named, and references to internal files were taken out. Lakes, dates, model, marks and analysis are as before.
+**First amendment, later on the same day, still before any model input had been received:** the scoring script now finds notebook 50 beside itself in the repository and stops if its code has changed, the separate code for the recomputation is named, and references to internal files were taken out. Lakes, dates, model, marks and analysis stayed as they were.
+
+**Second amendment, the same evening, before any probability or score at these lakes had been computed.** The version before it is in the history of the public repository (upload of 27 December 2026, 16:08, commit 5b03fd2). By the time of this amendment the inputs of 12 of the 24 lakes had been received (notebook 15, part 2: six nearby lakes and six farther ones), and their outlines and clear dates had been looked at on figures that show no outburst dates.
+
+- The verdict now rests on the lakes of the Karakoram and West Kunlun, 226 to 700 km from Shisper. Ice-dammed lakes differ from region to region, so the model is judged in the region where it was developed. The 13 farther lakes (East Kunlun and inner Tibet, 1,050 to 1,546 km), and all 24 pooled as first written, are reported beside it.
+- W Kunlun 371 is untestable by the size rule: its outline is 124 pixels, 0.0496 km2. The first test's code rounds an outline to three decimals and would have let it pass at 0.050, so the scoring now compares four decimals. The result with this lake is reported too.
+- Model, dates, marks and processing are unchanged.
 
 ## Question
 
-Does the first test's frozen model, unchanged, warn of outbursts at unseen ice-dammed lakes of the region of Shisper that drain about once a year and lose at least half their area? A pass would support a warning claim for this kind of lake only.
+Does the first test's frozen model, unchanged, warn of outbursts at unseen ice-dammed lakes of the region of Shisper (Karakoram and West Kunlun) that drain about once a year and lose at least half their area? A pass would support a warning claim for this kind of lake in this region only.
 
 ## Frozen model
 
@@ -14,13 +20,13 @@ Does the first test's frozen model, unchanged, warn of outbursts at unseen ice-d
 
 ## Test lakes and outbursts
 
-- Lakes: the 29 lakes of the rule in `IceWatch_asia_test.md`, less five fixed before the final dates: E Kunlun 95 (no lake seen), E Kunlun 98 (outline 0.02 km2), Tibet 168, 187 and 188 (no confirmed outburst). **24 lakes.**
+- Lakes: the 29 lakes of the rule in `IceWatch_asia_test.md`, less five fixed before the final dates: E Kunlun 95 (no lake seen), E Kunlun 98 (outline 0.02 km2), Tibet 168, 187 and 188 (no confirmed outburst). **24 lakes: 11 in the Karakoram and West Kunlun, which decide the verdict, and 13 in the East Kunlun and inner Tibet.**
 - Outbursts: a lake goes from at least 80 % of its extent before to at most half, with bare ground (or stranded ice) seen in its outline afterwards. The window runs from the last view with the lake to the first without it. **Dated** means a window of at most 10 days, as in the first test.
-- **92 dated outbursts at 24 lakes in the scored seasons** (October 2017 to September 2025); median window 5 days. 87 of them are proved by clear images on both sides. Five (marked *) lie under fresh snow afterwards: there the published list has the outburst, and radar or the lake's shape shows it gone.
+- **92 dated outbursts at 24 lakes in the scored seasons** (October 2017 to September 2025): **42 at the 11 nearby lakes, 41 without W Kunlun 371**, and 50 at the 13 farther ones. Median window 5 days. 87 of them are proved by clear images on both sides. Five (marked *) lie under fresh snow afterwards: there the published list has the outburst, and radar or the lake's shape shows it gone.
 - Of the 101 outbursts that the published list (Zhang et al., 2026) gives for these lakes in 2018 to 2024, 67 are dated here within 10 days, 12 are seen with a looser date and 22 are not seen. 13 dated ones up to 2024 are not in the list, and 12 fall in 2025, after its end.
 - Agreement with the published dates: 43 of the outbursts dated here also have a published window in days, and 42 of the 43 overlap (Tibet 420 in 2020 ends two days before the published one begins). The four that the list itself dates within 10 days all agree; one of them (W Kunlun 371 in 2023) was first read as freezing and read again after this comparison.
 - Days left out, as in the first test: from 14 days before to the end of (a) every outburst with a looser window, (b) every published outburst that the images do not show, over its published window (year-only entries: from the last view of the full lake that year, else from 1 January, to 31 December), (c) one unclear fall (Tibet 74, 2023).
-- Fingerprints: the sorted lines lake|start|end of the dated outbursts (94 lines, 2 of them in the first season, not scored) have SHA-256 `333b4346ea91e76a3dbc1049fb4fb3add1ee14013a9d7739d15b5a81d1c631ec`; the scoring stops if they differ. File `asia_outbursts.json` `9cbcc75abbc85cfc37b0e9dc5337788a8d24d8e32f12813175e4ac045dc7a86c`; table `IceWatch_asia_outbursts.csv` `0a6bb13d9c565195fe6bf80ac7553f19795e3473f98419d29d52faec6541d03f`.
+- Fingerprints: the sorted lines lake|start|end of the dated outbursts (94 lines, 2 of them in the first season, not scored) have SHA-256 `333b4346ea91e76a3dbc1049fb4fb3add1ee14013a9d7739d15b5a81d1c631ec`; those of the nearby lakes alone (44 lines) `a155ccf30bbc23d0ef5ee4fd72f5e6daa24d1459746ea24e86b4f2958772c2d3`, those of the farther lakes (50 lines) `7d547ce91fbd1cf15abef08e7d45d2a9000bd812a42c24f964ea4f6a1c904bfd`. The scoring stops if they differ. File `asia_outbursts.json` `9cbcc75abbc85cfc37b0e9dc5337788a8d24d8e32f12813175e4ac045dc7a86c`; table `IceWatch_asia_outbursts.csv` `0a6bb13d9c565195fe6bf80ac7553f19795e3473f98419d29d52faec6541d03f`.
 
 | Lake | Lat, lon | Region | Search radius | Dated outbursts (scored) | Windows left out |
 |---|---|---|---|---|---|
@@ -98,19 +104,22 @@ Windows left out:
 
 ## Processing, frozen
 
-- Notebooks 06 and 07 of the first test, code and settings unchanged (compared line by line), run as notebook 15 in two parts. Left out: the Sentinel-1 part, so the secondary group "all variables" is not reported.
+- Notebooks 06 and 07 of the first test, code and settings unchanged (compared line by line), run as notebook 15 in two parts, the nearby lakes of part 1 first. Left out: the Sentinel-1 part, so the secondary group "all variables" is not reported.
 - Notebook 15's check figures show no outburst dates, so outlines are judged blind. Allowed before scoring, from these figures alone: correcting a lake's point or search radius. A lake whose usual footprint is under 0.05 km2 is untestable and left out. Any other change is reported as a deviation, with results with and without it.
-- Scoring: the four cells of the first test's notebook 50 run as they stand (`asia_scoring.py`, SHA-256 `e709adb5ca969551841671f055e2e2e777ab1c307d38828d6c4d8cd5fc607352`), with only the lake list, the fingerprint, the region names and the secondary groups changed. Run on the first test's own tables, this code gives the first test's result: 45 of 114 caught, alerts on 7.4 % of other days, AUC 0.775 against 0.798, with every daily probability within 0.0005.
+- Outlines of the first 12 lakes, looked at on 27 December: each lies on its lake, and no point or radius was changed. Karakoram 281's outline has a second, smaller part 0.5 km from the first (46 of 171 pixels), kept as measured. Two single dates under a low autumn sun stand out and are kept, like the odd dates of the first test: Karakoram 244 on 24 October 2020 (35 m deep, against at most 3.9 m on its other dates) and W Kunlun 371 on 23 October 2020 (1.26 km2, against at most 0.05 km2).
+- Scoring: the four cells of the first test's notebook 50 run as they stand (`asia_scoring.py`, SHA-256 `c5d2b52d4068f14233c9b98cdf680973be0ee100f78d7d3d202f0a80cf40e2b9`), with only the lake list, the fingerprint, the region names, the secondary groups, the output folder and the rounding of an outline's size changed. Run on the first test's own tables, this code gives the first test's result: 45 of 114 caught, alerts on 7.4 % of other days, AUC 0.775 against 0.798, with every daily probability within 0.0005.
 
 ## Scoring
 
 - Each season (1 October to 30 September) is scaled by that lake's earlier seasons only; the season ending in 2017 is not scored.
-- **Verdict (lake + drivers, all scored outbursts at testable lakes pooled), the first test's three marks:** (1) at least two thirds caught, meaning an alert on a scored day within 14 days before the outburst; (2) alerts on at most 5 % of other scored days; (3) AUC on days with a lake above that of each lake's own calendar. The model passes only if all three hold. It is scored once, when all 24 lakes are measured.
-- Beside the verdict: the Karakoram and West Kunlun apart from the East Kunlun and inner Tibet; every lake weighted equally; without the five outbursts under snow; without windows that reach October; outbursts in the published list and the others; with and without a clear Sentinel-2 view 1 to 14 days before; the lake (S2) group alone; whole-record scaling; targets of 7 and 30 days; the lake-area rule; alerts on other days with a lake; the calendar at the model's own alert rate. Intervals as in the first test (Wilson; 500 resamples of lake-seasons, seed 0).
+- **Verdict (lake + drivers, all scored outbursts at the testable lakes of the Karakoram and West Kunlun pooled), the first test's three marks:** (1) at least two thirds caught, meaning an alert on a scored day within 14 days before the outburst; (2) alerts on at most 5 % of other scored days; (3) AUC on days with a lake above that of each lake's own calendar. The model passes only if all three hold. It is scored once, when these lakes are all measured.
+- Beside the verdict: the 13 farther lakes alone, and all 24 lakes pooled, once they are measured; the result with W Kunlun 371; the Karakoram and the West Kunlun apart; every lake weighted equally; without the five outbursts under snow; without windows that reach October; outbursts in the published list and the others; with and without a clear Sentinel-2 view 1 to 14 days before; the lake (S2) group alone; whole-record scaling; targets of 7 and 30 days; the lake-area rule; alerts on other days with a lake; the calendar at the model's own alert rate. Intervals as in the first test (Wilson; 500 resamples of lake-seasons, seed 0).
 - The three marks are recomputed with separate code (`recompute_marks.py`) before anything is reported. On the first test it gives 45 of 114 caught, alerts on 7.4 % of other days and AUC 0.776 against 0.798.
 
 ## Known limits, stated in advance
 
+- 41 outbursts at ten lakes are few, so the intervals will be wide. Three of the ten have a single dated outburst and so no calendar of their own; their days do not enter the third mark, as in the first test.
+- The eight Karakoram lakes lie 19 to 52 km from Kyagar, one of the four lakes the model was developed at, so they share its weather. None of their outbursts was used in the development.
 - Only outbursts that images or radar could date are scored, so the lake was often in view shortly before. This favours the model. The share of published outbursts that could not be dated is reported with the result.
 - The dates were read from images by one reader, the AI model Claude, not measured in the field.
 - The dating rule was amended after the images were seen, on the images and the four known lakes alone: bare ground as proof, the clause for snow, and radar to narrow a window.
